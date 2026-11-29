@@ -88,13 +88,13 @@
     }
   },
   "638689075": {
-    "researchedAt": "2026-11-20T14:48:16.202Z",
+    "researchedAt": "2026-11-29T07:46:06.051Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "크리스마스 컬렉션·시즌 패스·신규 모험 업데이트로 연말 매출 상승 추정",
-      "summary": "검색으로는 순위 상승 원인을 다룬 한국어 기사를 찾지 못했다. 스토어 업데이트 내역에 따르면 크리스마스 카드 컬렉션 완성 보상과 알파인·크리스마스 패스 등 시즌 콘텐츠가 추가됐다. 마이크로프트·리처드·엘런이 등장하는 신규 모험, 새 레가타 시즌, 바리스타 학교 건물도 포함되어 연말 이용자 유입과 과금을 늘렸을 것으로 추정된다. 다만 이는 업데이트 내역에 근거한 추정이며 매출 수치로 확인된 사실은 아니다.",
+      "short": "크리스마스 카드·패스·신규 모험 업데이트로 매출 순위 상승 추정",
+      "summary": "한국어 기사는 찾지 못했고, 스토어 업데이트 내역을 근거로 판단했습니다. 연말 시즌에 맞춘 신규 카드 컬렉션과 크리스마스 테마 모험, 알파인·크리스마스 패스가 함께 나온 점이 결제 유도와 신규 유입을 늘렸을 것으로 추정됩니다. 새 레가타 시즌과 바리스타 학교 건물도 복귀 유저와 소비를 자극했을 가능성이 있습니다. 다만 매출 순위 상승의 직접 원인은 검증되지 않았습니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/bVg7mo4Mdc1bq882a-q3SxgiWKIiRLsW1MdYcwXvtLEDlXrKorLm3p8kHB2MUJhWL5tjVk6_-_I2DOAIwmR2EA=w128",
       "screenshots": [
@@ -459,13 +459,13 @@
     }
   },
   "1195621598": {
-    "researchedAt": "2026-11-22T14:46:51.401Z",
+    "researchedAt": "2026-11-29T07:46:23.990Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "사막 고대도시 이벤트·패트릭&리사 아파트 리모델링 업데이트",
-      "summary": "최신 한국어 기사는 찾지 못했다. 스토어 최근 업데이트 내역에 따르면 레이첼과 함께 사막의 고대 도시를 찾고 모래 폭풍을 피하는 이벤트와 패트릭·리사 아파트 리모델링 스토리가 추가되었고, 이벤트 완료 보상이 제공된다. 이는 신규 콘텐츠 공개에 따른 매출 유입 가능성을 시사하지만, 실제 순위 상승의 직접 원인이라는 검증은 되지 않았다.",
+      "short": "사막 이벤트 '모래 속에서 길을 잃다' 출시로 매출 순위 상승 추정",
+      "summary": "검색에서 이 게임의 순위 상승을 다룬 최신 한국어 기사는 찾지 못했다. 제공된 스토어 업데이트 내역에 따르면 레이첼과 함께 사막의 고대 도시를 찾고 모래 폭풍을 피하는 '모래 속에서 길을 잃다' 이벤트가 추가되었고, 이벤트 완료 보상도 함께 제공된다. 패트릭과 리사의 아파트 리모델링 이야기 연속편도 포함되어 있어, 신규 콘텐츠 공개가 31위(5계단 상승) 흐름의 원인일 가능성이 있다. 다만 이는 업데이트 내역에 근거한 추정이며 매출 원인으로 확인된 것은 아니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/98F-rCvO3NbMvijqi_bRDAt4x9y3sBbTffMFxK0iOn8W0SlFqs7BkmKE9UsqgPH07yDNj2B2IrKeoYGjvGGYcHU=w128",
       "screenshots": [
@@ -3428,29 +3428,21 @@
     }
   },
   "6780387121": {
-    "researchedAt": "2026-11-08T14:46:22.386Z",
-    "verified": true,
+    "researchedAt": "2026-11-29T07:46:13.912Z",
+    "verified": false,
     "data": {
-      "verified": true,
-      "category": "신규 오픈",
-      "short": "2026.09.01 정식 출시 및 박지환 광고·출시 혜택 영향",
-      "summary": "이월드게임이 2026년 9월 1일 해상 종말 생존 SLG '아쿠아랜드: 크레이지 서바이벌'을 정식 출시했고, 배우 박지환을 모델로 한 광고 영상을 함께 공개했다. 출시 기념으로 로그인만 해도 210회 무료 뽑기와 쿠폰 코드 'CRAZY777' 보상을 제공했으며, 창작 공모전 '표류자의 해상 파티'도 진행했다. 다만 기사들은 매출 순위 상승 원인을 직접 언급하지 않아, 8계단 상승은 정식 출시 및 출시 프로모션과의 시기적 연관으로 본 추정이다.",
+      "verified": false,
+      "category": "기타",
+      "short": "9월 정식 출시 홍보 기사 확인, 11월 상승 원인은 미확인",
+      "summary": "검색된 기사는 2026년 9월 1일 정식 출시와 출시 기념 혜택(210회 무료 뽑기, 쿠폰 코드, 박지환 광고, 창작 공모전)을 다루고 있습니다. 다만 이 기사들은 9계단 상승과 현재 14위 진입 시점(11월)의 원인을 설명하지 않아 직접적인 근거로 보기 어렵습니다. 스토어 업데이트 내역(recentChanges)도 제공되지 않아 상승 원인은 확인되지 않은 상태입니다.",
       "articles": [
-        {
-          "title": "해상 생존 시뮬 신작 '아쿠아랜드: 크레이지 서바이벌', 1일 정식 출시",
-          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=307930"
-        },
         {
           "title": "'아쿠아랜드: 크레이지 서바이벌' 정식 출시",
           "url": "https://www.inven.co.kr/webzine/news/?news=320270"
         },
         {
-          "title": "'아쿠아랜드: 크레이지 서바이벌' 정식 서비스 시작…기념 이벤트 전개",
-          "url": "https://m.news.nate.com/view/20260901n39303"
-        },
-        {
-          "title": "이월드게임, 해상 생존 SLG '아쿠아랜드: 크레이지 서바이벌' 출시…배우 박지환 모델 발탁",
-          "url": "https://www.thedailypost.kr/news/articleView.html?idxno=115302"
+          "title": "해상 생존 시뮬 신작 '아쿠아랜드: 크레이지 서바이벌', 1일 정식 출시",
+          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=307930"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/eDxdGytER34b52oX4FB5m5AyCdQLjJEy9mzmI2lHfKs_a90-8TvK3TSKvafp1uetKZliECkGXPRTEOAeTGYDWg=w128",
@@ -4088,25 +4080,21 @@
     }
   },
   "6762359394": {
-    "researchedAt": "2026-11-15T14:47:02.430Z",
+    "researchedAt": "2026-11-29T07:46:19.441Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "콜라보",
-      "short": "화산귀환 콜라보(11/11~12/1) 시작, 무료 동료 윤종 지급",
-      "summary": "볼트레이 게임즈가 11월 11일 네이버웹툰 '화산귀환'과의 협업 이벤트를 정식 시작했고, 12월 1일까지 이어진다. 청명, 백천, 유이설, 윤종, 조걸이 파트너로 합류하며, 7일 누적 출석 시 윤종을 무료로 받을 수 있다. 화산파 스킨과 무공, 매화나무 하우징, 팬아트 대회 등이 함께 열려 출시 직후 신규 유입을 끌어온 것으로 보이나, 기사에 순위 상승과의 직접적 인과가 명시된 것은 아니므로 시기상 상관관계로 해석해야 한다.",
+      "short": "화산귀환 콜라보 11/11 시작, 12/1까지 진행 중",
+      "summary": "볼트레이 게임즈는 11월 11일 라이트 RPG '소드 x 스태프'에 네이버웹툰 '화산귀환' 콜라보를 열었고, 12월 1일까지 이어진다. 화산파 인물 5명을 동료로 추가하고 윤종을 이벤트로 무료 지급하며, 화산파 스킨과 매화검 등 원작 요소를 넣었다. 기사들은 순위 변동 원인을 직접 언급하지 않으므로, 6계단 상승은 콜라보 시작 시점과 맞물린 것으로 보는 추정이다.",
       "articles": [
-        {
-          "title": "'소드 x 스태프', '화산귀환' 콜라보... 윤종 무료 획득",
-          "url": "https://www.thisisgame.com/articles/432536"
-        },
-        {
-          "title": "'소드 x 스태프' 인기 웹툰 '화산귀환' 컬래버 정식 오픈",
-          "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=407931"
-        },
         {
           "title": "'소드x스태프', 화산귀환 콜라보 정식 오픈",
           "url": "https://www.inven.co.kr/webzine/news/?news=323239"
+        },
+        {
+          "title": "'소드 x 스태프', '화산귀환' 콜라보... 윤종 무료 획득",
+          "url": "https://www.thisisgame.com/articles/432536"
         },
         {
           "title": "볼트레이 게임즈 '소드 x 스태프', 인기 웹툰 '화산귀환' 콜라보 개시",
@@ -5425,6 +5413,28 @@
       "videoImage": "https://play-lh.googleusercontent.com/iiEk-6TxKddTqfS_5GsmRkePyMsWJKZ8kktRM9kf3KYPssoAfe_zyOSLn60iGNcMzoUVyCzT7s1Ke68OkIMz=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.nexon.azurpromilia&hl=ko&gl=kr",
       "recentChanges": ""
+    }
+  },
+  "6746192853": {
+    "researchedAt": "2026-11-29T07:46:00.509Z",
+    "verified": false,
+    "data": {
+      "verified": false,
+      "category": "매출 이벤트",
+      "short": "블프·사이버먼데이 이벤트 등 스토어 업데이트 기반 추정(기사 미확인)",
+      "summary": "이번 23계단 상승의 직접 원인을 다룬 최신 한국어 기사는 찾지 못했다. 검색된 기사는 2025년 출시 무렵의 구글 매출 30위 진입과 블레이드 키우기 컬래버 효과를 다룬 것이라 현재 상승의 근거로 쓸 수 없다. 제공된 스토어 업데이트 내역에 블랙 프라이데이·사이버 먼데이 이벤트와 길드 레이드 정규 시즌이 포함되어 있어, 연말 할인 이벤트성 매출 증가가 상승 요인일 가능성이 높다고 추정한다. 다만 이는 추측이므로 실제 매출 데이터나 기사로 확인이 필요하다.",
+      "articles": [],
+      "icon": "https://play-lh.googleusercontent.com/32hdADT1diPHMRQB8Yc9hWNLeSKpUVAn1_289IXeYZ8IijrbPvvI-TlQIzN9Gyk2e_nONde2DaM9zKNyX_na4R4=w128",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/611ar_RDT7F8Ri2k6MZdcqfPMAMzCtPdqUr_Bh120pV5IE94PYidu10OGd44Gv7sIPidOtBGcIqkt14CQCbg=w400",
+        "https://play-lh.googleusercontent.com/Ft4BDOFpJRN7SUwjYD9IuCGUmmB9OANcOfL_Z9r9Xv0wYZY2bKNkRaivv4JDoXM5LlN50kE5ik1ZnS8WlC30nDU=w400",
+        "https://play-lh.googleusercontent.com/iQQ780oFn2dyqT2zuFwF2mcgBXVlgZ-2OXpx5Mlf-YjYxXtpLl18_XNu-tN_ETiX_5YYesWayLIWJ8tt424=w400",
+        "https://play-lh.googleusercontent.com/NtNHIvJr-W9WUB0xNvkI17RuJkbeoKwEqPLf-Kt2M4SM2loG5__8ZZQzva8lUxraf5HJ6Sl3BLaY7GGrDwit9us=w400"
+      ],
+      "video": "https://www.youtube.com/embed/ruupaIFxlzc?vq=large&rel=0&autohide=1&showinfo=0",
+      "videoImage": "https://play-lh.googleusercontent.com/5-P1jRBb6lW25kLF6Df6QYXTX_jXZDnLIBCiAGnYqD_rLw_zOtZ2K8qLGc9g1q6w3i4ZHAp-9aC56QZW4pcD=w480",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.billionairegames.serares&hl=ko&gl=kr",
+      "recentChanges": "- 블랙 프라이데이 이벤트.<br>- 사이버 먼데이 이벤트.<br>- 길드 레이드 정규 시즌.<br>- 개선 사항.<br>- 버그 수정."
     }
   }
 }

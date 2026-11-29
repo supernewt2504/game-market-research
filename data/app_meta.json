@@ -9838,7 +9838,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202202/22/IF1423503515920140107191554/0000755523/img/original/0000755523_DP000101_20220222115921.jpg",
     "released": "2021.07.15",
     "developer": "Galaxy Play Technology Limited",
-    "country": null,
+    "country": "HK",
     "source": "kr-onestore",
     "title": "더 워킹데드: 서바이버즈"
   },
@@ -10046,7 +10046,7 @@
   "com.easybrain.arrow.puzzle.game": {
     "released": "2026.01.09",
     "developer": "Easybrain",
-    "country": null,
+    "country": "MT",
     "icon": "https://play-lh.googleusercontent.com/b--9J_VPY-VBj6ZAYDkXBZIni5JSi44_tFOeJ_HW3uVnxw1XNIkUvHF8qT9V6aLzyK_W4U5EAlDoofjjOfqWXQ=w48",
     "source": "google"
   },
@@ -10067,7 +10067,7 @@
   "6834689285": {
     "released": "2026.11.21",
     "developer": "Sungwon Lee",
-    "country": null,
+    "country": "KR",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/b4/80/bfb480d2-5ee2-64e8-9aae-2e511481c17c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -10207,7 +10207,7 @@
   "com.enp.mergezombie.google": {
     "released": "2026.11.16",
     "developer": "ENP GAMES Co., Ltd",
-    "country": null,
+    "country": "KR",
     "icon": "https://play-lh.googleusercontent.com/6_IcPD3qUNOVC_4UG7457GO7DZll938I3t-lCYPXz4qwnsjPEsRYRubLOEtigthtaP5Qd6gRB-Deu9dGNntpLw=w48",
     "source": "google"
   },
@@ -10326,7 +10326,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/25/SE202605051636411140068919/0001008282/ko/img/original/0001008282_20261125180217.png",
     "released": "2026.11.26",
     "developer": "룽야오게임즈",
-    "country": null,
+    "country": "CN",
     "source": "kr-onestore",
     "title": "원피스: 최종결전"
   },
@@ -10382,7 +10382,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/21/SE202610131818124590070956/0001013202/ko/img/original/0001013202_20261121212930.png",
     "released": "2026.11.24",
     "developer": "빌드업크루",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "해적냥 - 방치형 키우기 RPG"
   },
@@ -10521,7 +10521,7 @@
   "one:legendsreborndteif": {
     "icon": "https://play-lh.googleusercontent.com/LbUIZKnQUPt3MvFLoVLOLE4sx9THRwq9NwCRQE-BZdfHpFwEM5Rrj6Dj8YoXQuf57AKQ6iJ-7AtkQaQGsPMJAQ=w48",
     "developer": "ACE GAME INTERNATIONAL LIMITED",
-    "country": null,
+    "country": "HK",
     "released": "2025.11.13",
     "url": "https://play.google.com/store/apps/details?id=com.Knight.GrandQuest&hl=ko&gl=kr",
     "appId": "com.Knight.GrandQuest",
@@ -10571,7 +10571,7 @@
   "gal:수학게임덧셈뺄셈곱셈나눗셈": {
     "icon": "https://play-lh.googleusercontent.com/fuIb9hWRfIom9K90-rY0WtnC--HdBexd0dt1BTsFHKryJao4gZA-gIAgWni-tT_BpQNfN3pG8OBYjWiMavxxgA=w48",
     "developer": "RV AppStudios",
-    "country": null,
+    "country": "US",
     "released": "2020.08.25",
     "url": "https://play.google.com/store/apps/details?id=com.rvappstudios.math.games.kids.addition.subtraction.multiplication.division&hl=ko&gl=kr",
     "appId": "com.rvappstudios.math.games.kids.addition.subtraction.multiplication.division",
@@ -10587,5 +10587,12 @@
     "appId": "com.predictions.filter.collection.married",
     "source": "kr-google-match",
     "title": "Prediction Mini Games Filter"
+  },
+  "com.SixtyFiveProductions.ShootTheBox": {
+    "released": "2020.06.06",
+    "developer": "Bruh Games Ltd",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/IwGOrGeRv2cVGlK-wfIZrmg4YFUDIi8nPojiYq18PH9T1UgoeKG7_Bu2oJxl_CkuvdplYpDbEKMzWTQ1peKhxQ=w48",
+    "source": "google"
   }
 }
