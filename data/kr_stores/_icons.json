@@ -99,6 +99,14 @@
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/201808/02/SE201807141408337620028477/0000732268/img/original/0000732268_DP000101_20180802213408.png",
 "released": "2018.08.04"
 },
+"herowarsalliance": {
+"icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202608/26/SE201602140238062270008713/0001008216/ko/img/original/0001008216_20260826231202.png",
+"released": "2026.09.21"
+},
+"i": {
+"icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202509/05/SE202308251113205830062229/0000779560/ko/img/original/0000779560_20250905121635.jpg",
+"released": "2025.01.15"
+},
 "i9인페르노나인": {
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202509/05/SE202308251113205830062229/0000779560/ko/img/original/0000779560_20250905121635.jpg",
 "released": "2025.01.15"
@@ -154,6 +162,10 @@
 "morimens": {
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202603/16/SE202404011626206360063737/0001001789/en/img/original/0001001789_20260316114512.png",
 "released": "2026.03.19"
+},
+"nba2kmobile농구게임": {
+"icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/12/SE202608150359244440069973/0001008350/ko/img/original/0001008350_20261112091833.png",
+"released": "2026.11.17"
 },
 "oncehuman": {
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202502/28/SE202008121128380290052561/0000780754/ko/img/original/0000780754_DP000101_20250228205810.png",
@@ -383,6 +395,10 @@
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202605/11/SE202604131700296330068721/0001005605/ko/img/original/0001005605_20260511122825.png",
 "released": "2026.06.08"
 },
+"누가이돌좀부숴줘": {
+"icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/30/SE202604191925486920068768/0001013743/ko/img/original/0001013743_20261130045308.png",
+"released": "2026.11.28"
+},
 "다크에덴m": {
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202412/26/SE201709141540141890018126/0000728478/ko/img/original/0000728478_DP000101_20241226110144.png",
 "released": "2019.01.30"
@@ -491,6 +507,10 @@
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202610/29/SE202507110432264890066880/0001011539/ko/img/original/0001011539_20261029021306.jpg",
 "released": "2026.11.05"
 },
+"라스트쉘터lastsheltersurvival": {
+"icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/201804/16/SE201512181709252620008252/0000728517/img/original/0000728517_DP000101_20180416164034.png",
+"released": "2018.04.24"
+},
 "라스트어사일럼페스트": {
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202603/16/SE202401161347052530063207/0001004747/ko/img/original/0001004747_20260316213353.jpg",
 "released": "2026.03.24"
@@ -566,6 +586,10 @@
 "마피아42": {
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202603/18/SE201611181801084740013082/0001001413/ko/img/original/0001001413_20260318150406.png",
 "released": "2026.04.10"
+},
+"마피아시티한국어": {
+"icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202002/25/SE201810162226141020031873/0000734783/img/original/0000734783_DP000101_20200225172612.png",
+"released": "2018.11.07"
 },
 "막다보니천하통일": {
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/16/IF1424000861920140306115233/0001008733/ko/img/original/0001008733_20260916112314.png",
@@ -771,6 +795,10 @@
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202511/25/SE201608221537419240011716/0001003194/ko/img/original/0001003194_20251125113927.png",
 "released": "2026.01.16"
 },
+"삼국지전기판": {
+"icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/16/SE202007212129343820052373/0001007763/ko/img/original/0001007763_20261116154441.png",
+"released": "2026.11.29"
+},
 "삼국지전략판": {
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202602/03/SE202007212129343820052373/0000749976/ko/img/original/0000749976_20260203165221.png",
 "released": "2021.02.23"
@@ -794,6 +822,10 @@
 "삼국지타이쿤": {
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/05/SE202608172104527230069999/0001009971/ko/img/original/0001009971_20261005145149.png",
 "released": "2026.10.12"
+},
+"서린잔향의방주": {
+"icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/25/SE202611251248431610072390/0001013482/ko/img/original/0001013482_20261125150022.png",
+"released": "2026.11.27"
 },
 "설레는운빨도깨비": {
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202609/09/SE202608111244565520069918/0001008948/ko/img/original/0001008948_20260909234958.jpg",
@@ -851,6 +883,10 @@
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202607/22/SE202307251506337130062051/0001006315/ko/img/original/0001006315_20260722145957.png",
 "released": "2026.07.24"
 },
+"섹스타매치지루할틈없는리얼야한키": {
+"icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202607/22/SE202307251506337130062051/0001006315/ko/img/original/0001006315_20260722145957.png",
+"released": "2026.07.24"
+},
 "소녀x헌터": {
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202305/08/SE201602191405590330008750/0000753918/ko/img/original/0000753918_DP000101_20230508171907.jpg",
 "released": "2021.05.17"
@@ -861,6 +897,10 @@
 },
 "소년가행턴제수집형rpg": {
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/14/SE201412291732471160004634/0001006488/ko/img/original/0001006488_20261014164846.png",
+"released": "2026.09.02"
+},
+"소드앤프론티아": {
+"icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202607/31/SE202205132150509290059012/0001007471/ko/img/original/0001007471_20260731112951.jpg",
 "released": "2026.09.02"
 },
 "소울오브크라임": {
@@ -1119,6 +1159,10 @@
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202609/07/SE201909171705157400047760/0001007297/ko/img/original/0001007297_20260907123422.jpg",
 "released": "2026.09.08"
 },
+"용사vs마왕": {
+"icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/18/SE202610211633110610071183/0001012946/ko/img/original/0001012946_20261118171532.png",
+"released": "2026.11.27"
+},
 "용칼이키우기용가리알무한지급": {
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202507/21/SE201909171705157400047760/0001000353/ko/img/original/0001000353_20250721122803.jpg",
 "released": "2025.07.03"
@@ -1166,6 +1210,10 @@
 "유비군단키우기삼국지군단서바이벌": {
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/12/SE202610060040287300070797/0001012464/ko/img/original/0001012464_20261112000540.png",
 "released": "2026.11.11"
+},
+"의지의히어로": {
+"icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202507/09/SE202505122001536580066506/0001000899/ko/img/original/0001000899_20250709163527.png",
+"released": "2025.07.18"
 },
 "이것이삼국지다": {
 "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/06/SE202407111318497980064305/0001006079/ko/img/original/0001006079_20260606150240.png",
