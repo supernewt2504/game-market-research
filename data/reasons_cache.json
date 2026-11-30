@@ -328,14 +328,19 @@
     }
   },
   "1117270703": {
-    "researchedAt": "2026-11-27T03:20:01.249Z",
+    "researchedAt": "2026-11-30T14:47:06.225Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "기타",
-      "short": "스토어 업데이트는 버그 수정뿐, 순위 상승 원인 미확인",
-      "summary": "검색 결과에서 한국어 기사는 찾지 못했습니다. 일본 매체 gamebiz의 2026년 6~7월 앱스토어 순위 보도에서는 eFootball이 월드컵 연계 'The Football Festival Campaign'으로 여러 주 연속 首位를 기록한 것으로 나타나지만, 이는 이번 11계단 상승 시점과 일치하는지 확인되지 않았습니다. 제공된 스토어 업데이트 내역은 '버그를 수정했습니다'뿐이라 이번 상승의 구체적 원인은 판단할 수 없어 verified=false로 둡니다.",
-      "articles": [],
+      "category": "매출 이벤트",
+      "short": "블랙프라이데이 할인 캠페인 추정, 직접 근거 미확인",
+      "summary": "스토어 업데이트 내역은 버그 수정뿐이라 순위 상승을 설명하지 못합니다. 검색으로 찾은 기사 중 한국어 기사는 없었고, 이번 주기 한국 매출 차트를 다룬 자료도 확인되지 않았습니다. 가장 가까운 자료는 2026년 11월 26일 기준 블랙프라이데이 캠페인 마지막 3주차 시작을 알리는 영문 기사로, 플래티넘 티켓으로 5000 eFootball 코인을 받을 기회 등 할인·보상 이벤트가 진행 중이라고 전합니다. 따라서 이벤트가 매출 상승에 기여했을 가능성은 있으나 13위 기록과의 직접 연관은 입증되지 않아 verified=false로 둡니다.",
+      "articles": [
+        {
+          "title": "eFootball Schedule Maintenance Today 26 November 2026: What's New Coming Today",
+          "url": "https://www.sportsdunia.com/esports/efootball-schedule-maintenance-today-26-november-2026"
+        }
+      ],
       "icon": "https://play-lh.googleusercontent.com/jn-jaGEFUPiu0dBP9O6PjiRk-BCwFFLm0RdeOjLH-qLYjhHJlzNBMgl3Sah24htajj67_fdve-DzGsqmMUx1tqQ=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/CfFU4pqBrg8fQRMF6uXwiHY_xSFkT3O-BKkiOITrEQ6XxOe0RDg3O9o3H4d9RT7z4ZEU2C3mv3GUU6wTMGNVB_0=w400",
@@ -971,13 +976,13 @@
     }
   },
   "1507872328": {
-    "researchedAt": "2026-11-25T03:48:33.227Z",
+    "researchedAt": "2026-11-30T14:46:49.738Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "원인 기사 미확인; 스토어 업데이트는 버그 수정 위주(추정 근거 약함)",
-      "summary": "순위 상승을 직접 설명하는 최신 한국어 기사를 찾지 못했다. 제공된 스토어 업데이트 내역은 버그 수정과 UI/UX 최적화뿐이라 순위 급상승의 직접 원인으로 보기 어렵다. 공식 홈페이지에 2026년 10월 16일자로 '2026 단풍 시리즈'(10/19~11/15)와 제9회 홀덤 마스터스(총상금 24억 GTD) 안내가 게시되어 있어 이벤트성 매출 증가 가능성이 있으나, 이를 순위 상승 원인으로 확인한 자료는 없어 추정에 그친다.",
+      "short": "기사 미확인, 버그 수정만 확인돼 원인 특정 불가",
+      "summary": "이번 13계단 상승의 직접 원인을 다룬 최신 한국어 기사는 찾지 못했다. 제공된 최근 스토어 업데이트 내역은 버그 수정과 UI/UX 최적화뿐이라 순위 상승을 설명하지 못한다. 검색에서 나온 토너먼트 상금 상향 및 일정 재배치 공지는 약 7개월 전 내용이라 이번 상승의 원인으로 확정할 수 없어, 원인은 미확인 상태로 둔다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/QQVS3cmt_fMF91ecz8fHExUP_VJUty-9dCmA7sOZQR3086-4nD-2ANOA2cOkFeiHt5eFW55CZJGpiaO_BahNZA=w128",
       "screenshots": [
@@ -988,7 +993,7 @@
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.zempot.wplpoker&hl=ko&gl=kr",
-      "recentChanges": "■ 업데이트 내용<br><br>버그 수정 및 최적화<br>- 버그 수정 및 UI/UX 최적화가 적용되었습니다."
+      "recentChanges": "■ 업데이트 내용<br><br>버그 수정<br>- 기타 버그 수정 및 UI/UX 최적화가 적용되었습니다.<br>"
     }
   },
   "1509450845": {
@@ -1440,13 +1445,13 @@
     }
   },
   "1643509748": {
-    "researchedAt": "2026-11-24T03:04:59.474Z",
+    "researchedAt": "2026-11-30T14:46:55.243Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "기타",
-      "short": "스토어 업데이트 공지만 확인, 순위 상승 원인 미확인",
-      "summary": "검색에서는 이 게임의 순위 상승을 직접 다룬 최신 한국어 기사를 찾지 못했다. 제공된 최근 업데이트 내역은 새 버전 출시와 성능 최적화, 콘텐츠 개선을 언급하는 일반적인 문구뿐이라 특정 신규 콘텐츠나 이벤트를 확인할 수 없다. 따라서 5계단 상승의 구체적 원인은 확정하지 못했으며, 업데이트에 따른 일반적 노출 증가로 추정만 가능하다.",
+      "category": "컨텐츠 업데이트",
+      "short": "신규 버전 출시 추정, 구체 원인 기사 미확인",
+      "summary": "최신 한국어 기사는 찾지 못했습니다. 스토어 업데이트 내역은 새 버전 출시와 성능 최적화, 콘텐츠 제공을 언급하는 일반적인 문구뿐이라 11계단 상승의 직접 원인으로 확정하기 어렵습니다. 따라서 최근 버전 업데이트가 순위 상승과 관련이 있을 가능성은 있으나, 이벤트나 콜라보 등 구체적 원인은 검증되지 않았습니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/eAeYjdl3YeCgqPktbVbMp5APjT1QaCwI1dNEnTXoM2bmcx1KJykj7GDTFuPwIYara9BItd22stpDtydbyenrbg=w128",
       "screenshots": [
@@ -2142,13 +2147,13 @@
     }
   },
   "6503603603": {
-    "researchedAt": "2026-11-18T14:47:36.552Z",
+    "researchedAt": "2026-11-30T14:46:43.071Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "한국어 기사 미확인, 스토어 문구만 있어 원인 불명확",
-      "summary": "검색으로는 이 게임의 순위 상승을 다룬 최신 한국어 기사를 찾지 못했다. 제공된 스토어 업데이트 내역은 '신나는 이벤트가 계속되니 기대해 주세요'라는 일반적 문구뿐이라 구체적 이벤트나 프로모션을 특정할 수 없다. 앱스토어 버전 기록에서도 1.21.0, 1.22.0 등 잦은 업데이트가 확인되지만 매출 순위 상승과의 직접적 연결은 입증되지 않아 원인은 추정 단계다.",
+      "short": "원인 기사 미확인, 스토어 '진행 중 이벤트' 문구만 확인",
+      "summary": "이 게임의 원인을 설명하는 최신 한국어 기사는 찾지 못했다. 검색된 자료는 월간 매출 순위표뿐이어서, 순위 변동 수치만 확인되고 상승 이유는 나와 있지 않다. 스토어 최근 업데이트 내역에는 '신나는 이벤트가 계속된다'는 문구만 있어 이벤트가 상승 요인일 가능성이 있으나 구체적 내용이 확인되지 않아 단정할 수 없다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/uVjVMEJrhT-xRoUtKIUj8tOVSbCWw4IsRHaTDYICRNjQycUj6SucVpeoAPiNZWeJ5JuzIt_ZZRo1X1pW6XJFAQE=w128",
       "screenshots": [
@@ -2355,13 +2360,13 @@
     }
   },
   "6448786147": {
-    "researchedAt": "2026-11-25T03:48:25.921Z",
+    "researchedAt": "2026-11-30T14:46:30.684Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "기타",
-      "short": "특수 열쇠 연동 추가, 순위 상승과 직접 인과 불명확",
-      "summary": "검색된 기사는 2024년 전후의 매출 1위 기록이나 광고 전략을 다루며, 이번 7계단 상승(현재 30위)을 설명하는 최신 기사는 찾지 못했다. 따라서 근거는 스토어 업데이트 내역뿐이며, 이번에 추가된 특수 열쇠 연동 방식과 계정 화면의 패스키 관리 기능이 매출 순위 상승을 이끌었다고 단정할 수 없다. 기록상 확인 가능한 신규 기능은 로그인·계정 관련 변경이므로 상승 원인은 추가 확인이 필요하다.",
+      "category": "컨텐츠 업데이트",
+      "short": "특수 열쇠 연동 추가 업데이트 확인, 상승 원인은 미확인",
+      "summary": "최근 기사 검색에서는 이번 25계단 상승을 직접 설명하는 기사를 찾지 못했다. 검색된 기사는 2024년 전후의 매출 1위 기록과 광고 성과를 다룬 것이라 현재 순위 변동의 근거로 쓸 수 없다. 스토어 업데이트 내역에는 특수 열쇠 연동 방식과 패스키 관리 기능의 신규 추가만 있어, 이것이 순위 상승을 이끌었다고 단정할 근거는 없다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pugw09Lkr4dsuVQWRFVp82xe9YXD1ST5wPJRS-aj2Msr5oq297sR0KESQUHLgwR-e5IyHwnqTe_f00FAokXlGMc=w128",
       "screenshots": [
@@ -2620,13 +2625,13 @@
     }
   },
   "6753862216": {
-    "researchedAt": "2026-11-25T03:48:19.085Z",
+    "researchedAt": "2026-11-30T14:46:37.415Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "새 레벨·스토리 추가와 최적화 업데이트로 상승 추정",
-      "summary": "검색으로는 순위 상승 원인을 다룬 최신 한국어 기사를 찾지 못했습니다. 스토어 업데이트 내역에는 새 레벨(재료 합성과 손님 응대), 새 스토리 챕터, 버그 수정과 성능 개선이 포함되어 있어 이것이 상승 요인일 가능성이 있습니다. 다만 이는 업데이트 내역에 근거한 추정이며, 확인된 원인은 아닙니다.",
+      "short": "신규 레벨·스토리 업데이트 및 광고 물량 확대 추정",
+      "summary": "검색으로 순위 상승 원인을 직접 다룬 최신 한국어 기사는 찾지 못해, 제공된 스토어 업데이트 내역을 근거로 판단했습니다. 업데이트 내역에는 새로운 머지 레벨, 새로운 스토리 챕터, 버그 수정 및 성능 개선이 포함되어 있어 콘텐츠 업데이트가 상승의 주요 계기였을 가능성이 있습니다. 다만 중국어 분석 자료에는 광고 집행 규모가 전작보다 크다는 내용이 있으나 이는 제3자 추정치이며, 매출 상승의 직접 원인으로 확정할 수는 없습니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/y0kOATNKVF67UuEBd6CbSczEm9VugaSiWgz0uGyPBBH6OfYRgFVUM0x2W7vj-fTWcGfpIz5tolxsOX5c3e0hJg=w128",
       "screenshots": [
@@ -5435,6 +5440,28 @@
       "videoImage": "https://play-lh.googleusercontent.com/5-P1jRBb6lW25kLF6Df6QYXTX_jXZDnLIBCiAGnYqD_rLw_zOtZ2K8qLGc9g1q6w3i4ZHAp-9aC56QZW4pcD=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.billionairegames.serares&hl=ko&gl=kr",
       "recentChanges": "- 블랙 프라이데이 이벤트.<br>- 사이버 먼데이 이벤트.<br>- 길드 레이드 정규 시즌.<br>- 개선 사항.<br>- 버그 수정."
+    }
+  },
+  "net.kernys.aooni": {
+    "researchedAt": "2026-11-30T14:47:12.374Z",
+    "verified": false,
+    "data": {
+      "verified": false,
+      "category": "콘텐츠 업데이트",
+      "short": "마법고 신규 업데이트·크리스마스 이벤트로 Google 매출 6계단 상승(스토어 내역 기준)",
+      "summary": "최신 한국어 기사에서는 이번 6계단 상승의 원인을 확인하지 못했다. 검색된 기사들은 2018년 구글플레이 매출 순위 역주행이나 여름 방학 성수기 상승 등 과거 사례를 다루고 있어 현재 순위 변동과 직접 연결되지 않는다. 따라서 스토어 업데이트 내역에 나온 '다시 만나는 마법고, [용과 마법사의 약속]'과 '크리스마스 전야제 : 크리스마스 익스프레스 2' 등 콘텐츠·이벤트 업데이트가 상승 요인일 가능성이 있으나, 이는 추정이며 검증되지 않았다.",
+      "articles": [],
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb4IeAz_3qK2jAUC_18TFJA1LQEo7oC3D7VcRMB0maKKlo_Sr8RQVHJigOzRRUDtv-y1_FR82Lx-YxmYs9KksJD0wSI=w128",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/-08zHi2OUFyyiHQSV01JE9P04POtu85ceCKaHOEpDkIObaNi5XWPec8Dkwq5QiqV_3TEDIw6IyPgRZhJsKnBmQ=w400",
+        "https://play-lh.googleusercontent.com/-zc25hl0NS0lAjAR49CZNGU3qI9vmT7PYHcV9vtg_f7eubgCREG9dmvrLhB4rqUKh2bvAKSXORPR6B32t5Dv2w=w400",
+        "https://play-lh.googleusercontent.com/RVi8jxFbp-xhLs_96cTyMzVrk9ddn2nTZ2aZPDk4X1aAXI3RcVGGv5GyUpHB5NFbYR95kI6UwTP7SKJUiBFW=w400",
+        "https://play-lh.googleusercontent.com/vgN7b2HhCzsLAcpWI51HilWToLnUf5Fa8qzlQCYBVD2gs0eAr9kJan11HankPkYBCZ3QrU_AtATLEWkquzWEpg=w400"
+      ],
+      "video": "https://www.youtube.com/embed/UuJoHFlFUNY?vq=large&rel=0&autohide=1&showinfo=0",
+      "videoImage": "https://play-lh.googleusercontent.com/2wT0t3GtMzbvsn1Wk31tw1XSuR1E5ljoiDG2M7Mi9EGyGAVln6P9Tr4uU4nai3Tee33WoGjzyz9M9zePdMrKBA=w480",
+      "storeUrl": "https://play.google.com/store/apps/details?id=net.kernys.aooni&hl=ko&gl=kr",
+      "recentChanges": "- 다시 만나는 마법고, [용과 마법사의 약속]<br>- 크리스마스 전야제 : 크리스마스 익스프레스 2<br>- 어썸 스타일 : 동화나라"
     }
   }
 }

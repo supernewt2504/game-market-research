@@ -5991,7 +5991,7 @@
   "gal:countryballsworldwar": {
     "developer": "MAD PIXEL GAMES LTD",
     "url": "https://play.google.com/store/apps/details?id=state.countryballs.dictators.io&hl=ko&gl=kr",
-    "country": null,
+    "country": "GB",
     "source": "kr-google-match",
     "title": "Country Balls: World War",
     "released": "2022.07.27",
@@ -9983,7 +9983,7 @@
   "6833913632": {
     "released": "2026.11.16",
     "developer": "Avalon Entertainment Co., Limited",
-    "country": null,
+    "country": "HK",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/e4/75/73e4755e-2cec-b40f-be31-8a305968dbc0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -10081,7 +10081,7 @@
   "com.sortingwater.game.android": {
     "released": "2025.09.29",
     "developer": "Shoyo Mobi Tech Limited",
-    "country": null,
+    "country": "HK",
     "icon": "https://play-lh.googleusercontent.com/m00c5IxxT8kthS8kDuhg6nDQAODTskWhL6UKHrV9YY3NVBoAbe_V5Shva8-aKrKNjWRVpBGosUfhAvj6d3ev=w48",
     "source": "google"
   },
@@ -10462,7 +10462,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202611/10/SE201909171705157400047760/0001010800/ko/img/original/0001010800_20261110155757.jpg",
     "released": "2026.11.26",
     "developer": "추천",
-    "country": null,
+    "country": "US",
     "source": "kr-onestore",
     "title": "올림포스X아스가르드 총력전"
   },
@@ -10594,5 +10594,275 @@
     "country": null,
     "icon": "https://play-lh.googleusercontent.com/IwGOrGeRv2cVGlK-wfIZrmg4YFUDIi8nPojiYq18PH9T1UgoeKG7_Bu2oJxl_CkuvdplYpDbEKMzWTQ1peKhxQ=w48",
     "source": "google"
+  },
+  "com.sopt.mafia42.client": {
+    "released": "2014.02.07",
+    "developer": "TEAM42",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/WDmskcXWZg3KGLKdTd4DOAmMCfO3fuV7J3-074To22GFvVaFVE3Nyu-RJdVTrG4hqMD7AK5oKm3-0uzhj80cWzs=w48",
+    "source": "google"
+  },
+  "dovi.darkhero.survival": {
+    "released": "2026.08.14",
+    "developer": "Dovi Games",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/J6nO9rVepFI69dwZJCExUx_LItQAKyTCMIHzS_zqEyo_WFj_syuRfmJ3JM18b8gEVkWX0Zb2p8nMcpmlhoIGPg=w48",
+    "source": "google"
+  },
+  "com.playstrom.keycap": {
+    "released": "2026.11.25",
+    "developer": "SayGames Ltd",
+    "country": "CY",
+    "icon": "https://play-lh.googleusercontent.com/5lCMnDVbSAa3J46w9bLts9nC6vJJ0M8M_gTjFG5IWzRzKXbp0n2vkHws4BxOdMmPQT4jor8R00M6ilQ6bahldw=w48",
+    "source": "google"
+  },
+  "6757842125": {
+    "released": "2026.11.29",
+    "developer": "Qookka Entertainment Limited",
+    "country": "CN",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/93/b1/5493b136-ceba-ee54-46b4-fdf92c935719/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6829262345": {
+    "released": "2026.11.06",
+    "developer": "Sungki Bae",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/9d/3a/c29d3a6d-77f2-15ed-2a97-1a90aa2d269e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6818054527": {
+    "released": "2026.11.22",
+    "developer": "Pickcel Games",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/6d/18/7f6d1873-d0a8-6741-2d6b-1016cb88117f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6447354150": {
+    "released": "2026.02.11",
+    "developer": "Qookka Entertainment Limited",
+    "country": "CN",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/2d/99/fc2d99a1-48d9-652b-d023-9f75471fe880/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6759788962": {
+    "released": "2026.07.19",
+    "developer": "Century Games Innovation Pte. Ltd.",
+    "country": "CN",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/90/10/c4901060-073f-726b-4d52-c6848ebb94ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:라스트쉘터lastsheltersurvival": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/201804/16/SE201512181709252620008252/0000728517/img/original/0000728517_DP000101_20180416164034.png",
+    "released": "2018.04.24",
+    "developer": "im30.net",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "라스트 쉘터(Last Shelter: Survival)"
+  },
+  "one:파이널삼국지2풍성한신규서버혜택": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202507/10/SE201506040825362880006245/0000752745/ko/img/original/0000752745_20250710114857.png",
+    "released": "2021.04.21",
+    "developer": "(주)게임펍",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "파이널삼국지2: 풍성한 신규서버 혜택"
+  },
+  "one:legendsreborn마지막전투": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202506/17/SE202302211948213840061150/0001001236/ko/img/original/0001001236_20250617152149.jpg",
+    "released": "2025.11.14",
+    "developer": "ACE GAME",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "Legends Reborn: 마지막 전투"
+  },
+  "one:마피아시티한국어": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202002/25/SE201810162226141020031873/0000734783/img/original/0000734783_DP000101_20200225172612.png",
+    "released": "2018.11.07",
+    "developer": "VoyagerOne Pte Ltd",
+    "country": "SG",
+    "source": "kr-onestore",
+    "title": "마피아 시티(한국어)"
+  },
+  "one:nba2kmobile농구게임": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/12/SE202608150359244440069973/0001008350/ko/img/original/0001008350_20261112091833.png",
+    "released": "2026.11.17",
+    "developer": "Cat Daddy Games, LLC",
+    "country": "US",
+    "source": "kr-onestore",
+    "title": "NBA 2K Mobile 농구 게임"
+  },
+  "one:dark디아크": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/02/SE202610151538110010071008/0001010996/ko/img/original/0001010996_20261102142124.png",
+    "released": "2026.11.25",
+    "developer": "boostuniverse",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "D-ARK(디아크)"
+  },
+  "one:서린잔향의방주": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/25/SE202611251248431610072390/0001013482/ko/img/original/0001013482_20261125150022.png",
+    "released": "2026.11.27",
+    "developer": "Windrome Inc",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "서린: 잔향의 방주"
+  },
+  "one:섹스타매치지루할틈없는리얼야한키": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202607/22/SE202307251506337130062051/0001006315/ko/img/original/0001006315_20260722145957.png",
+    "released": "2026.07.24",
+    "developer": "adultfactory19",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "섹스타매치 : 지루할 틈 없는 리얼야한 키"
+  },
+  "one:섹스타그램sextagram시즌8최": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202408/09/SE202307251506337130062051/0000771923/ko/img/original/0000771923_DP000101_20240809215717.png",
+    "released": "2023.09.20",
+    "developer": "adultfactory19",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "섹스타그램 (Sextagram) - 시즌8 최"
+  },
+  "one:누가이돌좀부숴줘": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/30/SE202604191925486920068768/0001013743/ko/img/original/0001013743_20261130045308.png",
+    "released": "2026.11.28",
+    "developer": "happyplayer0914",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "누가 이 돌 좀 부숴 줘"
+  },
+  "one:i": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202509/05/SE202308251113205830062229/0000779560/ko/img/original/0000779560_20250905121635.jpg",
+    "released": "2025.01.15",
+    "developer": "",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "・・I...・・！・！・"
+  },
+  "one:herowarsalliance": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202608/26/SE201602140238062270008713/0001008216/ko/img/original/0001008216_20260826231202.png",
+    "released": "2026.09.21",
+    "developer": "NEXTERS GLOBAL LTD",
+    "country": "CY",
+    "source": "kr-onestore",
+    "title": "Hero Wars: Alliance"
+  },
+  "one:모리멘스morimens": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/21/SE202007212129343820052373/0001001789/ko/img/original/0001001789_20261121002408.png",
+    "released": "2026.03.19",
+    "developer": "Qookka Games",
+    "country": "CN",
+    "source": "kr-onestore",
+    "title": "모리멘스 Morimens"
+  },
+  "one:삼국지전기판": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/16/SE202007212129343820052373/0001007763/ko/img/original/0001007763_20261116154441.png",
+    "released": "2026.11.29",
+    "developer": "",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "삼국지 전기판"
+  },
+  "one:나루토듀얼": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202603/09/SE202408201559146740064628/0001004555/ko/img/original/0001004555_20260309201926.png",
+    "released": "2026.03.17",
+    "developer": "",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "나루토:듀얼"
+  },
+  "one:용사vs마왕": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/18/SE202610211633110610071183/0001012946/ko/img/original/0001012946_20261118171532.png",
+    "released": "2026.11.27",
+    "developer": "슬우",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "용사 vs 마왕"
+  },
+  "one:의지의히어로": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202507/09/SE202505122001536580066506/0001000899/ko/img/original/0001000899_20250709163527.png",
+    "released": "2025.07.18",
+    "developer": "Zplay Games",
+    "country": "CN",
+    "source": "kr-onestore",
+    "title": "의지의 히어로"
+  },
+  "gal:소드앤프론티아": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202607/31/SE202205132150509290059012/0001007471/ko/img/original/0001007471_20260731112951.jpg",
+    "released": "2026.09.02",
+    "developer": "ONEHOUSE LAND",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "소드 앤 프론티아"
+  },
+  "gal:twerkbattlehappybuttockrunninggame": {
+    "icon": "https://play-lh.googleusercontent.com/wyzaifh03h9f7iZlO5dFRhlaWnWfsSSPwmQnkcpmmcsxuIZuI-xSJwGBKNkqbOcEloP_ewB7mjrVlroab5H7VA=w48",
+    "developer": "RAY Games",
+    "country": null,
+    "released": "2024.01.09",
+    "url": "https://play.google.com/store/apps/details?id=com.twerk.bumbootybodyrun&hl=ko&gl=kr",
+    "appId": "com.twerk.bumbootybodyrun",
+    "source": "kr-google-match",
+    "title": "Twerk Booty Bum Body Race 3D"
+  },
+  "gal:mysingingmonsters": {
+    "icon": "https://play-lh.googleusercontent.com/f2AxPcuM4klEXFgWybDZ-xRexNIt1oxsyM3w7xPhxJ5RAXgxzCy3zRHcMFuBqAon078-EINjYpZ-sNhdbC_flA=w48",
+    "developer": "Big Blue Bubble Inc",
+    "country": "US",
+    "released": "2018.04.25",
+    "url": "https://play.google.com/store/apps/details?id=com.bigbluebubble.msmcomposer&hl=ko&gl=kr",
+    "appId": "com.bigbluebubble.msmcomposer",
+    "source": "kr-google-match",
+    "title": "My Singing Monsters Composer"
+  },
+  "gal:spiderheroopenworldgangsterfightergame": {
+    "icon": "https://play-lh.googleusercontent.com/zc4ZYBYFQuiYrJN8q_n_EaOZz3CA2A_Tg3GGiT1c9U05WdZjQc8iRsp9TCasFSbt5LFSE3xqm23IffaYxQq2=w48",
+    "developer": "Embergrove Games Studio",
+    "country": null,
+    "released": "2026.09.15",
+    "url": "https://play.google.com/store/apps/details?id=com.egs.monkey.escape.speed.run&hl=ko&gl=kr",
+    "appId": "com.egs.monkey.escape.speed.run",
+    "source": "kr-google-match",
+    "title": "Spider Hero: Crime Fighter 3D"
+  },
+  "gal:fruitninja2재밌는액션게임": {
+    "icon": "https://play-lh.googleusercontent.com/y_5x4uHflAnuczrQWY2RjfWvUpZhCvWWKzq5QqE6LVBqetu5AY2KycsQCq_Zws4RK14ZlvfPVl8n4y0aMlqcqNE=w48",
+    "developer": "Halfbrick Studios",
+    "country": "AU",
+    "released": "2020.11.05",
+    "url": "https://play.google.com/store/apps/details?id=com.halfbrick.fruitninjax&hl=ko&gl=kr",
+    "appId": "com.halfbrick.fruitninjax",
+    "source": "kr-google-match",
+    "title": "Fruit Ninja 2 - 재밌는 액션 게임"
+  },
+  "gal:초밥의달인레트로원조타이쿤": {
+    "icon": "https://play-lh.googleusercontent.com/wsf7HOtH3WpM7ALqFJASNDCQo8LpfiO4i2qo4W6DUGG963fmVbZSgymZSWCj3PYl7BZgbQofu4aorTgA09hRY2Q=w48",
+    "developer": "Indie Code, Inc.",
+    "country": null,
+    "released": "2026.08.17",
+    "url": "https://play.google.com/store/apps/details?id=com.indiecode.sushimaster&hl=ko&gl=kr",
+    "appId": "com.indiecode.sushimaster",
+    "source": "kr-google-match",
+    "title": "초밥의달인 : 레트로 원조 타이쿤"
+  },
+  "gal:crazyobbyparkour이지오브비파쿠르레인보우월드메가스킨크래프트허브마인러너게임": {
+    "icon": "https://play-lh.googleusercontent.com/emkAVsfMDU3qqOyjmonP62-1UiFo-wjzud2zcn5Tjzkpzw9gtBckze_BSM4BaB9iv39TQKizhEs97yjlJY6lSw=w48",
+    "developer": "BigBluegendry",
+    "country": null,
+    "released": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bb.obby.world.parkour.madness&hl=ko&gl=kr",
+    "appId": "com.bb.obby.world.parkour.madness",
+    "source": "kr-google-match",
+    "title": "Crazy Obby Parkour Adventures"
+  },
+  "gal:mastersbattleleague": {
+    "icon": "https://play-lh.googleusercontent.com/pFG9unw6YbhmiNHlEBUwj48uC_n_yVm5OX4h6ZvVQ9v0NaFNOWILcUscz0-5TwIw2fN7Z9fd6zYiFsZajCoKZg=w48",
+    "developer": "ActionPay",
+    "country": null,
+    "released": "2024.10.23",
+    "url": "https://play.google.com/store/apps/details?id=auto.chess.battler.mobile.raids.battle.arena.legends.rpg.castles&hl=ko&gl=kr",
+    "appId": "auto.chess.battler.mobile.raids.battle.arena.legends.rpg.castles",
+    "source": "kr-google-match",
+    "title": "League of Masters: Auto Chess"
   }
 }

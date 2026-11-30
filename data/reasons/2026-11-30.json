@@ -1,0 +1,188 @@
+{
+  "1117270703": {
+    "verified": false,
+    "category": "매출 이벤트",
+    "short": "블랙프라이데이 할인 캠페인 추정, 직접 근거 미확인",
+    "summary": "스토어 업데이트 내역은 버그 수정뿐이라 순위 상승을 설명하지 못합니다. 검색으로 찾은 기사 중 한국어 기사는 없었고, 이번 주기 한국 매출 차트를 다룬 자료도 확인되지 않았습니다. 가장 가까운 자료는 2026년 11월 26일 기준 블랙프라이데이 캠페인 마지막 3주차 시작을 알리는 영문 기사로, 플래티넘 티켓으로 5000 eFootball 코인을 받을 기회 등 할인·보상 이벤트가 진행 중이라고 전합니다. 따라서 이벤트가 매출 상승에 기여했을 가능성은 있으나 13위 기록과의 직접 연관은 입증되지 않아 verified=false로 둡니다.",
+    "articles": [
+      {
+        "title": "eFootball Schedule Maintenance Today 26 November 2026: What's New Coming Today",
+        "url": "https://www.sportsdunia.com/esports/efootball-schedule-maintenance-today-26-november-2026"
+      }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/jn-jaGEFUPiu0dBP9O6PjiRk-BCwFFLm0RdeOjLH-qLYjhHJlzNBMgl3Sah24htajj67_fdve-DzGsqmMUx1tqQ=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/CfFU4pqBrg8fQRMF6uXwiHY_xSFkT3O-BKkiOITrEQ6XxOe0RDg3O9o3H4d9RT7z4ZEU2C3mv3GUU6wTMGNVB_0=w400",
+      "https://play-lh.googleusercontent.com/BkLwbQbxSUnf_s3uAI3aNk15hauWxNNLDYIuETSHCoiOrLXyJfq0MI3E8lwyhptP0KKA_e_3If5c6Vc4m6-0Qg=w400",
+      "https://play-lh.googleusercontent.com/lzCZ46EO5QUP3KjILZeUn6cfD9f9bwgIdpeirBD89EEwvwPTXhFYtkgEPSvSM1X13eqO5bGwQsi6qpGb3KBObEk=w400",
+      "https://play-lh.googleusercontent.com/bt0WvJ_qdE_AsSBDGS15bTPw0GokKLBxGAfC3MSXjcZXC_GGg7iwt0sCvSS6ZGarCCciMOREJNufyfmCoQ45iL4=w400"
+    ],
+    "video": "https://www.youtube.com/embed/ukS69modIvI?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/icYdbHP_gF_rgr9UjrpXy5faLDH1Apqozq-EuTbBp7MRRloCw_9Gg7mz--0vWBjYJNGr1xP6PIxFfc8m8_cx7QI=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=jp.konami.pesam&hl=ko&gl=kr",
+    "recentChanges": "버그를 수정했습니다.<br>상세 정보는 게임의 뉴스에서 확인하십시오."
+  },
+  "1507872328": {
+    "verified": false,
+    "category": "기타",
+    "short": "기사 미확인, 버그 수정만 확인돼 원인 특정 불가",
+    "summary": "이번 13계단 상승의 직접 원인을 다룬 최신 한국어 기사는 찾지 못했다. 제공된 최근 스토어 업데이트 내역은 버그 수정과 UI/UX 최적화뿐이라 순위 상승을 설명하지 못한다. 검색에서 나온 토너먼트 상금 상향 및 일정 재배치 공지는 약 7개월 전 내용이라 이번 상승의 원인으로 확정할 수 없어, 원인은 미확인 상태로 둔다.",
+    "articles": [],
+    "icon": "https://play-lh.googleusercontent.com/QQVS3cmt_fMF91ecz8fHExUP_VJUty-9dCmA7sOZQR3086-4nD-2ANOA2cOkFeiHt5eFW55CZJGpiaO_BahNZA=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/W3dlwnwBRc3RXDKpAeMCp8KdWmaMFbaVVwl4e7L510Vx_tcNjM0LpLO7AuZ72sg9oni-MOs8AOuYfqAR2SOn_zI=w400",
+      "https://play-lh.googleusercontent.com/RlULZq3mvBiiI_2DJnjnhGS_4pkJQCnK2k3r56nUpodbuJPpaTby5tQo2z4MCKQb8lESaAsLQhqMFtiUbjYq=w400",
+      "https://play-lh.googleusercontent.com/koibziE9iUY9OP0cX-zuoECDndCmC88ewCInLH5sZqXmm75PDWdFAQekl53b4Yq5vd59aR6P85khYiMVwRFIhHs=w400",
+      "https://play-lh.googleusercontent.com/GtiCgBr-MaItDpkNW6wwClIVmaM2PTcO3vLA7yyE4D7RHjQ3ef21xTHcAWxrb8c73t7A97x8X8j2dh-RRr32Vw=w400"
+    ],
+    "video": null,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.zempot.wplpoker&hl=ko&gl=kr",
+    "recentChanges": "■ 업데이트 내용<br><br>버그 수정<br>- 기타 버그 수정 및 UI/UX 최적화가 적용되었습니다.<br>"
+  },
+  "1643509748": {
+    "verified": false,
+    "category": "컨텐츠 업데이트",
+    "short": "신규 버전 출시 추정, 구체 원인 기사 미확인",
+    "summary": "최신 한국어 기사는 찾지 못했습니다. 스토어 업데이트 내역은 새 버전 출시와 성능 최적화, 콘텐츠 제공을 언급하는 일반적인 문구뿐이라 11계단 상승의 직접 원인으로 확정하기 어렵습니다. 따라서 최근 버전 업데이트가 순위 상승과 관련이 있을 가능성은 있으나, 이벤트나 콜라보 등 구체적 원인은 검증되지 않았습니다.",
+    "articles": [],
+    "icon": "https://play-lh.googleusercontent.com/eAeYjdl3YeCgqPktbVbMp5APjT1QaCwI1dNEnTXoM2bmcx1KJykj7GDTFuPwIYara9BItd22stpDtydbyenrbg=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/a7sDWhMjAf-1kqo4_CJ3wlljIniO9J13mehNjXgF5WDzGC2gXbqhCxpgRMAvDramnVjCHagoQvue6HC3kkZi=w400",
+      "https://play-lh.googleusercontent.com/eefaeKy-p2qTUhfaT0LwotN9ANX_DO14bzpvjscSQ-48_z6aRF_zKCmX-gHPPEqMelfPfv2vVjZ03RHYLpuYCw=w400",
+      "https://play-lh.googleusercontent.com/fFex91x5-WO_qgaX_5ZenRiRsQOdNoGREXhtWywt6f0pP9bpAJY1FGInaz9tdMofSnW2Sw0vpp2-ATFEhf-i=w400",
+      "https://play-lh.googleusercontent.com/fZrvsN8lkYB6VPNe5zKwdJe98OWqPECyuc7a-Mm7hLW3IDJtZfr0OA9beZJBxY2oLKQo9g4qgsYQ9Us-q5mmiw=w400"
+    ],
+    "video": "https://www.youtube.com/embed/Mvd8yCzLLKc?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/qyu7yRExNjiWG1EWJLsnZBypEXrVux2HMRVb-ct6CEE1YxdXiEUf2ahWbcv899S3XWvNq0Fs4JIxg4CAPxL6vA=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.merge.cooking.theme.restaurant.food&hl=ko&gl=kr",
+    "recentChanges": "돌아오신 것을 환영합니다, 셰프님!<br>새 버전의 머지 쿠킹이 출시되었습니다!<br>더 나은 사용자 경험을 위해, 저희는 게임 성능 최적화와 흥미로운 콘텐츠 제공에 힘쓰고 있습니다.<br>게임 플레이 동안 즐거움이 가득하길 바랍니다!<br>게임에 처음 오셨나요? 걱정하지 마세요. 각 단계별 설명을 통해 안내하겠습니다. 저희와 함께 즐겨봐요!"
+  },
+  "6448786147": {
+    "verified": false,
+    "category": "컨텐츠 업데이트",
+    "short": "특수 열쇠 연동 추가 업데이트 확인, 상승 원인은 미확인",
+    "summary": "최근 기사 검색에서는 이번 25계단 상승을 직접 설명하는 기사를 찾지 못했다. 검색된 기사는 2024년 전후의 매출 1위 기록과 광고 성과를 다룬 것이라 현재 순위 변동의 근거로 쓸 수 없다. 스토어 업데이트 내역에는 특수 열쇠 연동 방식과 패스키 관리 기능의 신규 추가만 있어, 이것이 순위 상승을 이끌었다고 단정할 근거는 없다.",
+    "articles": [],
+    "icon": "https://play-lh.googleusercontent.com/pugw09Lkr4dsuVQWRFVp82xe9YXD1ST5wPJRS-aj2Msr5oq297sR0KESQUHLgwR-e5IyHwnqTe_f00FAokXlGMc=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/qCOgHAZXkT9YdtvqDkX_453sWftwT1DodPsAXc2Vq2EQGjcZMQARfW-9taq9Eei5YKYTqddvyAGCtB7SCjCtAA=w400",
+      "https://play-lh.googleusercontent.com/jLqM7XUXlV_rg3XyHaHb6omH0UPqLgbgjiqVy1fu7K-iqTG6PjOBJ6PGuJGXywwr6nQEHUWkxdTgBRUVKVM6=w400",
+      "https://play-lh.googleusercontent.com/-4QLRC6J3YlXxFJ_58yALivhTpPw03vYHIsxIPPpRxIQvOADvP5jb9UY7L-S7kpbPa4tZ5qKwbgq94CtQbG1Vw=w400",
+      "https://play-lh.googleusercontent.com/3gcQQf5_1wbG8Uf29nbFKghOsYM6E1JaVI5hRekhqzwJcP4TMUhM_TrIUNuU5RGUtG45xub_xpo1TutKLbkQ7g=w400"
+    ],
+    "video": null,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&hl=ko&gl=kr",
+    "recentChanges": "[신규 추가]<br>[특수 열쇠] 연동 방식 신규 추가. [계정] 화면에서 특수 열쇠 확인 또는 패스키 관리 가능."
+  },
+  "6753862216": {
+    "verified": false,
+    "category": "컨텐츠 업데이트",
+    "short": "신규 레벨·스토리 업데이트 및 광고 물량 확대 추정",
+    "summary": "검색으로 순위 상승 원인을 직접 다룬 최신 한국어 기사는 찾지 못해, 제공된 스토어 업데이트 내역을 근거로 판단했습니다. 업데이트 내역에는 새로운 머지 레벨, 새로운 스토리 챕터, 버그 수정 및 성능 개선이 포함되어 있어 콘텐츠 업데이트가 상승의 주요 계기였을 가능성이 있습니다. 다만 중국어 분석 자료에는 광고 집행 규모가 전작보다 크다는 내용이 있으나 이는 제3자 추정치이며, 매출 상승의 직접 원인으로 확정할 수는 없습니다.",
+    "articles": [],
+    "icon": "https://play-lh.googleusercontent.com/y0kOATNKVF67UuEBd6CbSczEm9VugaSiWgz0uGyPBBH6OfYRgFVUM0x2W7vj-fTWcGfpIz5tolxsOX5c3e0hJg=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/lnPJ43yjtryy3ba7hI5emzvpVS3mnJF9sUGUH4ueaIg5g_vajOzQZeWCPjJ9dp_N95NCxWa90Uh0feQCMSbQMQ=w400",
+      "https://play-lh.googleusercontent.com/CpiNQEEPXrl4uD9sBqqSnXWvWJxocghwccJGtyEmYA1kT3Q1u872DZz0z_zZ8npTlD9lk0zLfHrGK0ahkfoAtw=w400",
+      "https://play-lh.googleusercontent.com/VrH-_sEVNiSgGDU_yPXqFA8DLdj3qFWzku8RgngSGp2wXpVybPVzCSMaCbhY0iuV1VHTeZszy-Hq1BWrS2iX7w=w400",
+      "https://play-lh.googleusercontent.com/bmMAsdJZn5i2VuKa5bvsaMVYO6i6CJUyorkfDqbmoSVc5ZdmfLfU3RNeZjTNZKMSFDt0BJwJwtDJYsvjwCnu_A=w400"
+    ],
+    "video": "https://www.youtube.com/embed/QqIs3kqWK10?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/Hm_oqX7-lDqYT7e5M11rC_CjlTqe77ISfKNWduvaCbqWk37MWuMcW5WlTFjO21zXta2KCkOnoCs3zxWhSAA6zA=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.merge.game.foodstars&hl=ko&gl=kr",
+    "recentChanges": "푸드스타을 즐기고 계신가요? 🥘 최고의 머지 쿠킹 퍼즐 게임이 업데이트되었습니다!<br>🆕 새로운 소식:<br>• 새로운 레벨: 맛있는 재료를 합성하고 손님을 맞이하세요! 🧁<br>• 새로운 스토리: 레스토랑의 새로운 챕터를 확인하세요. 📖<br>• 최적화: 버그 수정 및 성능 향상. 🛠️<br>지금 업데이트하고 최고의 셰프가 되어보세요! 🌟"
+  },
+  "6503603603": {
+    "verified": false,
+    "category": "기타",
+    "short": "원인 기사 미확인, 스토어 '진행 중 이벤트' 문구만 확인",
+    "summary": "이 게임의 원인을 설명하는 최신 한국어 기사는 찾지 못했다. 검색된 자료는 월간 매출 순위표뿐이어서, 순위 변동 수치만 확인되고 상승 이유는 나와 있지 않다. 스토어 최근 업데이트 내역에는 '신나는 이벤트가 계속된다'는 문구만 있어 이벤트가 상승 요인일 가능성이 있으나 구체적 내용이 확인되지 않아 단정할 수 없다.",
+    "articles": [],
+    "icon": "https://play-lh.googleusercontent.com/uVjVMEJrhT-xRoUtKIUj8tOVSbCWw4IsRHaTDYICRNjQycUj6SucVpeoAPiNZWeJ5JuzIt_ZZRo1X1pW6XJFAQE=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/wLjCWTU4UaNYQciL0FLd9Xkq7gG8lgQ1CpN6tiIRAlq0MZVvN54hmJ5XkeoK0Y0E2NkV4DIBMefg40AqHrQ-Sg=w400",
+      "https://play-lh.googleusercontent.com/F8vVcSlG9bpOh-tAQ_sGeTzv31oUHEAdcipmsFLbpAnS-QKRmZMHJk9H0g_i_HBtYr1KNbwsjmmrNAJIQg9epiU=w400",
+      "https://play-lh.googleusercontent.com/46nUDY7I6lLvUG-33PRBBeaY4_3aP7vjU4oPZMRsQUuB0ildq0T1ytb_4mJ82Ujcr3MKwCZB_C_qv6Kf5m6L=w400",
+      "https://play-lh.googleusercontent.com/J0zyydzzsQkCo6GoaaZOLiIl7AxRaExRBTzhgpAwbPgT1O4cJ5kItGrLOB5ahx5O_gJ2ViUYfsD5KcnE6fKY=w400"
+    ],
+    "video": null,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.cedargames.mysterytown&hl=ko&gl=kr",
+    "recentChanges": "신나는 이벤트가 계속되니, 기대해 주세요!"
+  },
+  "net.kernys.aooni": {
+    "verified": false,
+    "category": "콘텐츠 업데이트",
+    "short": "마법고 신규 업데이트·크리스마스 이벤트로 Google 매출 6계단 상승(스토어 내역 기준)",
+    "summary": "최신 한국어 기사에서는 이번 6계단 상승의 원인을 확인하지 못했다. 검색된 기사들은 2018년 구글플레이 매출 순위 역주행이나 여름 방학 성수기 상승 등 과거 사례를 다루고 있어 현재 순위 변동과 직접 연결되지 않는다. 따라서 스토어 업데이트 내역에 나온 '다시 만나는 마법고, [용과 마법사의 약속]'과 '크리스마스 전야제 : 크리스마스 익스프레스 2' 등 콘텐츠·이벤트 업데이트가 상승 요인일 가능성이 있으나, 이는 추정이며 검증되지 않았다.",
+    "articles": [],
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb4IeAz_3qK2jAUC_18TFJA1LQEo7oC3D7VcRMB0maKKlo_Sr8RQVHJigOzRRUDtv-y1_FR82Lx-YxmYs9KksJD0wSI=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/-08zHi2OUFyyiHQSV01JE9P04POtu85ceCKaHOEpDkIObaNi5XWPec8Dkwq5QiqV_3TEDIw6IyPgRZhJsKnBmQ=w400",
+      "https://play-lh.googleusercontent.com/-zc25hl0NS0lAjAR49CZNGU3qI9vmT7PYHcV9vtg_f7eubgCREG9dmvrLhB4rqUKh2bvAKSXORPR6B32t5Dv2w=w400",
+      "https://play-lh.googleusercontent.com/RVi8jxFbp-xhLs_96cTyMzVrk9ddn2nTZ2aZPDk4X1aAXI3RcVGGv5GyUpHB5NFbYR95kI6UwTP7SKJUiBFW=w400",
+      "https://play-lh.googleusercontent.com/vgN7b2HhCzsLAcpWI51HilWToLnUf5Fa8qzlQCYBVD2gs0eAr9kJan11HankPkYBCZ3QrU_AtATLEWkquzWEpg=w400"
+    ],
+    "video": "https://www.youtube.com/embed/UuJoHFlFUNY?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/2wT0t3GtMzbvsn1Wk31tw1XSuR1E5ljoiDG2M7Mi9EGyGAVln6P9Tr4uU4nai3Tee33WoGjzyz9M9zePdMrKBA=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=net.kernys.aooni&hl=ko&gl=kr",
+    "recentChanges": "- 다시 만나는 마법고, [용과 마법사의 약속]<br>- 크리스마스 전야제 : 크리스마스 익스프레스 2<br>- 어썸 스타일 : 동화나라"
+  },
+  "6504389641": {
+    "verified": true,
+    "category": "컨텐츠 업데이트",
+    "short": "서비스 100일 페스타·길드 콘텐츠 추가로 매출 순위 반등",
+    "summary": "모바일인덱스 집계 기준으로 이 게임은 11월 초 3~4위권에서 14일부터 구글 플레이 매출 2위로 올라섰다. 상승의 중심에는 서비스 100일을 앞두고 11일 전야제로 시작된 '100일 페스타'와 출석·미션 이벤트가 있다. 같은 기사는 요새전과 신규 서버 휘페리온 등 길드 콘텐츠 일정도 상승 요인으로 꼽았다. 다만 이 기사는 구글 플레이 순위를 중심으로 다루며, 앱스토어 8위 기준의 상승 원인은 직접 확인되지 않았다.",
+    "articles": [
+      {
+        "title": "구글 플레이 스토어 매출 2위 제우스 오만의 신 100일 페스타 흥행",
+        "url": "https://www.sano.co.kr/%EA%B5%AC%EA%B8%80-%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%8A%A4%ED%86%A0%EC%96%B4-%EB%A7%A4%EC%B6%9C-2%EC%9C%84-%EC%A0%9C%EC%9A%B0%EC%8A%A4-%EC%98%A4%EB%A7%8C%EC%9D%98-%EC%8B%A0-100%EC%9D%BC-%ED%8E%98"
+      }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/Cn3mFHKMLbpjEBSZGiCKysZpRKXYNm5CH4vGFBLUMpWtZ7gk_2ONDoqAfJ6OIh_V-Lm3d8uZOmzKoAFdQxW4=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/4p7o8ypOMMsxlVT7JlKapxVC3F7KVyLpgXf-AL3FYZvcF6GDNPEYXReAYZqFqCtkTTsK2UsDDd8B_rwtTdp1aA=w400",
+      "https://play-lh.googleusercontent.com/TWBVQGor988tWjH0G-_pNHJmPLSo06RP4vFFuA1gs4JaXZmOvRV9EPN6Fc8zH8fFnwLZ3AppCvhKEKyMFxI3=w400",
+      "https://play-lh.googleusercontent.com/c5Tn2Wt6aS7TLGpvPwKf7lpBDI8iVUi50IYxmfG8aKawDTbEoGqkNjdbl-O3WylT2diQuyuZktXBp599O9I5WA=w400",
+      "https://play-lh.googleusercontent.com/fdR-3a2EaERsE5G-b_TzMUCXDbWwFUvWJnBzFgaRTpnOCEfTcf7EHHrF--fPIxB1KmKD_At0-sVglVtEo0HqkZw=w400"
+    ],
+    "video": "https://www.youtube.com/embed/7CChdbzWqyk?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/ao3XuPoyYHucR0I2z38AieWX6CDhjtz5jzET1UbPTnob_9WGgqN7IKCGqaEns0F9xYAlXboKMrOgLtjpyAMp=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.com2us.es.android.google.kr.normal&hl=ko&gl=kr",
+    "recentChanges": "[콘텐츠 확장 / 개선]<br>- &#39;점령전&#39; 시즌 3 매칭 방식 및 규칙 개편<br>- 교단 상점 및 개인 상점 상품 개편<br>- 길드 콘텐츠 일정 및 딜 미터기 기록 확인 기능 추가<br>- 공격대 징집 가능 인원 확대<br><br>[버그 수정 및 개선]<br>- 일부 상황에서 게임이 종료되던 현상 수정<br>- 기타 확인된 오류 및 UI 표기 수정<br><br>여러분의 많은 관심과 기대 부탁드립니다."
+  },
+  "com.nexon.azurpromilia": {
+    "verified": true,
+    "category": "신규 오픈",
+    "short": "11/26 정식 출시 후 사전등록 3,000만 명 흥행으로 매출 순위 상승",
+    "summary": "아주르 프로밀리아는 11월 26일 PC·모바일로 정식 출시됐고, 출시 전 사전등록 3,000만 명을 넘기며 사전 다운로드 단계에서 앱스토어와 갤럭시 스토어 인기 1위에 올랐습니다. 출시 2일 만에 누적 매출 1억 위안(약 200억 원)을 돌파했다는 개발사 발표가 보도됐으며, 출시 첫날 매출은 PC가 65%를 넘었습니다. 출시 기념 출석 이벤트, 도산소옥·페페 성장 이벤트, 반올림피자 등 브랜드 컬래버가 함께 진행되면서 매출 상위권 진입을 뒷받침한 것으로 보입니다.",
+    "articles": [
+      {
+        "title": "[아주르 프로밀리아] 출시 2일 만에 200억 원 벌었다",
+        "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=113502"
+      },
+      {
+        "title": "넥슨 퍼블리싱 2연타 홈런, 템빨과 아주르 성공적 출격",
+        "url": "https://www.gamemeca.com/view.php?gid=1784342"
+      },
+      {
+        "title": "템빨 구글 매출 3위...넥슨 신작 2종 흥행 돌풍",
+        "url": "http://www.gamey.kr/news/articleView.html?idxno=3020017"
+      },
+      {
+        "title": "'아주르 프로밀리아' 26일 출시, 피자·치킨 컬래버까지 예고",
+        "url": "https://www.thisisgame.com/articles/433166"
+      }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/3RQcMLdaNzl3OpgQPr3cnwwbFeVyZq_iE3bmh7cs9f9YUZnl07MtWxCcKAsfRhrt47DFFAl1IQvyp2CRYIyN1cY=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/n3zIgJUJIyclNHstmRd2I7ZX1Quj_tP6Y9sobhHH00KEdtIXtGHUrTQpmCmRsy0GUMd2UZjrsotzOPLknSSaqwI=w400",
+      "https://play-lh.googleusercontent.com/fKCcf_vMQMGOUU86583Wyg5X38unBFwoXlIKvHTKOvxfrCqOs9-khX__-ThF3l8F4gqJ06MIM0mtYpW7ck7j=w400",
+      "https://play-lh.googleusercontent.com/Vz9ZcNME9gjFOWD7yTEYgCm_WyZtnaG257JgT6dm1ffK_Hnr8LraQopvWk7jU97q6uQOT0DQWYzpGJw-lP9o=w400",
+      "https://play-lh.googleusercontent.com/9Gm2GmCMVYkUEM2mPnlU2j4TqLQpxcWbe_STKAhworp9aOddDByhTdZjH0hEE3rEtQwQPZFhlNYjNfOZ1BGJ7g=w400"
+    ],
+    "video": "https://www.youtube.com/embed/7VkArNW-Htk?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/iiEk-6TxKddTqfS_5GsmRkePyMsWJKZ8kktRM9kf3KYPssoAfe_zyOSLn60iGNcMzoUVyCzT7s1Ke68OkIMz=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.nexon.azurpromilia&hl=ko&gl=kr",
+    "recentChanges": ""
+  }
+}
