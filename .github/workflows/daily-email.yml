@@ -46,7 +46,14 @@ jobs:
           SMTP_HOST: ${{ vars.SMTP_HOST }}
           SMTP_PORT: ${{ vars.SMTP_PORT }}
           MAIL_FROM: ${{ vars.MAIL_FROM }}
-        run: python3 scripts/send_email.py
+        run: |
+          # 대표 지시(2026-12-02): 하루 1회 오전에만 발송. GitHub 예약이 몇 시간씩 밀려 저녁에 실행되면 발송하지 않는다.
+          KST_HOUR=$(TZ=Asia/Seoul date +%H)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$KST_HOUR" -ge 12 ]; then
+            echo "예약 실행이 KST ${KST_HOUR}시로 밀림 → 오전 발송만 허용, 건너뜀"
+            exit 0
+          fi
+          python3 scripts/send_email.py
       - name: Persist send marker
         if: ${{ always() }}
         run: |
