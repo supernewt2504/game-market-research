@@ -9830,7 +9830,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202008/28/SE202008282057006310052734/0000750628/img/original/0000750628_DP000101_20200828210347.png",
     "released": "2020.08.31",
     "developer": "kimtom06",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "3D운전게임"
   },
@@ -10626,7 +10626,7 @@
   "6829262345": {
     "released": "2026.11.06",
     "developer": "Sungki Bae",
-    "country": null,
+    "country": "KR",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/9d/3a/c29d3a6d-77f2-15ed-2a97-1a90aa2d269e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -10775,7 +10775,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/18/SE202610211633110610071183/0001012946/ko/img/original/0001012946_20261118171532.png",
     "released": "2026.11.27",
     "developer": "슬우",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "용사 vs 마왕"
   },
@@ -10864,5 +10864,26 @@
     "appId": "auto.chess.battler.mobile.raids.battle.arena.legends.rpg.castles",
     "source": "kr-google-match",
     "title": "League of Masters: Auto Chess"
+  },
+  "com.banglab.brainplayground": {
+    "released": "2026.07.15",
+    "developer": "BangLab",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/rg5xrFKaWx6nhMCs5ibCrfyrmjpWEHJ9V0eSrnDIy6f0sAIlDnjFEdsbtVS9ILlBGCdxodQZFsRUykP8lPGDjg=w48",
+    "source": "google"
+  },
+  "com.qookkagames.sgzzqb.gp.kr": {
+    "released": "2026.11.17",
+    "developer": "QOOKKA GAMES",
+    "country": "CN",
+    "icon": "https://play-lh.googleusercontent.com/MG3gYUW78RYs1URiJO7s5EqGZ8rt6MaMUJcQsskf4VJkA5OcQzMqtCVYltXvt4VZ4dxDCyaYHdEDJA0qIJHFQTk=w48",
+    "source": "google"
+  },
+  "com.superrabbitgames.globalminicrafts": {
+    "released": "2026.07.05",
+    "developer": "Veroplay",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/ORkpDnEaS09jpXY2XZg_RUBDWkvKKziYShIuT1NrJMohGkpS-XsgIFwvGY1H09tIpXALMEvBnisKWmy_XbR8RA=w48",
+    "source": "google"
   }
 }
