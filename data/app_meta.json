@@ -975,7 +975,7 @@
   "com.soulgames.luna19": {
     "released": "2022.01.24",
     "developer": "soulgames",
-    "country": null,
+    "country": "CN",
     "icon": "https://play-lh.googleusercontent.com/jNlBEu-bWIxXTXWAW_z88FdhkAgksNKo6KTKG6IYV3O-MSHRb1P-vRbcPND0fWhmGR5enQ4J-edP9HbUeVPjsaQ=w48",
     "source": "google"
   },
@@ -1003,14 +1003,14 @@
   "com.mrtgd2kr.google": {
     "released": "2026.09.11",
     "developer": "Joy Nice Games",
-    "country": null,
+    "country": "CN",
     "icon": "https://play-lh.googleusercontent.com/rDbVN_XC0pxpQMgTMRD9n7et-PpV5PFfF-jS86jBpkKkiSx2kPrvN65t_XlY5V4sHQvbL1RxT05eMJIXksDXoA=w48",
     "source": "google"
   },
   "com.brain.crazy.joygame": {
     "released": "2025.12.03",
     "developer": "JoyGame Studio",
-    "country": null,
+    "country": "CN",
     "icon": "https://play-lh.googleusercontent.com/dYD6ANoZC1zG4g2cCdRcU3LtI6IoHGBTVQL754cjrI9OTjrJmvsZG4j3ESlxTSoIV-ujgiR8Jh7HTQJVLoVjWOU=w48",
     "source": "google"
   },
@@ -1031,7 +1031,7 @@
   "com.vigafun.funfinity.foodhunt": {
     "released": "2026.05.24",
     "developer": "EVERFUN",
-    "country": null,
+    "country": "CN",
     "icon": "https://play-lh.googleusercontent.com/-IaCKg5pFrp6gWoYKozl0XYce6WXCfemSvwuoyUYIiwFdlhIV5myAjK9KmJRaMqMItDAYS4q37LN1uH1VU9syg=w48",
     "source": "google"
   },
@@ -1990,7 +1990,7 @@
   "com.zzsjkr.google": {
     "released": "2025.04.12",
     "developer": "Joy Nice Games",
-    "country": null,
+    "country": "CN",
     "icon": "https://play-lh.googleusercontent.com/vre365L9Y_XIpaTg56Mqa3Oraobas7RMsHl52ZJuyyShZNWdPg8fbkQjWCHu1hTJ0TE4DaY_vbuDUkUi9u8P=w48",
     "source": "google"
   },
@@ -3101,7 +3101,7 @@
   "com.brain.logic.joygame": {
     "released": "2025.05.21",
     "developer": "JoyGame Studio",
-    "country": null,
+    "country": "CN",
     "icon": "https://play-lh.googleusercontent.com/tLqL9_9MLw59h_h3q1BPmMkrs7-Kwe7I0cMIvVKR840JigyPkhY27eu03rkOtLKY7_1AYbIAcfM3XDnzQ603xxY=w48",
     "source": "google"
   },
@@ -3332,7 +3332,7 @@
   "com.t3.luna": {
     "released": "2020.09.12",
     "developer": "soulgames",
-    "country": null,
+    "country": "CN",
     "icon": "https://play-lh.googleusercontent.com/HUHCG6JlIRLCQO0onE1FrxjEGTCNhR8oaSDHtolNtjSdoGvg9ssNsN_ybEWxmcXAb4FPctIc-0s-nvKcvRKVb-4=w48",
     "source": "google"
   },
@@ -3844,7 +3844,7 @@
   "one:후더덕서바이벌": {
     "developer": "Joy Nice Games",
     "url": "https://play.google.com/store/apps/details?id=com.mrtgd2kr.google&hl=ko&gl=kr",
-    "country": null,
+    "country": "CN",
     "source": "kr-google-match",
     "title": "후더덕 서바이벌-777뽑기 증정",
     "released": "2026.09.11",
@@ -3881,7 +3881,7 @@
   "one:갓깨비키우기999뽑기증정": {
     "developer": "Joy Nice Games",
     "url": "https://play.google.com/store/apps/details?id=com.zzsjkr.google&hl=ko&gl=kr",
-    "country": null,
+    "country": "CN",
     "source": "kr-google-match",
     "title": "갓깨비 키우기-999뽑기 증정",
     "released": "2025.04.12",
@@ -3978,7 +3978,7 @@
   "one:버섯커키우기3000뽑기증정": {
     "developer": "Joy Nice Games",
     "url": "https://play.google.com/store/apps/details?id=com.mxdzzkr.google&hl=ko&gl=kr",
-    "country": null,
+    "country": "CN",
     "source": "kr-google-match",
     "title": "버섯커 키우기-3000뽑기 증정",
     "released": "2023.12.19",
@@ -4095,7 +4095,7 @@
   "one:귀판오분전444뽑기증정": {
     "developer": "Joy Nice Games",
     "url": "https://play.google.com/store/apps/details?id=com.ygjszkr.google&hl=ko&gl=kr",
-    "country": null,
+    "country": "CN",
     "source": "kr-google-match",
     "title": "귀판오분전-444뽑기 증정",
     "released": "2025.12.10",
@@ -4511,7 +4511,7 @@
   "gal:버섯커키우기3000뽑기증정": {
     "developer": "Joy Nice Games",
     "url": "https://play.google.com/store/apps/details?id=com.mxdzzkr.google&hl=ko&gl=kr",
-    "country": null,
+    "country": "CN",
     "source": "kr-google-match",
     "title": "버섯커 키우기-3000뽑기 증정",
     "released": "2023.12.19",
@@ -5392,7 +5392,7 @@
   "gal:후더덕서바이벌": {
     "developer": "Joy Nice Games",
     "url": "https://play.google.com/store/apps/details?id=com.mrtgd2kr.google&hl=ko&gl=kr",
-    "country": null,
+    "country": "CN",
     "source": "kr-google-match",
     "title": "후더덕 서바이벌-777뽑기 증정",
     "released": "2026.09.11",
@@ -5472,7 +5472,7 @@
   "gal:갓깨비키우기999뽑기증정": {
     "developer": "Joy Nice Games",
     "url": "https://play.google.com/store/apps/details?id=com.zzsjkr.google&hl=ko&gl=kr",
-    "country": null,
+    "country": "CN",
     "source": "kr-google-match",
     "title": "갓깨비 키우기-999뽑기 증정",
     "released": "2025.04.12",
@@ -5491,7 +5491,7 @@
   "gal:비지세이비어": {
     "developer": "Joy Nice Games",
     "url": "https://play.google.com/store/apps/details?id=com.zjwskr.google&hl=ko&gl=kr",
-    "country": null,
+    "country": "CN",
     "source": "kr-google-match",
     "title": "비지 세이비어",
     "released": "2024.12.14",
@@ -5606,7 +5606,7 @@
   "gal:우와모험단": {
     "developer": "Joy Nice Games",
     "url": "https://play.google.com/store/apps/details?id=com.yzlmkr.google&hl=ko&gl=kr",
-    "country": null,
+    "country": "CN",
     "source": "kr-google-match",
     "title": "우와 모험단",
     "released": "2026.03.14",
@@ -5655,7 +5655,7 @@
   "gal:귀판오분전444뽑기증정": {
     "developer": "Joy Nice Games",
     "url": "https://play.google.com/store/apps/details?id=com.ygjszkr.google&hl=ko&gl=kr",
-    "country": null,
+    "country": "CN",
     "source": "kr-google-match",
     "title": "귀판오분전-444뽑기 증정",
     "released": "2025.12.10",
@@ -6279,7 +6279,7 @@
   "one:비지세이비어": {
     "developer": "Joy Nice Games",
     "url": "https://play.google.com/store/apps/details?id=com.zjwskr.google&hl=ko&gl=kr",
-    "country": null,
+    "country": "CN",
     "source": "kr-google-match",
     "title": "비지 세이비어",
     "released": "2024.12.14",
@@ -8108,7 +8108,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/22/SE202603180910571520068477/0001011029/ko/img/original/0001011029_20261022104219.png",
     "released": "2026.11.09",
     "developer": "PIGAMES",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "냥냥탐험대 키우기"
   },
@@ -10494,7 +10494,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/10/SE202512160013073230067821/0001009038/en/img/original/0001009038_20260910171127.png",
     "released": "2026.11.27",
     "developer": "ISHU TECHNOLOGIES LLP",
-    "country": null,
+    "country": "IN",
     "source": "kr-onestore",
     "title": "City Bus Simulator"
   },
@@ -10858,7 +10858,7 @@
   "gal:mastersbattleleague": {
     "icon": "https://play-lh.googleusercontent.com/pFG9unw6YbhmiNHlEBUwj48uC_n_yVm5OX4h6ZvVQ9v0NaFNOWILcUscz0-5TwIw2fN7Z9fd6zYiFsZajCoKZg=w48",
     "developer": "ActionPay",
-    "country": null,
+    "country": "KR",
     "released": "2024.10.23",
     "url": "https://play.google.com/store/apps/details?id=auto.chess.battler.mobile.raids.battle.arena.legends.rpg.castles&hl=ko&gl=kr",
     "appId": "auto.chess.battler.mobile.raids.battle.arena.legends.rpg.castles",
@@ -10885,5 +10885,89 @@
     "country": null,
     "icon": "https://play-lh.googleusercontent.com/ORkpDnEaS09jpXY2XZg_RUBDWkvKKziYShIuT1NrJMohGkpS-XsgIFwvGY1H09tIpXALMEvBnisKWmy_XbR8RA=w48",
     "source": "google"
+  },
+  "com.mobigames.ulrali": {
+    "released": "2026.11.06",
+    "developer": "MOBIGAMES INC.",
+    "country": "KR",
+    "icon": "https://play-lh.googleusercontent.com/N2i-hWWKo4CI6nGT3kVNF0LQWV06HBBbSVRUfiOjWRzSZmQlIKCEswnDttkjkFHUfSjbsaTNNv_XWK6BsLZ1Gyg=w48",
+    "source": "google"
+  },
+  "puzzle.yarn.sort.craze": {
+    "released": "2026.11.20",
+    "developer": "kiwilab",
+    "country": "KR",
+    "icon": "https://play-lh.googleusercontent.com/JbRTlZXakcfZFqT0dk6EbBs5O6HneROB_PbvIiXQrqtUY1CYiHAwBwjQpfw9i62xR9mOJal9li3QrPFQ9_Os5iQ=w48",
+    "source": "google"
+  },
+  "com.HoYoverse.Planet": {
+    "released": "2026.11.24",
+    "developer": "COGNOSPHERE PTE. LTD.",
+    "country": "SG",
+    "icon": "https://play-lh.googleusercontent.com/9FI3Ynto6pCldvXRHps-U_IcrKaVUlUZ6H-OsLANOr7-pshvIeN6DdmgMMXyStbE3wQl5qE57EhVDiii9YseHQ=w48",
+    "source": "google"
+  },
+  "com.abocado.honeydew": {
+    "released": "2026.11.24",
+    "developer": "Abocado",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/hkFWq9AceOhBp7THAP4vhA1F6yUw4auI4v9k15QcBBROLJ3NiT47aUWY6f6HuRDFkWEpazmqB7VnT3WlDjPA8g=w48",
+    "source": "google"
+  },
+  "com.games.foundation": {
+    "released": "2026.03.25",
+    "developer": "FunPlus International AG",
+    "country": "CN",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaaJtqXN04Th5Gzjdv8qA0Qdv6gxvL1tkTlBneH3tJVdbq1RXfLi5YInlcckxa6nLu2KB8YFI4LwcnT0r7VuppQC6xA8FI=w48",
+    "source": "google"
+  },
+  "6776621908": {
+    "released": "2026.11.30",
+    "developer": "COGNOSPHERE PTE. LTD.",
+    "country": "SG",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/f6/31/09f63116-76ce-de1a-aa94-d251a327adc8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6740699102": {
+    "released": "2025.01.20",
+    "developer": "SUPERSONIC STUDIOS LTD",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/2f/c3/0b2fc39f-6c6c-bd59-a989-a899888e901f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6740556884": {
+    "released": "2025.12.10",
+    "developer": "Standegg",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/8f/f1/178ff1dc-0f4f-b05e-4605-bd6e055fa30f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6825053673": {
+    "released": "2026.11.24",
+    "developer": "Mobsmile Games",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/b9/31/82b9315f-7e71-8d80-6e0d-aee63a63cfe3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6774063058": {
+    "released": "2026.11.26",
+    "developer": "SuperMagic",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/1a/23/591a23df-f5c3-7720-0a32-e50f015b80a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6749889618": {
+    "released": "2026.01.12",
+    "developer": "Microfun Limited",
+    "country": "CN",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/07/01/2207012d-8832-1a1a-d1ec-accfc5baaf70/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6450174109": {
+    "released": "2024.01.08",
+    "developer": "LINE Games",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/43/37/014337cd-9f87-a37e-ce09-494be2cf8bbf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
   }
 }

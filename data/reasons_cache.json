@@ -22,14 +22,19 @@
     }
   },
   "529479190": {
-    "researchedAt": "2026-11-17T03:13:45.580Z",
-    "verified": false,
+    "researchedAt": "2026-12-02T12:43:57.398Z",
+    "verified": true,
     "data": {
-      "verified": false,
+      "verified": true,
       "category": "컨텐츠 업데이트",
-      "short": "마을회관 19 업데이트 출시로 신규 방어시설·스쿼드 추가, 순위 상승",
-      "summary": "11월 업데이트로 마을회관 19레벨이 공개되며 스파이키 타워와 파이어크래커 타워 같은 신규 방어시설이 추가됐다. 마을회관 8레벨부터 열리는 스쿼드 배치와 19레벨 스쿼드 업그레이드, 새로운 마법의 간식과 이모티콘도 함께 들어왔다. 한국어 기사에서는 이번 업데이트를 다룬 최신 보도를 찾지 못했고, 확인된 자료는 영문 매체와 Supercell 공식 릴리스 노트 기반이라 순위 상승 원인은 스토어 업데이트 내역을 근거로 한 추정이다.",
-      "articles": [],
+      "short": "마을회관 19 업데이트 출시로 매출 순위 신규 진입",
+      "summary": "마을회관 19 업데이트는 스쿼드 시스템, 신규 방어시설, 외형 확장 등을 담은 대형 콘텐츠 업데이트로 소개됐습니다. 한국어 정리 글은 이 업데이트의 핵심을 마을회관 외형 확장과 새로운 방어 시설·병력 시스템 도입으로 설명합니다. 다만 찾은 기사가 순위 변동을 직접 다루지는 않아, 업데이트 출시 시점과 앱스토어 매출 36위 신규 진입이 맞물린 것으로 보는 판단입니다.",
+      "articles": [
+        {
+          "title": "클래시 오브 클랜 19홀 업데이트 정리",
+          "url": "https://keyzard.cc/views/nb/NDYxOCwvMDAxACYqMmVlbW1ra2dvampram5p"
+        }
+      ],
       "icon": "https://play-lh.googleusercontent.com/sFmWfYbYp_2ea7VRMTnwd3gjIBrPGXHj_d_ab1_k1q1p2OMk4riGMF1vqxdhONOtTYOt_BVpk7a4AYcKU68LNGQ=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/-WF-9TvHCv8qP4Hc-NTDlQTy0gISEv1zBhkFCqB3VKV9hx-QBImahslgen7fcbXaJipHHVi7c5AeMX8MUFmaDA=w400",
@@ -276,24 +281,28 @@
     }
   },
   "1094591345": {
-    "researchedAt": "2026-11-21T14:46:44.672Z",
+    "researchedAt": "2026-12-02T12:44:18.892Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "매출 이벤트",
-      "short": "와일드 위크 이벤트 효과로 앱스토어 매출 상위권 급등",
-      "summary": "'와일드 위크' 이벤트가 9일 시작되면서 국내 순위가 8일 전후로 오르기 시작했고, 애플 앱스토어에서는 10일 매출 1위에 올랐다. 이후 15일과 16일에도 1위를 유지했으며, 같은 시기 미국과 일본 구글플레이에서도 매출 상위권에 올랐다. 다만 기사에서 확인된 것은 앱스토어 1위 기록과 이벤트 시점이며, 33계단 상승 수치 자체는 기사에서 직접 확인되지 않았다.",
+      "short": "출시 10주년 이벤트·7월 패스 효과로 앱스토어 매출 상위권 진입",
+      "summary": "2026년 7월 기사에 따르면 출시 10주년과 포켓몬 IP 30주년이 겹치며 온·오프라인 기념 행사가 열렸고, 국내 앱스토어 매출 1위 복귀로 이어졌다. 같은 시기 적용된 '7월 패스'의 무료 레이드패스와 알 부화 거리 단축 혜택, 메가에너지를 얻으려는 레이드 참여 증가와 프리미엄 레이드패스 구매도 주말 매출을 끌어올린 요인으로 꼽혔다. 다만 확인된 기사는 7월 기준이며, 이번 16계단 상승이 같은 시점의 흐름인지는 기사만으로 단정할 수 없다.",
       "articles": [
         {
-          "title": "[차트픽] '포켓몬 GO', 글로벌 매출 강세…美·日 2위",
-          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=310467"
+          "title": "포켓몬GO, 10주년 온-오프라인 축제 힘입어 차트 역주행",
+          "url": "https://m.news.nate.com/view/20260713n31743"
         },
         {
-          "title": "'승리의 여신: 니케' 구글 플레이 매출 1위 기록... '포켓몬고'도 iOS 매출 1위 탈환",
-          "url": "https://gamefocus.co.kr/detail.php?number=180390"
+          "title": "나이언틱 '포켓몬고', iOS 매출 1위 탈환…서울서 10주년 오프라인 축제 연다",
+          "url": "https://zdnet.co.kr/view/?no=20260711140753"
+        },
+        {
+          "title": "나이언틱, '포켓몬 고' 양대 마켓 최상위권…10주년 효과에 매출 급증",
+          "url": "http://inews24.com/view/1984908"
         }
       ],
-      "icon": "https://play-lh.googleusercontent.com/DUA40mf0fd6lUkU_Pvfw78BOoY37nPNM5tKw0tf4sCqzJfNwR84wqj-J00WN99QaZ89SpruNsU1xX7sDw6uBZg=w128",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha52voW5L6gOvpBj6Ab_CAa_Z7rmRJ7deony0livs4LBmWbOInhTwkj69Mbsq0puv5lYWnwE-RqBuEQ3XaxSwZArJqE0kc=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/6iwdVNFpFk2Q0KAmh-6TKX1vHjgj2fRzMVyhemqdMA8NT8SNnVPH5EQdVmx8LAA6EtGpnsW9ltobdkcooR6J=w400",
         "https://play-lh.googleusercontent.com/AvPESx_i2TYBVXWHZjLHJ7uaQ1SmLdiMyq_hw3dEM5l2ee3Cd2ThzTiefNfdsIsUk2VdzpdHGVPY07u1SQb7Rw=w400",
@@ -1266,50 +1275,25 @@
     }
   },
   "1606356401": {
-    "researchedAt": "2026-11-11T14:47:15.180Z",
-    "verified": true,
+    "researchedAt": "2026-12-02T12:43:42.135Z",
+    "verified": false,
     "data": {
-      "verified": true,
+      "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "3.3 버전 신규 S급 에이전트·메카 전투 추가로 매출 순위 상승",
-      "summary": "3.3 버전 '다시 하늘을 향해'가 10월 21일에 업데이트되며 S급 에이전트 피닉스와 세베리안이 추가되고 메카 조종 전투 콘텐츠가 열렸습니다. 벨리나 복각과 출석 보상, 신규 코스튬, 상시 콘텐츠 신규 시즌도 함께 공개되어 신규·복귀 유저 유입과 과금 수요를 키웠을 가능성이 큽니다. 다만 기사들은 업데이트 내용만 보도하고 순위 변동과의 직접적 인과관계는 확인하지 않았으므로, 순위 상승은 이 업데이트 시점과 맞물린 것으로 추정합니다.",
-      "articles": [
-        {
-          "title": "호요버스 '젠레스 존 제로', 3.3 버전 '다시 하늘을 향해' 오는 21일 업데이트",
-          "url": "https://www.thisisgame.com/articles/430844"
-        },
-        {
-          "title": "[영상] 젠레스 존 제로, 3.3 버전 '다시 하늘을 향해' 21일 공개",
-          "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=61354"
-        },
-        {
-          "title": "‘젠레스 존 제로’, 3.3 버전 ‘다시 하늘을 향해’ 오는 21일 업데이트",
-          "url": "https://www.bodnara.co.kr/bbs/article.html?num=214799"
-        },
-        {
-          "title": "젠레스 존 제로, 3.3 버전 '다시 하늘을 향해' 21일 업데이트",
-          "url": "https://www.ipnn.co.kr/news/articleView.html?idxno=417830"
-        },
-        {
-          "title": "젠레스 존 제로, 3.3 버전 다시 하늘을 향해 10월 21일 업데이트",
-          "url": "https://www.betanews.net/article/view/beta202610120018"
-        },
-        {
-          "title": "호요버스, 흥행작 '젠레스 존 제로' 3.3버전 21일 업데이트 예고",
-          "url": "https://www.apnews.kr/news/articleView.html?idxno=3051977"
-        }
-      ],
+      "short": "3.4 버전 신규 S급 에이전트·복귀 캐릭터 출시로 신규 진입",
+      "summary": "검색으로 3.4 버전이 앱스토어 매출 순위 상승을 일으켰다고 분석한 한국어 기사는 찾지 못했습니다. 따라서 스토어 업데이트 내역을 근거로 보면, 3.4 버전 「긴 나날의 끝자락」 출시와 함께 S급 에이전트 3명(태양을 가져온 자, 로빈, 카프카)과 복귀 캐릭터 앨리스가 추가되고 신규 코스튬 2종이 공개된 것이 신규 진입의 원인으로 추정됩니다. 다만 이는 추정이며, 업데이트에 포함된 스타레일 콜라보 여부와 매출 순위에 미친 실제 영향은 기사로 확인되지 않았습니다.",
+      "articles": [],
       "icon": "https://play-lh.googleusercontent.com/N8j-t_IXvDvqFzN3U_19OJPIyAHHgljwVa7TMyCYpdRXRykalU3HKq9u9oPnzDXEkUOX1yyuX16yuWNDrUC_Uw=w128",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/wTwzoB4v8b31I2MFV3kp1Xz9fJa_KiXFtgUfyVwPI-Z8vEp1wUeylCdOMYkTSJyDPG0T--6N_UrBfbnkBGQSXpU=w400",
-        "https://play-lh.googleusercontent.com/Hf83_W9Cp4-wGsq_5aurFCGiS0xOIvTbjWr1Zm5priyKhGzkSbiNwBuU-Oi52CZ36FXBUKovbITAWGndPlbqSQ=w400",
-        "https://play-lh.googleusercontent.com/DqYMq__QIJPukXMAX_j0NDvn5Yon2OYeQR1Ok2VG1r4ThN2ECCaCEMkbDuOcVGMPSSPEEeU2bqJeX3tlIoyZpKE=w400",
-        "https://play-lh.googleusercontent.com/PbYArhFuMAPQ4DW-CpBh8j-ggpgWtbEIsPIaZy6otyeUpVVpzdFQpXe3Nq0zB6Qymvv5QQrtXpZhtXeWPKDp=w400"
+        "https://play-lh.googleusercontent.com/EP7JRpwEWoQ4OJikqd8IAJk2DbdMO-p-o_iGb34cy3ZNBT8vPhcDu_K9LWWCyi0qsMidXyxEIeu9n8oBP6U1qQ=w400",
+        "https://play-lh.googleusercontent.com/2H1Px6FuJYKSZV1_qqZap3c2K4ZbQzhgE6kM5P9likKLMgUdwVIapwHIHkOfoLfstNYOLXmcGJ2SeX8ZJuy3Pw=w400",
+        "https://play-lh.googleusercontent.com/O76MWbuZ1PvGEV-u06fF2kn20Wb8qNTr7-9C5q5m8D1bVpTaJfrFPNkUU8yAXAT8IUJym2ycG4Rkc0tq6u-LVQ=w400",
+        "https://play-lh.googleusercontent.com/NNFQVqWsut-17XbCXTj1oVaF98E9BdI6fnpVKElKzZShabRkPg408SHe6pli2A3mH1tPwjkBzS3hHPli1TUN=w400"
       ],
-      "video": "https://www.youtube.com/embed/bu2OGWKKvTQ?vq=large&rel=0&autohide=1&showinfo=0",
-      "videoImage": "https://play-lh.googleusercontent.com/eJdB293QaWZJVlNeE7AV8haxoVvezjmq4ZXqJY1tCKQRvXdk-VFGPQafimTxj5idWBkOX8Vl-Tefk7ZlXp_R=w480",
+      "video": "https://www.youtube.com/embed/-wrb_fWy0JM?vq=large&rel=0&autohide=1&showinfo=0",
+      "videoImage": "https://play-lh.googleusercontent.com/H7cOhbXh8U4uYv7Oq4L6oTfk_jh7tk7BYxt_Df0QMn1t09A4H8I2weo31J_jJ_wRDcXpX7SA_9vzQ3bRZ2YD=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.HoYoverse.Nap&hl=ko&gl=kr",
-      "recentChanges": "신규 3.3 버전 「다시 하늘을 향해」 출시!<br><br>신규 캐릭터<br>S급 에이전트 「피닉스(불·이상)」<br>S급 에이전트 「세베리안(바람·강공)」<br><br>복각 캐릭터<br>S급 에이전트 「벨리나(바람·이상)」<br>S급 에이전트 「노르마(불·격파)」<br><br>신규 코스튬<br>피닉스-[삶이라는 병]<br>피닉스-[공상 증후군]<br>세베리안-[범접할 수 없는 위엄]"
+      "recentChanges": "신규 3.4 버전 「긴 나날의 끝자락」 출시!<br>——하늘은 맑고, 등대는 영원히 빛나기를.<br><br>신규 캐릭터<br>S급 에이전트 「태양을 가져온 자(요원·단조)」<br>S급 에이전트 「로빈(에테르·방어)」<br>S급 에이전트 「카프카(전기·이상)」<br><br>복귀 캐릭터<br>S급 에이전트 「앨리스(물리·이상)」<br><br>신규 코스튬<br>로빈-[은하의 리듬]<br>태양을 가져온 자-[맑은 밤의 여유]"
     }
   },
   "1606549505": {
@@ -2366,13 +2350,13 @@
     }
   },
   "6448786147": {
-    "researchedAt": "2026-11-30T14:46:30.684Z",
+    "researchedAt": "2026-12-02T12:44:36.949Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "컨텐츠 업데이트",
-      "short": "특수 열쇠 연동 추가 업데이트 확인, 상승 원인은 미확인",
-      "summary": "최근 기사 검색에서는 이번 25계단 상승을 직접 설명하는 기사를 찾지 못했다. 검색된 기사는 2024년 전후의 매출 1위 기록과 광고 성과를 다룬 것이라 현재 순위 변동의 근거로 쓸 수 없다. 스토어 업데이트 내역에는 특수 열쇠 연동 방식과 패스키 관리 기능의 신규 추가만 있어, 이것이 순위 상승을 이끌었다고 단정할 근거는 없다.",
+      "category": "기타",
+      "short": "특수 열쇠 연동 신규 추가, 기사 미확인으로 원인 추정 불가",
+      "summary": "이번 6계단 상승을 직접 설명하는 최신 기사는 검색되지 않았다. 확인된 자료는 과거 구글플레이 매출 순위와 2026년 2월·4월 순위 기사뿐이며, 이번 App Store 순위 변동과는 시점과 마켓이 맞지 않는다. 스토어 업데이트 내역상 확인되는 변화는 특수 열쇠 연동 방식 신규 추가와 [계정] 화면에서의 특수 열쇠 확인·패스키 관리 기능이며, 이것이 상승 원인인지는 근거가 부족해 단정할 수 없다. 추가 확인이 필요하다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pugw09Lkr4dsuVQWRFVp82xe9YXD1ST5wPJRS-aj2Msr5oq297sR0KESQUHLgwR-e5IyHwnqTe_f00FAokXlGMc=w128",
       "screenshots": [
@@ -3701,25 +3685,41 @@
     }
   },
   "com.NHNEnt.MSudda": {
-    "researchedAt": "2026-11-01T19:14:34.221Z",
+    "researchedAt": "2026-12-02T12:44:26.645Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "컨텐츠 업데이트",
-      "short": "10/26 스토리 퀘스트 '타짜의 길' 추가·100억 쩐 보상 이벤트",
-      "summary": "NHN은 2026년 10월 26일 '한게임 섯다&맞고'에 스토리 기반 퀘스트 '타짜의 길'을 추가했다. 초보·일반·최상위 3개 챕터로 나뉘고 실력에 따라 시작 지점이 달라지며, 모든 퀘스트를 합친 보상은 100억 쩐 이상이다. 11월 19일까지 퀘스트 1개 이상 완료 시 참여하는 이벤트도 진행 중이다. 기사들은 업데이트 사실과 보상 구조를 확인해 주지만, 순위 32계단 상승과의 인과관계는 직접 명시하지 않아 신규 콘텐츠 출시 시점과 순위 변동이 겹친다는 점에서 추정한 해석이다.",
+      "short": "주간 랭킹 콘텐츠 '칭호전' 신설과 연말 참여 이벤트",
+      "summary": "NHN은 '타짜의 길' 챕터 2 메인 에피소드 3을 마친 이용자를 대상으로 매주 순위를 겨루는 '칭호전'을 추가했다. 승리, 배짱 승부, 최고 베팅의 3개 부문에서 시즌마다 순위를 매기고, 상위권에는 특별 능력 칭호와 수호령P를, 중위 50% 이내 참여자에게는 수호령P를 차등 지급한다. 오픈을 기념해 12월 27일까지 '칭호전에 도전하라!' 이벤트를 열어 곡옥·게임머니 등 기본 보상과 최대 100억 쩐 추첨 기회를 제공하고 있어, 신규 콘텐츠와 이벤트가 맞물려 이용자 유입과 결제를 자극한 것으로 보인다.",
       "articles": [
         {
-          "title": "NHN ‘한게임 섯다&맞고’ 퀘스트 ‘타짜의 길’ 업데이트 - 포인트데일리",
-          "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=323596"
+          "title": "NHN '한게임 섯다&맞고', 주간 랭킹 콘텐츠 '칭호전' 추가 - ZDNet korea",
+          "url": "https://zdnet.co.kr/view/?no=20261123134450"
         },
         {
-          "title": "NHN ‘한게임 섯다&맞고’, 성장형 퀘스트 ‘타짜의 길’ 추가 - 경향게임스",
-          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=309656"
+          "title": "NHN ‘한게임 섯다&맞고’, 주간 랭킹 경쟁 콘텐츠 ‘칭호전’ 추가 < 보도자료 < 게임 < 산업 < 기사본문 - 파이낸셜투데이",
+          "url": "https://www.ftoday.co.kr/news/articleView.html?idxno=370316"
         },
         {
-          "title": "NHN '한게임 섯다&맞고', 스토리 기반 퀘스트 '타짜의 길' 업데이트 - 아이뉴스24",
-          "url": "https://m.inews24.com/v/2018724"
+          "title": "NHN ‘한게임 섯다&맞고’, 주간 랭킹 콘텐츠 ‘칭호전’ 추가 < 게임 < 뉴스 < 기사본문 - 경향게임스",
+          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=310604"
+        },
+        {
+          "title": "NHN, ‘한게임 섯다&맞고’에 주간 경쟁 콘텐츠 ‘칭호전’ 도입",
+          "url": "https://www.ziksir.com/news/articleView.html?idxno=154343"
+        },
+        {
+          "title": "NHN ‘한게임 섯다&맞고’, 주간 경쟁 콘텐츠 ‘칭호전’ 오픈 - 워크투데이",
+          "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=92536"
+        },
+        {
+          "title": "NHN ‘한게임 섯다&맞고’, 주간 랭킹 경쟁 ‘칭호전’ 오픈…특별 능력 칭호 부여 < game.web3 일반 < Game·Web3 < 기사본문 - 데일리포스트",
+          "url": "https://www.thedailypost.kr/news/articleView.html?idxno=117182"
+        },
+        {
+          "title": "상위권엔 특별 능력 칭호…'한게임 섯다&맞고', 타짜의 길 이용자 겨루는 '칭호전' 추가 : 네이트 뉴스",
+          "url": "https://m.news.nate.com/view/20261123n14777"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/CqdDCCaoUKuuANbhIfbCWehb2UTPN6YPbucx6KUzurF6WebH10KPaG46AG-fBCl9w1hAnOqbr2psIJtQFoUOaHw=w128",
@@ -3732,7 +3732,7 @@
       "video": "https://www.youtube.com/embed/jvCh1Wh8jpk?vq=large&rel=0&autohide=1&showinfo=0",
       "videoImage": "https://play-lh.googleusercontent.com/IezSuMiicJVAWbnQs6s2GyBrQTH0YzIMIlkhsfrMU4-OlVng9iZsB3bwPFTHTGQfcTZ8YU6R6ZkNZFYac6YbNw=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.NHNEnt.MSudda&hl=ko&gl=kr",
-      "recentChanges": "▶ 족보도 모르던 초짜가 타짜가 되기까지의 이야기! 타짜의 길 추가<br>▶ 보너스 피도 피잖여, 싹 다 내놔유! 큐라백작 한능청 등장!<br>▶ 할로윈 맞이! 유령 삥아리 한정 상품 출시!<br>▶ 초월 수호령 곡옥 교환 수량 밸런스 개선<br>▶ 일일목표 보상이 동호회 회장에서 나의 랭킹전 등급으로 변경<br>▶ 2장 섯다 20억 경기장 최소 입장 머니 조정<br>▶ 입장 머니 부족 시 자동 금고 출금 설정되는 금액 조정<br>▶ 로비 금고 출금 일 100회 초과 시 3% 수수료 적용<br>▶ 신규 캐릭터 나최고 상점 출시<br>▶ 기타 오류 수정 및 서비스 개선"
+      "recentChanges": "■ 김장 판도 큰 판도 끝내주는 손맛 김치명인 나퉁명 등장!<br>■ 매주 능력이 포함된 칭호를 건 경쟁이 시작된다! 타짜의 길 칭호전 업데이트<br>■ 칭호전 오픈을 기념하여 누적 참여에 따른 보상 지급 이벤트 오픈<br>■ 커뮤니티 패가 오픈되는 순간 색다른 배짱 판이 열린다! 홀덤섯다 배짱승부 추가<br>■ 25년 생 한정 캐릭터가 돌아온다! 타짜 상점 및 랜덤박스 리스트 업데이트<br>■ 수호령 쌈짓돈 적립금 &amp; 당첨 정보를 한눈에! 수호령 쌈짓돈 개선<br>■ 타짜의 길 편의 기능 개선<br>■ 구글 레벨업 프로그램 업데이트<br>■ 기타 오류 수정 및 서비스 개선"
     }
   },
   "com.epidgames.trickcalrevive": {
@@ -3801,13 +3801,13 @@
     }
   },
   "com.neowiz.games.poker": {
-    "researchedAt": "2026-12-01T05:12:23.352Z",
+    "researchedAt": "2026-12-02T12:44:30.329Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "랭킹 페스타 개편(브론즈~마스터 리그 신설) 등 업데이트로 순위 상승 추정",
-      "summary": "스토어 업데이트 내역에 따르면 랭킹 페스타가 브론즈~마스터 리그 구조로 개편됐고, 닉네임 명찰 아이템과 랭킹샵 골드 뽑기·신규 아바타가 추가됐다. 이에 따라 랭킹 경쟁과 아이템 수집 동기가 높아져 매출 순위 상승으로 이어졌을 것으로 보인다. 다만 이번 15계단 상승을 직접 보도한 최신 기사는 찾지 못해 스토어 업데이트 내역에 근거한 추정이다.",
+      "short": "랭킹 페스타 개편(브론즈~마스터 리그 신설) 등 업데이트로 6계단 상승 추정",
+      "summary": "최신 한국어 기사를 찾지 못해 스토어 업데이트 내역을 근거로 판단했습니다. 랭킹 페스타 개편으로 브론즈~마스터 리그가 신설되었고, 닉네임 명찰 아이템과 랭킹샵 골드 뽑기·신규 아바타가 추가되었습니다. 이러한 경쟁 콘텐츠와 상점 요소 강화가 매출 순위 상승의 원인일 가능성이 있으나, 기사로 확인되지 않은 추정입니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/WlIeD6KGZhgc-F7cEcoI9EkOi7IiN_cTHXnO00wCDrOJGPWcHJ0wFhwq2egbQeR9xzhesCGVV9XHpBN9cqoKIuY=w128",
       "screenshots": [
@@ -4544,40 +4544,36 @@
     }
   },
   "6502326151": {
-    "researchedAt": "2026-11-11T14:46:46.544Z",
+    "researchedAt": "2026-12-02T12:44:05.161Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "컨텐츠 업데이트",
-      "short": "1주년 업데이트·로스바이세 신규 시즌으로 국내외 매출 순위 반등",
-      "summary": "출시 1주년(10월 22일)을 앞두고 21일 신규 시즌 콘텐츠와 한정 캐릭터 로스바이세가 추가되며 매출 반등이 시작됐다. 기사에 따르면 국내 구글 플레이 순위는 업데이트 전 70위권에서 27일 11위까지 올랐고, 같은 시기 국내 애플 앱스토어 7위, 일본과 대만에서도 상위권 순위가 관측됐다. 1주년 기념 축제 분위기와 이벤트 보상, 이용자 의견을 반영한 시스템 개선도 상승을 뒷받침한 것으로 보인다. 다만 14위는 기사 기준 구글 플레이 순위이고, 질문의 App Store 14위와는 차트가 다르므로 수치 대조가 필요하다.",
+      "short": "시즌5 3차 업데이트(달리아·코어 브레이크) 및 1주년 이벤트로 매출 상승",
+      "summary": "카오스 제로 나이트메어는 12월 2일 시즌5 세 번째 콘텐츠 업데이트로 신규 전투원 달리아와 2인 협력 콘텐츠 '코어 브레이크' 베타를 공개했고, 달리아 기념 이벤트를 23일까지 진행합니다. 앞서 10월 말 출시 1주년 업데이트와 악몽제·나이트메어 드림파크 이벤트가 매출 순위 반등의 주된 계기로 보도되었습니다. 다만 기사들은 국내외 매출 순위 상승을 1주년 업데이트와 신규 콘텐츠 효과로 설명할 뿐, 이번 51계단 상승의 정확한 날짜별 원인을 직접 특정하지는 않았습니다.",
       "articles": [
         {
-          "title": "스마일게이트 '카제나', 1주년 업데이트에 매출 순위 '역주행' - 한국아이닷컴",
-          "url": "https://www.hankooki.com/news/articleView.html?idxno=346886"
+          "title": "카오스 제로 나이트메어, 2인 협력 콘텐츠 '코어 브레이크' 베타 공개",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324094"
         },
         {
-          "title": "스마일게이트 ‘카제나’, 1주년 업데이트에 매출 반등 - ZDNet korea",
-          "url": "https://zdnet.co.kr/view/?no=20261029230112"
-        },
-        {
-          "title": "상승기류 제대로 탄 ‘카오스 제로 나이트메어’ - 게임톡",
+          "title": "상승기류 제대로 탄 '카오스 제로 나이트메어'",
           "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=112506"
         },
         {
-          "title": "'카오스 제로 나이트메어' 새 전성기 '활짝'? - 더게임스데일리",
+          "title": "'카오스 제로 나이트메어' 새 전성기 '활짝'?",
           "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=407593"
         },
         {
-          "title": "'카제나' 1주년 업데이트 통했다...한국·일본·대만 매출 순위 급상승 - 테크M",
-          "url": "https://www.techm.kr/news/articleView.html?idxno=156433"
+          "title": "카오스 제로 나이트메어, '1주년' 축제 21일 업데이트",
+          "url": "https://www.thisisgame.com/articles/430862"
         }
       ],
-      "icon": "https://play-lh.googleusercontent.com/zSANiqdzop4Rf5--2B_dc1LiAbpmK33fpzZCmiVBlD6OKanMuZky5K-uxpC9PmnqKluITyIPdtu-remzPqRn_Q=w128",
+      "icon": "https://play-lh.googleusercontent.com/rZ0kLPx7Y_zRavJ1TImLv3oj0HYRrye8K9wJOuegTIrfxaS2qyGu9tWJcXphO0ELMfj3BgOSG_BPKKVST6zDPg=w128",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/gg4Zuxemmo63ic9orXRx2KWhf6z5Fi5xO6XkRrAIQOZut3ipyfS1aUG9hRhqGaoT6zw4vOYx0AxI12niUt6NvA=w400",
-        "https://play-lh.googleusercontent.com/c8P6JXpisPISpl7O3DRpkoYXpNw8oej9iLcCCcd5YM9fotxnfeaZze-yGs-uLXFM4r8xQZkqXbiDu9V0ui56iQ=w400",
-        "https://play-lh.googleusercontent.com/FoIJyOqNYryE15wn4dkWy6myTvfSl3puE2P0qeMhR-ldrygGUaeDE6NSwBMIIPoiYdXT1cUYTDdlpSNRE3fJ6MQ=w400",
+        "https://play-lh.googleusercontent.com/AE0ugW93XLF6Lsbcht4vYjUqyKqa9g9fYzNAUkCFlZ8-zeuEOisatFnpAmV2n_glFIE70ABax2GnceX-cXz3jw=w400",
+        "https://play-lh.googleusercontent.com/LMMW1pjeBmZoEviTm12_m0rRyWYsFx0c_iptylMUuUsSK4fz-OUXwrJ1b-kpp8jidI7nEj8HQDx4YTQnl4QD3tU=w400",
+        "https://play-lh.googleusercontent.com/Hc9BWo8Cog2x2LWXCVOrvwmBoI-oDPwnhGFcjz5dyB_mbczD3N_y8rrLh2g6PXpX-4wdLcY_gny0Gh2sTwk7ow=w400",
         "https://play-lh.googleusercontent.com/wLlA45DDrGWGGtCTVBezfnEDmP3Ik82zzP_I_Ac1brlIxIAgZbbADMlH4hOO3t_G884E6JCKhZfbaiMcoqHTDQ8=w400"
       ],
       "video": "https://www.youtube.com/embed/XzPS9QkOKU8?vq=large&rel=0&autohide=1&showinfo=0",
@@ -4587,25 +4583,25 @@
     }
   },
   "com.HoYoverse.Nap": {
-    "researchedAt": "2026-11-12T14:47:35.241Z",
+    "researchedAt": "2026-12-02T12:44:11.059Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "3.3 버전 신규 S급 에이전트·복각 및 코스튬 출시 영향 추정(기사 미확인)",
-      "summary": "검색된 한국어 기사에서는 3.3 버전 출시 직후 Google 매출 10계단 상승(현재 39위)을 직접 다룬 보도를 찾지 못했다. 스토어 업데이트 내역에 따르면 3.3 버전 「다시 하늘을 향해」에서 S급 에이전트 피닉스와 세베리안이 신규 추가되었고, 벨리나와 노르마가 복각되었으며, 피닉스·세베리안 신규 코스튬 3종이 공개되었다. 과거 기사들은 신규 S급 캐릭터 출시가 구글 매출 순위 상승으로 이어진 사례를 보여주므로, 이번 상승도 신규 에이전트와 복각 캐릭터 픽업의 영향으로 추정된다. 다만 이는 추측이며 3.3 버전 기간의 매출 기사로 확인되지 않았다.",
+      "short": "3.4 신규 S급 에이전트·복귀 캐릭터 업데이트로 추정(미검증)",
+      "summary": "검색으로 3.4 업데이트 직후 구글 매출 순위 상승을 직접 다룬 최신 한국어 기사는 찾지 못했다. 스토어 업데이트 내역상 3.4 버전 「긴 나날의 끝자락」에서 S급 에이전트 태양을 가져온 자, 로빈, 카프카가 신규 추가되었고 앨리스가 복귀했으며 신규 코스튬 2종이 나왔다. 이에 따른 신규 캐릭터 수요와 코스튬 구매가 50계단 상승의 원인으로 추정되지만, 매출 수치로 확인된 근거는 없다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/N8j-t_IXvDvqFzN3U_19OJPIyAHHgljwVa7TMyCYpdRXRykalU3HKq9u9oPnzDXEkUOX1yyuX16yuWNDrUC_Uw=w128",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/wTwzoB4v8b31I2MFV3kp1Xz9fJa_KiXFtgUfyVwPI-Z8vEp1wUeylCdOMYkTSJyDPG0T--6N_UrBfbnkBGQSXpU=w400",
-        "https://play-lh.googleusercontent.com/Hf83_W9Cp4-wGsq_5aurFCGiS0xOIvTbjWr1Zm5priyKhGzkSbiNwBuU-Oi52CZ36FXBUKovbITAWGndPlbqSQ=w400",
-        "https://play-lh.googleusercontent.com/DqYMq__QIJPukXMAX_j0NDvn5Yon2OYeQR1Ok2VG1r4ThN2ECCaCEMkbDuOcVGMPSSPEEeU2bqJeX3tlIoyZpKE=w400",
-        "https://play-lh.googleusercontent.com/PbYArhFuMAPQ4DW-CpBh8j-ggpgWtbEIsPIaZy6otyeUpVVpzdFQpXe3Nq0zB6Qymvv5QQrtXpZhtXeWPKDp=w400"
+        "https://play-lh.googleusercontent.com/EP7JRpwEWoQ4OJikqd8IAJk2DbdMO-p-o_iGb34cy3ZNBT8vPhcDu_K9LWWCyi0qsMidXyxEIeu9n8oBP6U1qQ=w400",
+        "https://play-lh.googleusercontent.com/2H1Px6FuJYKSZV1_qqZap3c2K4ZbQzhgE6kM5P9likKLMgUdwVIapwHIHkOfoLfstNYOLXmcGJ2SeX8ZJuy3Pw=w400",
+        "https://play-lh.googleusercontent.com/O76MWbuZ1PvGEV-u06fF2kn20Wb8qNTr7-9C5q5m8D1bVpTaJfrFPNkUU8yAXAT8IUJym2ycG4Rkc0tq6u-LVQ=w400",
+        "https://play-lh.googleusercontent.com/NNFQVqWsut-17XbCXTj1oVaF98E9BdI6fnpVKElKzZShabRkPg408SHe6pli2A3mH1tPwjkBzS3hHPli1TUN=w400"
       ],
-      "video": "https://www.youtube.com/embed/bu2OGWKKvTQ?vq=large&rel=0&autohide=1&showinfo=0",
-      "videoImage": "https://play-lh.googleusercontent.com/eJdB293QaWZJVlNeE7AV8haxoVvezjmq4ZXqJY1tCKQRvXdk-VFGPQafimTxj5idWBkOX8Vl-Tefk7ZlXp_R=w480",
+      "video": "https://www.youtube.com/embed/-wrb_fWy0JM?vq=large&rel=0&autohide=1&showinfo=0",
+      "videoImage": "https://play-lh.googleusercontent.com/H7cOhbXh8U4uYv7Oq4L6oTfk_jh7tk7BYxt_Df0QMn1t09A4H8I2weo31J_jJ_wRDcXpX7SA_9vzQ3bRZ2YD=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.HoYoverse.Nap&hl=ko&gl=kr",
-      "recentChanges": "신규 3.3 버전 「다시 하늘을 향해」 출시!<br><br>신규 캐릭터<br>S급 에이전트 「피닉스(불·이상)」<br>S급 에이전트 「세베리안(바람·강공)」<br><br>복각 캐릭터<br>S급 에이전트 「벨리나(바람·이상)」<br>S급 에이전트 「노르마(불·격파)」<br><br>신규 코스튬<br>피닉스-[삶이라는 병]<br>피닉스-[공상 증후군]<br>세베리안-[범접할 수 없는 위엄]"
+      "recentChanges": "신규 3.4 버전 「긴 나날의 끝자락」 출시!<br>——하늘은 맑고, 등대는 영원히 빛나기를.<br><br>신규 캐릭터<br>S급 에이전트 「태양을 가져온 자(요원·단조)」<br>S급 에이전트 「로빈(에테르·방어)」<br>S급 에이전트 「카프카(전기·이상)」<br><br>복귀 캐릭터<br>S급 에이전트 「앨리스(물리·이상)」<br><br>신규 코스튬<br>로빈-[은하의 리듬]<br>태양을 가져온 자-[맑은 밤의 여유]"
     }
   },
   "6761901736": {
@@ -5481,6 +5477,82 @@
       "videoImage": "https://play-lh.googleusercontent.com/c8ROmDDMtSbEUGEmbRH3xh8bKZjYnohYxfn2UCqQa5GVguk_kJVkSUVMU__1w4xYczQ1x_8uy6sDn7rdevC1=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.ujoygp.flower&hl=ko&gl=kr",
       "recentChanges": "신규 버전 업데이트"
+    }
+  },
+  "net.gameduo.el": {
+    "researchedAt": "2026-12-02T12:43:34.128Z",
+    "verified": true,
+    "data": {
+      "verified": true,
+      "category": "신규 오픈",
+      "short": "12월 1일 정식 출시, 사전예약 30만 명 돌파",
+      "summary": "넥슨 PC 온라인 게임 '일랜시아'를 게임듀오가 모바일로 재해석해 12월 1일 정식 출시한 신작이다. 사전예약 30만 명 돌파, 사전 다운로드만으로 애플 앱스토어 무료 게임 1위, 첫 서버 3분 만의 마감 등 출시 전부터 관심이 높았던 점이 신규 진입의 배경으로 보인다. 파티 던전, 길드 던전, 필드 보스 등 협동 콘텐츠와 최대 24시간 AI 자동 사냥 같은 편의 기능도 주목받았다. 다만 기사들은 25위라는 구체적 순위 수치를 직접 분석하지 않아, 순위 원인은 출시 흥행과 업데이트 내역을 근거로 한 추정에 가깝다.",
+      "articles": [
+        {
+          "title": "게임듀오, '일랜시아 모바일' 정식 출시…'넥슨 리플레이' 첫 출시작 - ZDNet korea",
+          "url": "https://zdnet.co.kr/view/?no=20261201161602"
+        },
+        {
+          "title": "'프로젝트 리플레이 첫 게임' 일랜시아 모바일 1일 정식출시 - 게임인사이트",
+          "url": "https://www.gameinsight.co.kr/news/articleView.html?idxno=37032"
+        },
+        {
+          "title": "넥슨 클래식 IP 첫 리메이크 '일랜시아 모바일' 1일 정식 출시 - 스페셜타임스",
+          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=492586"
+        },
+        {
+          "title": "27년 만에 모바일로 돌아온 '일랜시아', 정식 서비스 시작 - 경향게임스",
+          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=310913"
+        },
+        {
+          "title": "'일랜시아 모바일' 사전 다운로드만으로 앱스토어 무료 게임 1위 - 스페셜타임스",
+          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491992"
+        }
+      ],
+      "icon": "https://play-lh.googleusercontent.com/MMnwy9qXmwDWu4r9yVsbnoq3h5yyAkrZCIzhE_AugWoF-3EgsqnpmCU2pMFIS5ztETsQ-aJiCtCarQNOZIt9bQ=w128",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/d25OVHUy-jBtMH28TEYm9fVleeSTgat4JyjjDv_-DovG0MimmxZuMCdCIZRgObHJW1_wbTHz2lVu31Cj5HhGeQ=w400",
+        "https://play-lh.googleusercontent.com/mvfKKICBU0RwoDZgv2_udEB4PSxvN12GH1Z4Q_lpxGOAp6wUiJCHTEV3_Y3varCmMdgZ1eU3-cDFPtgXSr19yQ=w400",
+        "https://play-lh.googleusercontent.com/M2cQoOAPDaw8T5CQOlEO538BzvOWBRd1TaUViCDnKkzq5MvSSFg_4P-RoOYwf-Z-a-oHy2WJCJgr_FcyY8o3=w400",
+        "https://play-lh.googleusercontent.com/czO-A-XhujaAWgVIjdW_TynZ7IipIk1PWS8nDDQI7opN0PpBlfNebVRl1mi9IlCdFVoJX67KD7A-G1sDG-ee_g=w400"
+      ],
+      "video": null,
+      "storeUrl": "https://play.google.com/store/apps/details?id=net.gameduo.el&hl=ko&gl=kr",
+      "recentChanges": "• 파티 던전이 개편되었습니다.<br>• 반복 업적이 추가되었습니다.<br>• 일부 버그를 수정하고 게임 이용 환경을 개선했습니다."
+    }
+  },
+  "6802933822": {
+    "researchedAt": "2026-12-02T12:43:47.470Z",
+    "verified": true,
+    "data": {
+      "verified": true,
+      "category": "신규 오픈",
+      "short": "12월 1일 정식 출시 후 앱스토어 매출 3위 신규 진입",
+      "summary": "게임듀오는 사전예약 30만 명 돌파와 사전 생성 단계의 대기열 폭주를 바탕으로 정식 출시 전부터 관심을 모았다. 게임은 2026년 12월 1일 오전 11시 정식 출시됐고, 이후 앱스토어 매출 차트 3위에 올랐다. 원작 도트 그래픽과 어빌리티 성장 등을 계승하고 파티 던전과 필드 보스 등을 추가한 점도 신규 유입의 배경으로 보인다. 다만 매출 순위 상승 자체를 직접 설명한 기사는 확인되지 않아, 출시 효과는 기사와 차트를 근거로 한 판단이다.",
+      "articles": [
+        {
+          "title": "게임듀오, 사전예약 30만 돌파…일랜시아 모바일 앱스토어 1위",
+          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491916"
+        },
+        {
+          "title": "‘일랜시아 모바일’ 사전 다운로드만으로 앱스토어 인기 1위",
+          "url": "https://www.ilovepcbang.com/news/articleView.html?idxno=203801"
+        },
+        {
+          "title": "일랜시아 모바일 3분 만에 서버 마감...나이트 온라인은 북미 동접 10만 돌파",
+          "url": "http://www.gamey.kr/news/articleView.html?idxno=3020135"
+        }
+      ],
+      "icon": "https://play-lh.googleusercontent.com/MMnwy9qXmwDWu4r9yVsbnoq3h5yyAkrZCIzhE_AugWoF-3EgsqnpmCU2pMFIS5ztETsQ-aJiCtCarQNOZIt9bQ=w128",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/d25OVHUy-jBtMH28TEYm9fVleeSTgat4JyjjDv_-DovG0MimmxZuMCdCIZRgObHJW1_wbTHz2lVu31Cj5HhGeQ=w400",
+        "https://play-lh.googleusercontent.com/mvfKKICBU0RwoDZgv2_udEB4PSxvN12GH1Z4Q_lpxGOAp6wUiJCHTEV3_Y3varCmMdgZ1eU3-cDFPtgXSr19yQ=w400",
+        "https://play-lh.googleusercontent.com/M2cQoOAPDaw8T5CQOlEO538BzvOWBRd1TaUViCDnKkzq5MvSSFg_4P-RoOYwf-Z-a-oHy2WJCJgr_FcyY8o3=w400",
+        "https://play-lh.googleusercontent.com/czO-A-XhujaAWgVIjdW_TynZ7IipIk1PWS8nDDQI7opN0PpBlfNebVRl1mi9IlCdFVoJX67KD7A-G1sDG-ee_g=w400"
+      ],
+      "video": null,
+      "storeUrl": "https://play.google.com/store/apps/details?id=net.gameduo.el&hl=ko&gl=kr",
+      "recentChanges": "• 파티 던전이 개편되었습니다.<br>• 반복 업적이 추가되었습니다.<br>• 일부 버그를 수정하고 게임 이용 환경을 개선했습니다."
     }
   }
 }
