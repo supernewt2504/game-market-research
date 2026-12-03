@@ -496,6 +496,12 @@ def main():
         print("스냅샷 없음:", date, file=sys.stderr); sys.exit(1)
     prev_date = (datetime.strptime(date, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
     prev_snap = load(os.path.join(SNAP_DIR, f"{prev_date}.json"), None)
+    if prev_snap is None:   # 전날이 비면(수집 시각 변경일 등) 가장 최근 이전 스냅샷과 비교 — 최대 7일 전까지
+        for i in range(2, 8):
+            d = (datetime.strptime(date, "%Y-%m-%d") - timedelta(days=i)).strftime("%Y-%m-%d")
+            prev_snap = load(os.path.join(SNAP_DIR, f"{d}.json"), None)
+            if prev_snap is not None:
+                break
     demo = prev_snap is None
     if demo:
         prev_snap = make_demo_prev(today_snap)

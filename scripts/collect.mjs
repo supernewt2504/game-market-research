@@ -51,7 +51,7 @@ async function googleChart(collection) {
 // 정오(KST) 이전 실행 = 예약이 자정을 넘겨 지연된 경우로 보고 전날로 귀속.
 function logicalKstDate(now = new Date()) {
   const kst = new Date(now.getTime() + 9 * 3600 * 1000);
-  if (kst.getUTCHours() < 12) kst.setUTCDate(kst.getUTCDate() - 1);
+  // 2026-12-03: 오전 09:30 수집으로 바뀌어 당일로 귀속(전날 귀속 규칙 폐지)
   return kst.toISOString().slice(0, 10);
 }
 

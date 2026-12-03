@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # 비서컴 전용: 당일(원스토어·갤럭시) OCR 랭킹을 repo 포맷으로 변환해 커밋·푸시.
-# launchd 로 매일 23:30 KST 실행(기존 23:45 collect dispatch 직전). GitHub daily-collect 가
+# launchd 로 매일 09:25·10:25·11:25 KST 실행(09:30 collect 직전, 2026-12-03 변경). 09:30 이후 새로 올리면 collect 를 force 재실행. GitHub daily-collect 가
 # data/kr_stores/<date>.json 을 스냅샷에 병합한다. 입력 파일(~/secretary/out/rank)이 없으면 조용히 생략.
 set -uo pipefail
 
@@ -47,7 +47,13 @@ git commit -q -m "kr-stores: 원스토어·갤럭시 $DATE (아이콘 포함) [s
 for i in 1 2 3; do
   git pull --rebase --autostash -q origin main >> "$LOG" 2>&1 \
     && git_push >> "$LOG" 2>&1 \
-    && { echo "[$(ts)] push 성공 $DATE" >> "$LOG"; exit 0; }
+    && { echo "[$(ts)] push 성공 $DATE" >> "$LOG"
+         if [ "$(TZ=Asia/Seoul date +%H%M)" -ge 0930 ]; then
+           GHB="$(command -v gh || echo /opt/homebrew/bin/gh)"
+           "$GHB" workflow run daily-collect.yml -R supernewt2504/game-market-research -f force=1 >> "$LOG" 2>&1 \
+             && echo "[$(ts)] 09:30 이후 반영 → daily-collect 재수집 요청" >> "$LOG"
+         fi
+         exit 0; }
   echo "[$(ts)] push 재시도 $i/3" >> "$LOG"; sleep 10
 done
 echo "[$(ts)] push 최종 실패 $DATE" >> "$LOG"

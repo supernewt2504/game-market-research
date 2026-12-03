@@ -1,14 +1,13 @@
 name: daily-collect
-# 밤(한국시간 23:50) 순위 수집 → 변동 비교 → 상승이유 조사 → 리포트 생성 → 커밋.
-# 날짜는 "실행 시각"이 아니라 "논리적 수집일"로 계산(지연 실행으로 날짜 밀림 방지).
-# 예약 누락 대비 새벽 backup 슬롯 + 비서컴 workflow_dispatch(주 트리거)를 함께 둔다.
+# 오전(한국시간 09:30) 순위 수집 → 변동 비교 → 상승이유 조사 → 리포트 생성 → 커밋. 10:00 메일 발송(daily-email).
+# (대표 지시 2026-12-03: "수집은 9시 30분에 진행해. 리포트는 10시에 발송하고") 수집일 = 수집한 날(KST 당일).
+# 예약 누락 대비 backup 슬롯 + 비서컴 workflow_dispatch(주 트리거)를 함께 둔다. 09~11시 KST 밖의 밀린 예약은 건너뜀.
 # 멱등성: 이미 신선한 스냅샷이 있으면 어떤 트리거든 전체 생략(이중 트리거 중복수집·재조사 토큰 낭비 방지).
 on:
   schedule:
-    - cron: "50 14 * * *"   # 14:50 UTC = 23:50 KST (기본)
-    - cron: "50 16 * * *"   # 01:50 KST (backup) — 정오 이전이라 전날로 귀속
-    - cron: "50 18 * * *"   # 03:50 KST (backup)
-    - cron: "50 20 * * *"   # 05:50 KST (backup)
+    - cron: "35 0 * * *"    # 00:35 UTC = 09:35 KST (기본 — 비서컴 09:30 dispatch 백업)
+    - cron: "50 0 * * *"    # 09:50 KST (backup)
+    - cron: "20 1 * * *"    # 10:20 KST (backup, 10:30 발송검증 전)
   workflow_dispatch:
     inputs:
       date:
@@ -50,14 +49,12 @@ jobs:
           IN_DATE: ${{ inputs.date }}
         run: |
           set -e
-          # 수집일: 수동 지정 > 논리적 수집일(정오 KST 이전 실행이면 전날로 귀속 → 지연 날짜 밀림 방지)
-          if [ -n "$IN_DATE" ]; then
-            DATE="$IN_DATE"
-          elif [ "$((10#$(TZ=Asia/Seoul date +%H)))" -lt 12 ]; then
-            DATE=$(TZ=Asia/Seoul date -d 'yesterday' +%F)
-          else
-            DATE=$(TZ=Asia/Seoul date +%F)
+          # 수집일: 수동 지정 > KST 당일 (2026-12-03부터 오전 09:30 수집)
+          KH=$((10#$(TZ=Asia/Seoul date +%H)))
+          if [ -z "$IN_DATE" ] && [ "${{ github.event_name }}" = "schedule" ] && { [ "$KH" -lt 9 ] || [ "$KH" -ge 12 ]; }; then
+            echo "예약 실행이 KST ${KH}시로 밀림 → 수집 시간(09~11시) 아님, 건너뜀"; exit 0
           fi
+          if [ -n "$IN_DATE" ]; then DATE="$IN_DATE"; else DATE=$(TZ=Asia/Seoul date +%F); fi
           echo "수집일: $DATE (실행 KST시각: $(TZ=Asia/Seoul date '+%F %H:%M'))"
 
           # 신선도 판정: 이 수집일(또는 이후)에 모은 스냅샷이 이미 있으면 '신선'
