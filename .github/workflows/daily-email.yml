@@ -1,13 +1,13 @@
 name: daily-email
-# 아침(한국시간 08:00~) 최신 리포트를 메일로 발송.
-# GitHub 예약(cron)은 누락/지연이 잦아 catch-up 슬롯을 여러 개 둔다(비서컴 08:00·08:30 dispatch 가 주 트리거).
+# 오전 10시(한국시간) 최신 리포트를 메일로 발송 (대표 지시 2026-12-03: "오전 10시 기준으로 리포팅").
+# GitHub 예약(cron)은 누락/지연이 잦아 catch-up 슬롯을 둔다(비서컴 10:00·10:30 dispatch 가 주 트리거).
 # send_email.py 가 마커(last_emailed.txt, "날짜:보낸플랫폼")를 플랫폼 단위로 보고 발송 → 08:30 이후 슬롯은
 # '발송검증' 역할: 미발송이면 발송, 일부 플랫폼(예: 원스토어·갤럭시)만 누락됐으면 그 플랫폼만 재발송(중복 없음).
 on:
   schedule:
-    - cron: "0 23 * * *"       # 23:00 UTC = 08:00 KST (기본 발송)
-    - cron: "30 23 * * *"      # 23:30 UTC = 08:30 KST (발송 30분 뒤 검증·누락분 재발송)
-    - cron: "0,30 0-2 * * *"   # 00:00~02:30 UTC = 09:00~11:30 KST (누락 대비 catch-up)
+    - cron: "0 1 * * *"        # 01:00 UTC = 10:00 KST (기본 발송)
+    - cron: "30 1 * * *"       # 01:30 UTC = 10:30 KST (발송 30분 뒤 검증·누락분 재발송)
+    - cron: "0,30 2 * * *"     # 02:00~02:30 UTC = 11:00~11:30 KST (누락 대비 catch-up)
   workflow_dispatch:
     inputs:
       tag:
@@ -47,10 +47,11 @@ jobs:
           SMTP_PORT: ${{ vars.SMTP_PORT }}
           MAIL_FROM: ${{ vars.MAIL_FROM }}
         run: |
-          # 대표 지시(2026-12-02): 하루 1회 오전에만 발송. GitHub 예약이 몇 시간씩 밀려 저녁에 실행되면 발송하지 않는다.
-          KST_HOUR=$(TZ=Asia/Seoul date +%H)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$KST_HOUR" -ge 12 ]; then
-            echo "예약 실행이 KST ${KST_HOUR}시로 밀림 → 오전 발송만 허용, 건너뜀"
+          # 대표 지시(2026-12-02): 하루 1회 오전에만 발송. (2026-12-03) 오전 10시 기준 — 12/3 새벽 3시에 밀린 예약이 발송된 일이 있어
+          # 예약·dispatch 모두 KST 10:00~11:59 에만 발송한다(강제 재발송 force 는 예외).
+          KST_HOUR=$((10#$(TZ=Asia/Seoul date +%H)))
+          if [ -z "${{ inputs.force }}" ] && { [ "$KST_HOUR" -lt 10 ] || [ "$KST_HOUR" -ge 12 ]; }; then
+            echo "KST ${KST_HOUR}시 실행 → 발송 시간(10~11시) 아님, 건너뜀"
             exit 0
           fi
           python3 scripts/send_email.py
