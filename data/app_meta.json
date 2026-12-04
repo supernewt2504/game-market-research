@@ -11243,5 +11243,69 @@
     "appId": "com.leya.omok",
     "source": "kr-google-match",
     "title": "omok"
+  },
+  "one:totalfootballmobilesoccer202o": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202605/20/SE202109241516523740056882/0000776041/ko/img/original/0000776041_20260520171214.png",
+    "released": "2024.07.08",
+    "developer": "CAIA CDANTO TACIINDIACIIIRITTD",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "Total Football: Mobile Soccer 202o"
+  },
+  "one:귀혼m": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/03/IF1423694711220120306141955/0000777774/ko/img/original/0000777774_20261203105743.png",
+    "released": "2024.11.21",
+    "developer": "mgamedevelop",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "귀혼M"
+  },
+  "gal:틀린그림찾기퀘스트": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/14/SE202611131453401280071991/0001012644/ko/img/original/0001012644_20261114180241.png",
+    "released": "2026.11.16",
+    "developer": "mobirix",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "틀린 그림 찾기 퀘스트"
+  },
+  "gal:barryprisonparkourescape": {
+    "icon": "https://play-lh.googleusercontent.com/iDfL9hwLVTuqq1gSFaLSykZYVxtCkfxfz612UrcRwP66uRyHev7dXDQC6EWNPlwnUdv-tdRMKexNkmDiZDM5Gw=w48",
+    "developer": "Playgama",
+    "country": null,
+    "released": "2025.10.31",
+    "url": "https://play.google.com/store/apps/details?id=com.playgama.barryprisonparkourescape27f21&hl=ko&gl=kr",
+    "appId": "com.playgama.barryprisonparkourescape27f21",
+    "source": "kr-google-match",
+    "title": "Barry Prison: Parkour Escape!"
+  },
+  "gal:둠스데이듄파트3": {
+    "icon": "https://play-lh.googleusercontent.com/132WBBnm91gLg1eqP7T9aM_PK48ulCbl1dpzNp4WYZAN4z_WwuxIwMwhPgGgFqVOC6L1YfLHsblpdF5wO89PEpI=w48",
+    "developer": "IGG.COM",
+    "country": "CN",
+    "released": "2023.03.14",
+    "url": "https://play.google.com/store/apps/details?id=com.igg.android.doomsdaylastsurvivors&hl=ko&gl=kr",
+    "appId": "com.igg.android.doomsdaylastsurvivors",
+    "source": "kr-google-match",
+    "title": "둠스데이 × 듄: 파트 3"
+  },
+  "gal:happypianomusictilesmagicpianotiles": {
+    "icon": "https://play-lh.googleusercontent.com/NoaW9Q3wi3hetAYZSPgFh6fQCAPksMR-rwsrXN84g7zNCd0NHfREuuMNlETq2uLmDZ-rznqAbktFFm7SIy47Lw=w48",
+    "developer": "CodiPlayer",
+    "country": null,
+    "released": "2022.12.26",
+    "url": "https://play.google.com/store/apps/details?id=piano.music.pop.tiles.game.beat&hl=ko&gl=kr",
+    "appId": "piano.music.pop.tiles.game.beat",
+    "source": "kr-google-match",
+    "title": "Piano Music Heart: Pop Tiles"
+  },
+  "gal:gachalifedalgona": {
+    "icon": "https://play-lh.googleusercontent.com/1lrIYqfp3xHxFCASxQ2hVaTPLkjoDHpLYVCuiLGOu2v7vCHfjE7hm2gtGgHAqOVm83KOUUW1878BoIh1kGcTrg=w48",
+    "developer": "Lunime",
+    "country": null,
+    "released": "2018.10.23",
+    "url": "https://play.google.com/store/apps/details?id=air.com.lunime.gachalife&hl=ko&gl=kr",
+    "appId": "air.com.lunime.gachalife",
+    "source": "kr-google-match",
+    "title": "Gacha Life"
   }
 }
