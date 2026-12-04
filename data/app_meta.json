@@ -657,6 +657,13 @@
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/94/4a/41944af3-4f15-7599-0cdf-12ae5a303af1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
+  "1573906210": {
+    "released": "2025.04.23",
+    "developer": "NETEASE INTERACTIVE ENTERTAINMENT PTE. LTD",
+    "country": "CN",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/1c/d6/e71cd632-c097-345d-4626-6db477b19805/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.jpg",
+    "source": "apple"
+  },
   "1580691683": {
     "released": "2023.07.04",
     "developer": "Com2uS Corp.",
@@ -10310,7 +10317,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202603/13/IF1423499941320130701113434/0000730787/ko/img/original/0000730787_20260313111557.png",
     "released": "2018.07.12",
     "developer": "Efun Company",
-    "country": null,
+    "country": "CN",
     "source": "kr-onestore",
     "title": "삼국지M"
   },
@@ -10758,8 +10765,8 @@
   "one:삼국지전기판": {
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/16/SE202007212129343820052373/0001007763/ko/img/original/0001007763_20261116154441.png",
     "released": "2026.11.29",
-    "developer": "",
-    "country": null,
+    "developer": "Qookka Games",
+    "country": "CN",
     "source": "kr-onestore",
     "title": "삼국지 전기판"
   },
@@ -10945,7 +10952,7 @@
   "6825053673": {
     "released": "2026.11.24",
     "developer": "Mobsmile Games",
-    "country": null,
+    "country": "KR",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/b9/31/82b9315f-7e71-8d80-6e0d-aee63a63cfe3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -10969,5 +10976,272 @@
     "country": "KR",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/43/37/014337cd-9f87-a37e-ce09-494be2cf8bbf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
+  },
+  "com.standegg.wulin": {
+    "released": "2025.12.08",
+    "developer": "StandEgg Co., Ltd.",
+    "country": "KR",
+    "icon": "https://play-lh.googleusercontent.com/9k400RvPZT8HCnDUFcOw9i-hnyrsILJd9laHA_PBShJ9y5o8OSxN0l-Cw6uZWtHNyocrqLMyjKZJU36R7wUS5Q=w48",
+    "source": "google"
+  },
+  "com.neowizgames.game.browndust2": {
+    "released": "2023.06.15",
+    "developer": "NEOWIZ",
+    "country": "KR",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaiZwpaNO-bEOZU3VQ8AxA9CUiYwgqVmyGAn90WKzx4gSbxk9WBnq3eRpBvxaA_C_HFgoDHKdLV1GEoPgEdlkRtzOkGsuRz=w48",
+    "source": "google"
+  },
+  "com.aicunning.game": {
+    "released": "2026.11.19",
+    "developer": "MEGAMOON",
+    "country": "KR",
+    "icon": "https://play-lh.googleusercontent.com/RtXH4AdJtQUXxc99amAyLVCiapx0H61EGnPQR-rVKeH03oCLuZaCYqeihxlNa5AUvsIdOk4H4EY0tJ8QPATTkg=w48",
+    "source": "google"
+  },
+  "6759582307": {
+    "released": "2026.07.01",
+    "developer": "Youngdal Kim",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/7f/c1/b27fc16d-4444-9d3d-94c0-3de7b25b3dad/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6762611733": {
+    "released": "2026.07.15",
+    "developer": "Pi Games",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/3e/98/623e984d-93ec-3e17-2aef-b976b5b67f74/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6813002872": {
+    "released": "2026.12.03",
+    "developer": "cookapps",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/fd/65/5cfd651f-37a3-ec6d-1f31-0712da57ccfe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6786206777": {
+    "released": "2026.07.13",
+    "developer": "Combo Games",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/0d/a9/be0da923-b076-2766-49c2-9b4de9b3ddcf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6801607933": {
+    "released": "2026.08.17",
+    "developer": "Voodoo",
+    "country": "FR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/ec/b3/56ecb341-b305-8745-5740-0ec7eb0995e0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6450099588": {
+    "released": "2023.06.20",
+    "developer": "NEOWIZ",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/8f/0d/3d8f0d8c-ef64-1d39-5ced-76920a8b56fd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:에브리타운점핑타운업데이트": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/02/SE201507012152584090006503/0000734814/ko/img/original/0000734814_20261202103120.png",
+    "released": "2018.12.18",
+    "developer": "위메이드커넥트",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "에브리타운 : 점핑타운 업데이트"
+  },
+  "one:델리팡": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202103/12/SE202011111930540010053855/0000754743/img/original/0000754743_DP000101_20210312194642.png",
+    "released": "2021.03.15",
+    "developer": "swgames",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "델리팡"
+  },
+  "one:에보니왕의귀환evonythekingss": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202404/23/SE201602140238062270008713/0000758142/ko/img/original/0000758142_DP000101_20240423202356.png",
+    "released": "2021.10.19",
+    "developer": "TG Inc",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "에보니: 왕의 귀환 (Evony: The King'Ss…"
+  },
+  "one:메틴파멸의서곡": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202408/07/IF1423501814720130923140945/0000776730/ko/img/original/0000776730_DP000101_20240807184138.png",
+    "released": "2024.09.23",
+    "developer": "세시소프트",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "메틴: 파멸의 서곡"
+  },
+  "one:스틱맨선넘네": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202611/23/SE202608191732440730070032/0001010559/ko/img/original/0001010559_20261123162250.jpg",
+    "released": "2026.12.02",
+    "developer": "GM 게임",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "스틱맨: 선 넘네"
+  },
+  "one:블레이드오브카오스글로벌": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/16/SE201910231622326720048578/0001012333/ko/img/original/0001012333_20261116182840.png",
+    "released": "2026.12.03",
+    "developer": "UNLOCK INTERNATIONAL LIMITED",
+    "country": "HK",
+    "source": "kr-onestore",
+    "title": "블레이드 오브 카오스:글로벌"
+  },
+  "one:잔불의기사키우기방치형rpg": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/11/SE202611041842342040071642/0001011990/ko/img/original/0001011990_20261111192401.png",
+    "released": "2026.11.30",
+    "developer": "Blackhammer",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "잔불의 기사 키우기: 방치형 RPG"
+  },
+  "one:영야의계약": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/03/SE202509272038119140067326/0001011901/ko/img/original/0001011901_20261103224847.png",
+    "released": "2026.11.29",
+    "developer": "맨틀 게임",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "영야의 계약"
+  },
+  "one:불멸전선끝나지않은전쟁": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/16/IF1423502747520131119171041/0001012767/ko/img/original/0001012767_20261116163914.png",
+    "released": "2026.12.01",
+    "developer": "WENEE",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "불멸전선: 끝나지 않은 전쟁"
+  },
+  "one:포트리스3blue": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/15/SE202602131136593160068255/0001010555/ko/img/original/0001010555_20261015144816.png",
+    "released": "2026.11.30",
+    "developer": "CCR HOLDINGS Co Ltd",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "포트리스3 BLUE"
+  },
+  "one:여왕님은귀찮아방치형키우기": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/26/SE202507051940489630066848/0001013462/ko/img/original/0001013462_20261126230157.png",
+    "released": "2026.12.01",
+    "developer": "302GAMES",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "여왕님은 귀찮아: 방치형 키우기"
+  },
+  "one:다크에덴r": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/22/SE201709141540141890018126/0001008689/ko/img/original/0001008689_20261022143049.png",
+    "released": "2026.12.03",
+    "developer": "PlayWorks Corporation",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "다크에덴R"
+  },
+  "one:왕검키우기방치형rpg": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/23/SE202504121633016710066324/0001009234/ko/img/original/0001009234_20260923111516.png",
+    "released": "2026.12.01",
+    "developer": "주식회사 조직게임즈",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "왕 검 키우기 : 방치형 RPG"
+  },
+  "one:초월의기사혈월의맹세": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/27/SE202608121018571380069931/0001011423/ko/img/original/0001011423_20261027164903.png",
+    "released": "2026.12.02",
+    "developer": "PLAYTRAP Co., Ltd",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "초월의 기사: 혈월의 맹세"
+  },
+  "one:사신키우기클래식": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202611/13/IF1423231847620110110155234/0001010484/ko/img/original/0001010484_20261113153326.jpg",
+    "released": "2026.12.03",
+    "developer": "DAERISOFT",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "사신키우기 클래식"
+  },
+  "one:섹스타닷넷더무비이제는08": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/05/SE202307251506337130062051/0001006409/ko/img/original/0001006409_20260605204405.png",
+    "released": "2026.08.28",
+    "developer": "adultfactory19",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "섹스타닷넷 더 무비: 이제는 08"
+  },
+  "one:mlb퍼펙트이닝26": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202607/02/SE202206161050187750059312/0000763472/ko/img/original/0000763472_20260702110101.png",
+    "released": "2022.07.21",
+    "developer": "Com2uS USA, Inc",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "MLB 퍼펙트 이닝 26"
+  },
+  "one:어쩌다힐러": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/23/SE202609221847585480070601/0001009517/ko/img/original/0001009517_20260923113248.png",
+    "released": "2026.10.27",
+    "developer": "Heillia Games",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "어쩌다힐러"
+  },
+  "one:베타게임서린잔향의방주": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/25/SE202611251248431610072390/0001013482/ko/img/original/0001013482_20261125150022.png",
+    "released": "2026.11.27",
+    "developer": "Windrome Inc",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "[베타게임]서린: 잔향의 방주"
+  },
+  "one:아인델": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/30/SE202611300326390290072560/0001013849/ko/img/original/0001013849_20261130034746.png",
+    "released": "2026.12.02",
+    "developer": "Studio Spoc",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "아인델"
+  },
+  "gal:삼국지전기판": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/16/SE202007212129343820052373/0001007763/ko/img/original/0001007763_20261116154441.png",
+    "released": "2026.11.29",
+    "developer": "Qookka Entertainment Limited",
+    "country": "CN",
+    "source": "kr-onestore",
+    "title": "삼국지 전기판"
+  },
+  "gal:mlb클러치히트베이스볼26": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/03/SE202403081112206530063562/0000774919/ko/img/original/0000774919_20260903173854.png",
+    "released": "2024.06.12",
+    "developer": "WILD CALY PTE. LTD",
+    "country": "SG",
+    "source": "kr-onestore",
+    "title": "MLB 클러치 히트 베이스볼 26"
+  },
+  "gal:메이플스토리m": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/201212/26/IF1423526024620111124165133/0000320984/img/original/0000320984_DP000101.png",
+    "released": "2012.12.26",
+    "developer": "추천",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "메이플스토리M"
+  },
+  "one:al7tltjatl": {
+    "icon": "https://play-lh.googleusercontent.com/HVx66XLcLhyf94EPtoxCH2xyBcV2kpgparUPxRVXw2zrjLALknK-D6q8VMm3dL9F6s6T35cgcuiOXyT8Ay7u=w48",
+    "developer": "StarApp Sistemas",
+    "country": "BR",
+    "released": "2022.08.23",
+    "url": "https://play.google.com/store/apps/details?id=br.com.starapp.al7barbearia&hl=ko&gl=kr",
+    "appId": "br.com.starapp.al7barbearia",
+    "source": "kr-google-match",
+    "title": "AL7"
+  },
+  "gal:오목챔피언omokchampion": {
+    "icon": "https://play-lh.googleusercontent.com/Mrdx7UznXP22zzHJok6XF94TE_iodD_owv_lM5Pillk9h8gl6DcABpu5l3iTGr34KRq1WW8UYCPa_ONULV0qjsg=w48",
+    "developer": "LEE JAEMIN",
+    "country": "KR",
+    "released": "2026.07.24",
+    "url": "https://play.google.com/store/apps/details?id=com.leya.omok&hl=ko&gl=kr",
+    "appId": "com.leya.omok",
+    "source": "kr-google-match",
+    "title": "omok"
   }
 }
