@@ -1,18 +1,18 @@
 {
   "date": "2026-12-04",
-  "collected_at": "2026-12-04 09:00",
+  "collected_at": "2026-12-04 10:00",
   "source": "secretary-rankcheck",
   "depth": {
     "onestore_grossing": 499,
     "onestore_popular": 503,
     "galaxy_grossing": 100,
-    "galaxy_popular": 31
+    "galaxy_popular": 496
   },
   "games": {
     "projectA": {
       "onestore": {
         "popular": 413,
-        "grossing": 381
+        "grossing": 380
       },
       "galaxy": {
         "popular": null,
@@ -21,7 +21,7 @@
     },
     "projectB": {
       "onestore": {
-        "popular": 23,
+        "popular": 22,
         "grossing": 204
       }
     }
