@@ -8796,7 +8796,7 @@
   "gal:buildaqueen2025": {
     "icon": "https://play-lh.googleusercontent.com/ktBaIk-ewLPXRs3pb3ov84Rr4iAPFrGFljNMAPmVn5W-eqvpiScPPJhH2sdMbn4Ed1r91XcHLyOn4Q48aSbbPXA=w48",
     "developer": "Supersonic Studios LTD",
-    "country": null,
+    "country": "CY",
     "released": "2022.10.27",
     "url": "https://play.google.com/store/apps/details?id=com.Polystation.BuildABabe&hl=ko&gl=kr",
     "appId": "com.Polystation.BuildABabe",
@@ -10938,7 +10938,7 @@
   "6740699102": {
     "released": "2025.01.20",
     "developer": "SUPERSONIC STUDIOS LTD",
-    "country": null,
+    "country": "CY",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/2f/c3/0b2fc39f-6c6c-bd59-a989-a899888e901f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -11220,7 +11220,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/201212/26/IF1423526024620111124165133/0000320984/img/original/0000320984_DP000101.png",
     "released": "2012.12.26",
     "developer": "추천",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "메이플스토리M"
   },
@@ -11307,5 +11307,88 @@
     "appId": "air.com.lunime.gachalife",
     "source": "kr-google-match",
     "title": "Gacha Life"
+  },
+  "com.moayong.google": {
+    "released": "2026.02.11",
+    "developer": "엔트릴게임즈",
+    "country": "KR",
+    "icon": "https://play-lh.googleusercontent.com/ajxJCVUQbRlUp6gKESaLm89emZa_RJhB7Bni_z5vwzhTzBmb-xPnbaJjKXeN1Cm5GGfFotBtFy-1sRUqWPyHYxg=w48",
+    "source": "google"
+  },
+  "io.burgermonster.outpick.stk": {
+    "released": "2026.12.02",
+    "developer": "CookApps",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/nq8Pc49Xv4MPFx2_4AMaaNjcWTtXxE4bCNjy6XDapRnj2MwCRdmLRirTjGnbvdq7sUE8Hu_y5Jug3I0g5fWV=w48",
+    "source": "google"
+  },
+  "com.easybrain.number.puzzle.game": {
+    "released": "2021.08.26",
+    "developer": "Easybrain",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/S9e-E913xUQble2W1vkAQwDlsYnKijcybZ7Lvbhsy-_QjC1Prn__FTUidsyg0wpWDk2ESlE1CS9p3nH0zUJ-=w48",
+    "source": "google"
+  },
+  "6835308605": {
+    "released": "2026.11.29",
+    "developer": "Daesung Park",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/d3/7b/6bd37bae-742c-fcba-4fdd-176be2236737/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6741889270": {
+    "released": "2025.04.14",
+    "developer": "YONGJIN JO",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/19/d9/bd19d9bc-30fd-a68a-334b-48849c91fb00/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:dk모바일리본": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202507/15/SE202009221208487260053133/0001001591/ko/img/original/0001001591_20250715172746.png",
+    "released": "2025.07.30",
+    "developer": "(주) Ntrance",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "DK모바일 리본"
+  },
+  "one:전희소녀심쿵지휘관": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/01/SE202408161706127070064593/0001013513/ko/img/original/0001013513_20261201111534.png",
+    "released": "2026.12.04",
+    "developer": "HARMONIE METAL PRODUCTS LIMITED",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "전희소녀: 심쿵 지휘관"
+  },
+  "one:1": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202608/07/SE201712111655503860019876/0001005637/ko/img/original/0001005637_20260807022249.png",
+    "released": "2026.09.16",
+    "developer": "",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "1ー」~ーーー~」ニエーー"
+  },
+  "one:집행검클래식": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/30/SE202503210116078820066208/0001007176/ko/img/original/0001007176_20260630220046.png",
+    "released": "2026.07.30",
+    "developer": "PLAYUC",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "집행검 클래식"
+  },
+  "one:벽돌깨기19금성인갤러리후방주의": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/11/SE202007151150337080052306/0000779272/ko/img/original/0000779272_20261111144459.png",
+    "released": "2024.10.31",
+    "developer": "",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "벽돌깨기 - 19금 성인 갤러리 (후방 주의)"
+  },
+  "gal:라그나로크backtoglory": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202505/13/SE202504301554284550066454/0001000757/ko/img/original/0001000757_20250513134529.png",
+    "released": "2025.07.06",
+    "developer": "GRAVITY",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "라그나로크 : Back to Glory"
   }
 }
