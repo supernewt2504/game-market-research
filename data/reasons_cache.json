@@ -1,12 +1,12 @@
 {
   "431946152": {
-    "researchedAt": "2026-12-05T00:32:04.581Z",
+    "researchedAt": "2026-12-06T00:32:07.582Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "스토어 정기 업데이트(버그·안정성 개선) 외 확인된 상승 원인 없음",
-      "summary": "검색으로 찾은 기사 중에는 App Store 매출 11위 상승 원인을 직접 다룬 기사가 없었습니다. 스토어에 공개된 최근 업데이트 내역은 정기 업데이트로서 버그 수정과 속도·안정성 개선만 언급하고 있어, 이를 순위 상승의 직접 원인으로 보기 어렵습니다. 따라서 원인은 확정하지 못했으며, 매출 이벤트나 신규 콘텐츠 등 구체적 요인은 추가 확인이 필요합니다.",
+      "short": "12월 시즌 이벤트 추정, 기사 미확인(스토어 내역 근거 아님)",
+      "summary": "이번 6위 상승의 직접적인 원인을 확인하는 기사는 찾지 못했다. 검색된 한국 기사들은 2024년 어린이날 시기의 매출 급등을 다루며, 이번 순위 상승과 직접 연결되지 않는다. 제공된 스토어 업데이트 내역은 버그 수정과 안정성 개선이라는 일반적 문구뿐이라 원인 근거로 쓸 수 없다. 2026년 12월 블로그 정리에 따르면 입양하세요 크리스마스 업데이트(12월 6일) 등 겨울 시즌 콘텐츠가 예정되어 있어 연말 콘텐츠 효과가 유력한 추정이지만, 이는 검증되지 않은 추측이다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/QqZj22aXblAyYDxLQw-Gg0ycW0QkKhrDnwqgERZU9BMRXZnMlgXfq-94sikG5mEpt_I0lzZxcUzfLblmQgwYzUE=w128",
       "screenshots": [
@@ -93,13 +93,13 @@
     }
   },
   "638689075": {
-    "researchedAt": "2026-12-05T00:31:25.540Z",
+    "researchedAt": "2026-12-06T00:31:49.889Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "크리스마스 컬렉션·시즌 패스·신규 모험 업데이트로 매출 순위 상승 추정",
-      "summary": "검색에서는 꿈의 마을의 App Store 순위 상승을 직접 다룬 한국어 기사를 찾지 못했다. 스토어 최근 업데이트 내역에 따르면 크리스마스 카드 컬렉션 완성 보상, 알파인 패스와 크리스마스 패스, 마이크로프트·리처드와 엘런이 등장하는 크리스마스 모험, 새 레가타 시즌과 크리스마스 크루즈, 바리스타 학교 건물이 추가됐다. 연말 시즌 콘텐츠 추가가 과금 유도로 이어졌을 가능성이 있으나, 이는 업데이트 내역에 근거한 추정이며 확인된 매출 원인은 아니다.",
+      "short": "연말 크리스마스 컬렉션·패스 등 신규 콘텐츠 투입으로 순위 상승 추정",
+      "summary": "검색에서 이 순위 변동을 직접 다룬 한국어 기사는 찾지 못했다. 스토어 업데이트 내역 기준으로 보면 연말 한정 카드 컬렉션, 크리스마스 및 알파인 시즌 패스, 신규 모험 스토리, 레가타 시즌과 신규 건물이 함께 들어와 이용자 유입과 매출을 끌어올렸을 가능성이 크다. 다만 이는 업데이트 구성에 근거한 추정이며, 실제 매출 집계나 공식 발표로 확인된 내용은 아니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/bVg7mo4Mdc1bq882a-q3SxgiWKIiRLsW1MdYcwXvtLEDlXrKorLm3p8kHB2MUJhWL5tjVk6_-_I2DOAIwmR2EA=w128",
       "screenshots": [
@@ -167,13 +167,13 @@
     }
   },
   "898986747": {
-    "researchedAt": "2026-11-27T03:18:55.815Z",
+    "researchedAt": "2026-12-06T00:31:28.574Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "스토어 업데이트(마법고 재오픈·크리스마스 이벤트) 영향 추정, 기사 미확인",
-      "summary": "최신 한국어 기사에서 이 순위 상승을 직접 다룬 보도를 찾지 못했다. 제공된 스토어 업데이트 내역에는 마법고 '용과 마법사의 약속', 크리스마스 전야제 '크리스마스 익스프레스 2', 어썸 스타일 '동화나라'가 포함되어 있어 신규 콘텐츠와 이벤트 공개가 매출 상승의 원인일 가능성이 있다. 다만 App Store 매출 79계단 상승과 특정 업데이트의 인과관계는 검증되지 않았으므로 추정으로만 본다.",
+      "short": "클래식 NPC 대사 스킵·스쿨핑크 인원 제한 해제 업데이트 추정",
+      "summary": "이번 상승을 직접 설명하는 최신 한국어 기사는 찾지 못했다. 스토어 업데이트 내역에 스토리 모드 클래식 NPC 대사 스킵 기능과 스쿨핑크의 최소 인원 제한 해제가 포함되어 있어, 플레이 편의성 개선이 신규 유입이나 복귀 유저 증가로 이어졌을 가능성이 있다. 다만 이는 업데이트 내역에 근거한 추정이며, 매출 이벤트나 프로모션 여부는 확인되지 않았다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb4IeAz_3qK2jAUC_18TFJA1LQEo7oC3D7VcRMB0maKKlo_Sr8RQVHJigOzRRUDtv-y1_FR82Lx-YxmYs9KksJD0wSI=w128",
       "screenshots": [
@@ -185,7 +185,7 @@
       "video": "https://www.youtube.com/embed/UuJoHFlFUNY?vq=large&rel=0&autohide=1&showinfo=0",
       "videoImage": "https://play-lh.googleusercontent.com/2wT0t3GtMzbvsn1Wk31tw1XSuR1E5ljoiDG2M7Mi9EGyGAVln6P9Tr4uU4nai3Tee33WoGjzyz9M9zePdMrKBA=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=net.kernys.aooni&hl=ko&gl=kr",
-      "recentChanges": "- 다시 만나는 마법고, [용과 마법사의 약속]<br>- 크리스마스 전야제 : 크리스마스 익스프레스 2<br>- 어썸 스타일 : 동화나라"
+      "recentChanges": "- 스토리모드 클래식 npc 대사 스킵 추가<br>- 스쿨핑크 최소 인원 제한 해제"
     }
   },
   "943690848": {
@@ -211,13 +211,13 @@
     }
   },
   "947258826": {
-    "researchedAt": "2026-11-27T03:18:49.063Z",
+    "researchedAt": "2026-12-06T00:32:12.264Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "42시티배 알까기 대회 개최 및 스킨 추가 업데이트(스토어 내역 근거)",
-      "summary": "검색에서 이번 앱스토어 매출 80계단 상승의 원인을 직접 다룬 한국어 기사는 찾지 못했다. 모바일인덱스 실시간 차트에는 마피아42가 App Store 매출 6위로 나타나지만, 상승 이유를 설명하는 내용은 없다. 따라서 판단은 스토어 업데이트 내역에 나온 '42시티배 알까기 대회' 개최와 스킨 추가를 근거로 한 추정이며, 검증되지 않았다.",
+      "short": "42시티배 알까기 대회 개최와 스킨 추가로 매출 순위 상승 추정",
+      "summary": "검색으로는 마피아42의 순위 상승 원인을 직접 다룬 최신 한국어 기사를 찾지 못했다. 스토어 업데이트 내역에 42시티배 알까기 대회 개막과 스킨 추가가 적혀 있어, 이 대회성 콘텐츠와 신규 스킨이 결제 유입을 늘렸을 가능성이 있다. 다만 이는 업데이트 내역에 근거한 추정이며, 실제 매출 증가 폭이나 이벤트 효과는 확인되지 않았다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/WDmskcXWZg3KGLKdTd4DOAmMCfO3fuV7J3-074To22GFvVaFVE3Nyu-RJdVTrG4hqMD7AK5oKm3-0uzhj80cWzs=w128",
       "screenshots": [
@@ -316,13 +316,13 @@
     }
   },
   "1105855019": {
-    "researchedAt": "2026-12-05T00:33:02.140Z",
+    "researchedAt": "2026-12-06T00:31:34.224Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "크리스마스 익스프레스 이벤트 추가(기사 미확인, 스토어 근거)",
-      "summary": "검색에서 Gardenscapes의 App Store 매출 순위 상승을 직접 다룬 한국어 기사는 찾지 못했다. 스토어 업데이트 내역에는 '크리스마스 익스프레스' 신규 이벤트가 포함되어 있어 연말 이벤트 추가가 순위 상승의 유력한 원인으로 보인다. 다만 이는 업데이트 내역에 근거한 추정이며, 매출 증가 폭이나 실제 기여도는 확인되지 않았다.",
+      "short": "홀리데이 업데이트 및 크리스마스 익스프레스 이벤트 추가(기사 미확인)",
+      "summary": "한국어 기사는 찾지 못했다. 스토어 업데이트 내역에 따르면 11월 말 홀리데이 시즌 업데이트에서 크리스마스 익스프레스 이벤트가 추가됐으며, 연휴 기간 가족이 함께하는 내용의 이벤트다. 다만 이 업데이트가 매출 순위 7계단 상승의 직접 원인인지는 확인되지 않았고, 연말 시즌 수요와 함께 작용했을 가능성으로만 판단한다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/C5Yp55qwwU8zJAkfO9DQTtHauJcmQgMM59HH8odxPM6KlHiqO6WY9jZsWnIN1k3pfgwo2o3e3ygiizwHSIPbY-w=w128",
       "screenshots": [
@@ -2527,14 +2527,23 @@
     }
   },
   "com.percent.aos.luckydefense": {
-    "researchedAt": "2026-11-21T14:46:57.444Z",
-    "verified": false,
+    "researchedAt": "2026-12-06T00:31:58.743Z",
+    "verified": true,
     "data": {
-      "verified": false,
+      "verified": true,
       "category": "매출 이벤트",
-      "short": "블랙 프라이데이 이벤트·한계 돌파 업데이트로 매출 순위 상승 추정",
-      "summary": "운빨존많겜 관련 최근 한국어 기사는 찾지 못했고, 확인된 기사는 2024년 출시 당시 내용뿐이라 이번 13계단 상승의 직접 근거로 쓸 수 없습니다. 스토어 업데이트 내역에는 블랙 프라이데이 이벤트와 매일 받는 선물이 포함되어 있어 매출 순위를 끌어올린 요인일 가능성이 있습니다. 같은 내역의 불멸 영웅 한계 돌파 업데이트도 함께 작용했을 수 있으나, 이는 스토어 공지에 근거한 추정이며 실제 매출 기여도는 확인되지 않았습니다.",
-      "articles": [],
+      "short": "블랙프라이데이·불멸 캐릭터 뽑기 이벤트로 구글 매출 상승",
+      "summary": "111퍼센트가 불멸 등급 캐릭터 '아이엠 미야옹'을 얻을 수 있는 이벤트와 뽑기 횟수에 따른 보상, 한정 퀘스트를 열었고, 한정 상품 판매 블랙프라이데이 프로모션을 함께 진행했습니다. 관련 업계는 이런 과금·플레이 욕구 자극 프로모션이 구글 매출 순위 반등(20일 25위에서 나흘 만에 4위)의 주된 요인이라고 분석했습니다. 다만 기사는 이 반등이 대규모 업데이트로 유저층이 넓어진 결과가 아니어서 지속성은 지켜봐야 한다고 평가하며, 스토어 업데이트 내역의 영웅 성장 이벤트와 사격 카니발은 기사에서 직접 언급되지 않았습니다.",
+      "articles": [
+        {
+          "title": "111퍼센트 '운빨존많겜' 역주행 왜? - 더게임스데일리",
+          "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408188"
+        },
+        {
+          "title": "[월요게임순위] 11월 3주차, '운빨존많겜' 구글 매출 톱5 복귀 - 월요신문",
+          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=320935"
+        }
+      ],
       "icon": "https://play-lh.googleusercontent.com/iUpY19F2MUcMI3-bImwZu1fg23o1LJjoo3FY-9R2jxj-SC-9R_gPXBw4tF0LJcFWPFvNPWa6w13D86QiglCG3A=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/_WCB0beJZi5wmlpVGWrtCUF1blUTmmWrelCzqsGftOJaHY1715bwPi1_6ULvLuyxLL3fYczJV3wbMt80vE4uhA=w400",
@@ -2545,7 +2554,7 @@
       "video": "https://www.youtube.com/embed/HwgaDIsxnm8?vq=large&rel=0&autohide=1&showinfo=0",
       "videoImage": "https://play-lh.googleusercontent.com/HpHINXkyIXVqlF5X2o64Tg2qZcBvt0eG-B08SFjCkpG77nwXVCElVKOC98fVg00rh5O9VRXRDaBADugkI9mq=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.percent.aos.luckydefense&hl=ko&gl=kr",
-      "recentChanges": "■ 불멸 영웅 ‘아이엠 미야옹’의 한계 돌파가 추가됩니다!<br>* 한계 돌파 기념 이벤트에서 한정 스킨과 전용 소환 이펙트를 만나보세요.<br>■ 블랙 프라이데이 시작! 다양한 상품과 스킨, 매일 받는 선물이 찾아옵니다.<br>■ 편의성 개선 및 버그 수정"
+      "recentChanges": "■ 사신 개구리 ＆ 그랜드 마마 ‘영웅 성장 이벤트’ 시작!<br>- 두 불멸 영웅 레벨 UP 찬스! 한정 스킨과 소환 이펙트까지!<br>■ 탕탕! ‘사격 카니발’ 개장!<br>- 한정 스킨 ‘설원 로카’를 손에 넣으세요!<br>■ 편의성 개선 및 버그 수정"
     }
   },
   "com.fun.lastwar.gp": {
@@ -4655,17 +4664,21 @@
     }
   },
   "6761901736": {
-    "researchedAt": "2026-11-24T03:04:36.920Z",
-    "verified": false,
+    "researchedAt": "2026-12-06T00:31:43.255Z",
+    "verified": true,
     "data": {
-      "verified": false,
-      "category": "기타",
-      "short": "App Store 6계단 상승 원인 미확인(추가 근거 필요)",
-      "summary": "최신 한국어 기사에서 이 게임의 App Store 6계단 상승 원인을 확인하지 못했다. 검색된 11월 3주차 구글 매출 순위 기사에는 이 게임이 구글 매출 12위에 올랐다는 내용만 있고, 블랙프라이데이 이벤트 효과는 다른 게임 사례에 해당한다. 제공된 스토어 업데이트 내역(recentChanges)도 없어 콘텐츠·이벤트 원인을 특정할 수 없으므로 추가 확인이 필요하다.",
+      "verified": true,
+      "category": "신규 오픈",
+      "short": "출시 초기 통합 순위 급등, 신규 출시 효과로 판단",
+      "summary": "검색된 게임뷰 기사에 따르면 이 게임은 주간 통합 순위가 99위에서 16위로 크게 올랐고, 구글 일간 순위도 14일 53위에서 20일 11위까지 상승했다. 같은 기사는 출시 직후라 집계 기간이 짧았던 점도 함께 짚었다. 헝그리앱 주간 랭킹에서는 이 게임이 한때 1위권을 지키다 신작 등장 이후 5위로 밀렸다고 전해, 출시 초반 화제성이 순위 변동의 배경으로 보인다. 다만 기사들은 주로 구글 플레이와 통합 순위를 다루며 앱스토어 매출 19위 상승의 직접 원인은 확인하지 못했다.",
       "articles": [
         {
-          "title": "[월요게임순위] 11월 3주차, '운빨존많겜' 구글 매출 톱5 복귀",
-          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=320935"
+          "title": "컴투스 '제우스', '니케' 제치고 주간 매출 2위…'도깨비의세계' 6주째 선두 - 게임뷰",
+          "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=62578"
+        },
+        {
+          "title": "[11월 4주차 HA랭킹] 템빨 제대로 받았다! 미르2 독주 끝낸 넥슨, 아주르 프로밀리아까지 상위권 진입 - 헝그리앱",
+          "url": "https://m.hungryapp.co.kr/news/news_view.php?pid=143829&catecode=011&rtype=B&bcode=news"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/gqKZIBDTE-FutPcl0yO1sKRUV1VroQ-ri1L7MUyFd_c4V4CBBRMwvWlLl7880JCSFwPntfjz12wfdAfA9oE8YJ4=w128",
@@ -5040,34 +5053,26 @@
     }
   },
   "6757360957": {
-    "researchedAt": "2026-11-21T14:46:22.914Z",
+    "researchedAt": "2026-12-06T00:31:21.312Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "컨텐츠 업데이트",
-      "short": "W1 시즌·출시 100일 백일축제 및 아시안컵 테마 서버 운영",
-      "summary": "빌리빌리 게임은 10월 3일 신규 시즌 '등극 1시즌(W1)'을 열고 6대 직업 강화와 신규 지도·전략 요소를 추가했습니다. 같은 시기 출시 100일 기념 '백일축제'와 인플루언서가 참여하는 특별 테마 서버도 진행했습니다. 11월 28일에는 아시아 7개 지역 이용자가 참여하는 '아시안컵' 테마 서버가 열릴 예정이며, 신규 이용자에게 성장 지원 보상도 제공됩니다. 다만 수집한 기사들은 이벤트와 업데이트 내용만 다루며, 앱스토어 순위 14위 진입과의 직접적인 인과관계는 명시하지 않았습니다.",
+      "short": "W2 시즌 '남군의 봉화'(11/21) 오픈 효과로 추정, 인과는 미확인",
+      "summary": "빌리빌리 게임은 11월 21일 W2 시즌 '남군의 봉화'를 열며 남군을 두고 유비와 손권 세력이 다투는 배경의 새 지도와 동맹 전투를 추가했습니다. 같은 시즌에 신규 건물 '요충지', 변부인·고순 등 신규 무장과 전법, 무장의 진영을 바꾸는 '이적령' 기능도 들어갔습니다. 다만 확인된 기사는 시즌 업데이트 내용만 다루고 있어, 이번 43위 신규 진입이 이 업데이트 때문이라는 점은 기사로 직접 입증되지 않았습니다.",
       "articles": [
         {
-          "title": "전략게임 '삼국지: 천하결전', 출시 100일 맞아 '등극 시즌' 돌입",
-          "url": "https://news.nate.com/view/20261005n09260"
+          "title": "삼국지: 천하결전, 21일 남군의 봉화 시즌 개시",
+          "url": "https://www.inven.co.kr/webzine/news/?news=323644"
         },
         {
-          "title": "'삼국지: 천하결전' 3일 W1 시즌 개막, 6대 직업 강화 선보여",
-          "url": "https://www.inven.co.kr/webzine/news/?news=321707"
-        },
-        {
-          "title": "빌리빌리 게임 '삼국지: 천하결전', 신규 시즌 오픈 및 100일 기념 이벤트 진행",
-          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=308963"
-        },
-        {
-          "title": "삼국지 천하결전, 크리에이터와 함께하는 아시아 최강전 연다",
-          "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=113129"
+          "title": "'삼국지: 천하결전', 신규 시즌 '남군의 봉화' 21일 시작",
+          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=310568"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/rG1RyXnhrSZk0-Huvu-x4lLJivzk5QgQ2w9-5LYFHGUsEJG2suk-SbLFT7Nkuz99Y56lXBkKfRudyoUWthbY=w128",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/NxM3Hj_iR199wy7Ug8YelnR9PC7dm-WKwLftKcT8IsfxCv21OsfoGKk7yy2MVtVR6eBpoqLebsYrMHZ1oEboWA=w400",
+        "https://play-lh.googleusercontent.com/DByYEahTHPLjbZQGIqr_PM6PgL6jOj5_VxD5qv6teeUef3GAAOLl5cZIuEllVGcXEZdL99TVJoCFEp3_7i-EhVI=w400",
         "https://play-lh.googleusercontent.com/otzofpSoduuD8Lm5LN7_BWm9KkyW6nt0Yn2InviajTE4zsdCYTxc0B5GEHd0SKM1c06c34maXxBGhLdBOohnTA=w400",
         "https://play-lh.googleusercontent.com/2OCc8jmv3Dtvvrp5HGRLT3OwcJk5QQrBNJrvSQrmzMzoLtDEjyXuOWV_GAD-akCrQ5sXnMOju9Ks7lGNfQj24Q=w400",
         "https://play-lh.googleusercontent.com/nMgqF6_SKiCWLtvWt1oaiZHVmFSmZ5lOZiLis4f7mWZFOs9po96pkyev5IZE6ppI-3sgV-KD-VNCjQYlc-zyfgs=w400"

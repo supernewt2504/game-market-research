@@ -11378,7 +11378,7 @@
   "one:벽돌깨기19금성인갤러리후방주의": {
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/11/SE202007151150337080052306/0000779272/ko/img/original/0000779272_20261111144459.png",
     "released": "2024.10.31",
-    "developer": "",
+    "developer": "mobine.apps",
     "country": null,
     "source": "kr-onestore",
     "title": "벽돌깨기 - 19금 성인 갤러리 (후방 주의)"
@@ -11390,5 +11390,52 @@
     "country": "KR",
     "source": "kr-onestore",
     "title": "라그나로크 : Back to Glory"
+  },
+  "color.queue.shooter": {
+    "released": "2026.08.28",
+    "developer": "Hyper Surfer Games",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/75OO_fGatv7e2X1dlWspWSxcAsguMnq2nCNnOcqB6KPoLXhtOu7sTphFT5E6yRmM4iQ00JHCN-8vlDmecxryy0o=w48",
+    "source": "google"
+  },
+  "com.Konsordo.MissileEvolve": {
+    "released": "2026.08.14",
+    "developer": "VOODOO",
+    "country": "FR",
+    "icon": "https://play-lh.googleusercontent.com/QHHgf35-BKotHPbVcVBN2rxaOC2ASW_teJ_l9NCP10MeNkmlV82hi0jLn96UAO9R3Olt_W2b3Fx0nrL6VQvRxw=w48",
+    "source": "google"
+  },
+  "com.sundaytoz.mobile.anipang2.google.kakao.service": {
+    "released": "2014.01.12",
+    "developer": "Wemade Play Co.,Ltd.",
+    "country": "KR",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphamUrMV5ct2wIF5Hk6pJCY52SKaL8G29mlscqszkcrQGkuB4BWZPbFILUXg0LGMrJIZFXspDzJQco9Ge9wWQJc0uJnYj3xh=w48",
+    "source": "google"
+  },
+  "one:토이드림헌터스어드벤쳐rpg게임": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/01/SE202607071154494090069522/0001008101/ko/img/original/0001008101_20261201221328.png",
+    "released": "2026.09.01",
+    "developer": "ONEUNIVERSE Co., Ltd",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "토이 드림 헌터스 : 어드벤쳐 RPG 게임"
+  },
+  "one:데블2m": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202607/22/SE202506031629454610066665/0001006587/ko/img/original/0001006587_20260722171526.jpg",
+    "released": "2026.08.12",
+    "developer": "",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "데블2M"
+  },
+  "gal:명인바둑": {
+    "icon": "https://play-lh.googleusercontent.com/nONCSD30j7Qjclbo0_SWuytdQLt0dI8aDih0a53seMciTnWw8ukZ7DBSojo0gxe4Qf1RhhPxeaxoMnOWHo2NANI=w48",
+    "developer": "mobirix",
+    "country": null,
+    "released": "2023.12.20",
+    "url": "https://play.google.com/store/apps/details?id=com.mobirix.mobigo&hl=ko&gl=kr",
+    "appId": "com.mobirix.mobigo",
+    "source": "kr-google-match",
+    "title": "명인바둑"
   }
 }
