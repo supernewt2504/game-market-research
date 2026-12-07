@@ -211,13 +211,13 @@
     }
   },
   "947258826": {
-    "researchedAt": "2026-12-06T00:32:12.264Z",
+    "researchedAt": "2026-12-07T00:31:54.663Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "42시티배 알까기 대회 개최와 스킨 추가로 매출 순위 상승 추정",
-      "summary": "검색으로는 마피아42의 순위 상승 원인을 직접 다룬 최신 한국어 기사를 찾지 못했다. 스토어 업데이트 내역에 42시티배 알까기 대회 개막과 스킨 추가가 적혀 있어, 이 대회성 콘텐츠와 신규 스킨이 결제 유입을 늘렸을 가능성이 있다. 다만 이는 업데이트 내역에 근거한 추정이며, 실제 매출 증가 폭이나 이벤트 효과는 확인되지 않았다.",
+      "short": "42시티배 알까기 대회 개막 및 스킨 추가로 인한 상승 추정",
+      "summary": "검색으로는 이번 순위 상승을 직접 다룬 최신 한국어 기사를 찾지 못했습니다. 스토어 업데이트 내역에 따르면 42시티배 알까기 대회가 시작되었고 스킨이 추가되었습니다. 이 두 가지 이벤트와 컨텐츠 추가가 8계단 상승의 원인일 가능성이 있으나, 매출 데이터와 대조한 확인은 되지 않았습니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/WDmskcXWZg3KGLKdTd4DOAmMCfO3fuV7J3-074To22GFvVaFVE3Nyu-RJdVTrG4hqMD7AK5oKm3-0uzhj80cWzs=w128",
       "screenshots": [
@@ -473,13 +473,13 @@
     }
   },
   "1195621598": {
-    "researchedAt": "2026-11-29T07:46:23.990Z",
+    "researchedAt": "2026-12-07T00:31:59.659Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "사막 이벤트 '모래 속에서 길을 잃다' 출시로 매출 순위 상승 추정",
-      "summary": "검색에서 이 게임의 순위 상승을 다룬 최신 한국어 기사는 찾지 못했다. 제공된 스토어 업데이트 내역에 따르면 레이첼과 함께 사막의 고대 도시를 찾고 모래 폭풍을 피하는 '모래 속에서 길을 잃다' 이벤트가 추가되었고, 이벤트 완료 보상도 함께 제공된다. 패트릭과 리사의 아파트 리모델링 이야기 연속편도 포함되어 있어, 신규 콘텐츠 공개가 31위(5계단 상승) 흐름의 원인일 가능성이 있다. 다만 이는 업데이트 내역에 근거한 추정이며 매출 원인으로 확인된 것은 아니다.",
+      "short": "사막 유적 모험 이벤트·아파트 리모델링 업데이트로 매출 순위 7계단 상승 추정",
+      "summary": "스토어 업데이트 내역에 따르면 레이첼과 함께 사막의 고대 도시를 찾는 신규 이벤트가 추가됐고, 이용자는 모래 폭풍 속 유적 탈출 과제를 수행하며 보상을 받을 수 있게 됐다. 함께 패트릭과 리사의 아파트 리모델링을 마무리하는 이야기 후속편도 열렸다. 최근 기사에서 순위 변동 원인을 직접 다룬 내용은 확인되지 않아, 이 이벤트 중심의 콘텐츠 업데이트가 매출 상승의 배경으로 추정될 뿐이며 검증되지 않았다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/98F-rCvO3NbMvijqi_bRDAt4x9y3sBbTffMFxK0iOn8W0SlFqs7BkmKE9UsqgPH07yDNj2B2IrKeoYGjvGGYcHU=w128",
       "screenshots": [
@@ -1095,13 +1095,13 @@
     }
   },
   "1521236603": {
-    "researchedAt": "2026-11-28T14:47:21.141Z",
+    "researchedAt": "2026-12-07T00:31:35.910Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "스토어 업데이트만 확인, 상승 원인 기사 미확인",
-      "summary": "최신 한국어 기사에서 Travel Town의 10계단 상승 원인을 확인하지 못했다. 제공된 스토어 업데이트 문구는 일반적인 환영 인사와 버그 수정 안내뿐이라 구체적인 이벤트나 신규 콘텐츠를 특정할 수 없다. 검색된 외부 자료에는 2026년 8월 말 버전 2.12.1721에 노동절 선물 이벤트가 포함되었다는 내용이 있지만, 이것이 이번 순위 상승과 직접 연결된다는 근거는 없어 원인으로 단정하지 않는다. 확인된 원인이 없으므로 보류하고, 앱 애널리틱스에서 해당 기간의 이벤트와 결제 변화를 점검할 필요가 있다.",
+      "short": "구체적 원인 미확인; 스토어 업데이트 내역은 일반 문구뿐",
+      "summary": "검색에서 Travel Town의 순위 상승 원인을 직접 다룬 최신 한국어 기사는 찾지 못했다. 스토어 최근 업데이트 내역은 개선과 버그 수정을 알리는 일반 문구뿐이어서 신규 오픈, 콜라보, 매출 이벤트 등 구체적 원인을 특정할 근거가 없다. 따라서 12계단 상승의 원인은 추정으로만 남기며 확인되지 않은 상태로 둔다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/_YoJBEqLA6qZ0xiulFJWKfubaZmxzyphcW4BwMIXFapkO3ifyuVsnMaLkWQClMPuUnahVtIAtyU_baUHLOdP2A=w128",
       "screenshots": [
@@ -1136,6 +1136,27 @@
       "videoImage": "https://play-lh.googleusercontent.com/NcNOJlL37wPklgIXiRlew7k9iBAB19R6CDT8hTQyJTxAIBxn_FmaNxrjnMyMCsOnCrt_tzYSgR_GZIPok1fH=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.qookkagame.sgzzlb.gp.kr&hl=ko&gl=kr",
       "recentChanges": ""
+    }
+  },
+  "1533248097": {
+    "researchedAt": "2026-12-07T00:31:29.146Z",
+    "verified": false,
+    "data": {
+      "verified": false,
+      "category": "컨텐츠 업데이트",
+      "short": "메인 스토리 풀보이스 추가 및 보유 카드 상한 900장 확대",
+      "summary": "한국어 기사는 찾지 못했고, 순위 상승의 직접적인 원인을 확인할 수 없어 아래 내용은 추정이다. 스토어 업데이트 내역상 「메가 스트림」편 서장~제5장 풀보이스 추가와 보유 카드 상한 500장 증가(최대 900장)가 있었고, 지난 이벤트 의상 도면의 ES 코인 교환소 추가도 포함됐다. 이 변경들이 기존 유저의 재복귀와 과금 유인을 늘렸을 가능성이 있으나, 매출 순위 변동의 실제 원인은 추가 자료로 검증이 필요하다. 같은 시기 6주년 한정 스카우트(12월 11일 시작)와 「ES 서든 서프라이즈!」 이벤트(12월 6~27일) 등 다른 요인도 함께 작용했을 수 있다.",
+      "articles": [],
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbHrPIhkqHH-4lRDLBEf24Oo40Cu7c9XEyu3wQytJChYKfNCFIC9GUeknV4WSKqxYZjFD5O-PM2ngXt5SmWj7GE3M1S-SNH=w128",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYaZoVJNF_V8MX7FZtAgi_xHCKHNSJQStuJM2sf_-0FpvZ7QPkaF6j9iVBpl2Q9jgK_3VGweXSsG9vbHRg5cO3L002Rm_jw=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZLWM-oswWnvW0ekicqCkf50oXcfGy5KH9tx9_q_H7pTiM9whLIXNlnQMWRZqFRIHXCukSsLY-C8-EGRppnMLid_fAJpmn-=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbxMdJsY6mOb51fYqZENqdQHXuoPDbweD7OUIFGrbPFiv4qmVS5nVYm3ARdXY4Djtj0XRZfwDckeXj5l6XzDksNRYv4jyS3=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY2gPEdXCo3ppagyMbRkpiuwC1uLOs82uctybtfymEGXYchK8jK_ZNL2jYjmjGnweoHHkgKg-aQMtn3vLjfobrJgqIK8GCB=w400"
+      ],
+      "video": null,
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.happyelements.es2.kr.gp&hl=ko&gl=kr",
+      "recentChanges": "〓업데이트 내용〓 <br>1. 메인 스토리 【메가 스트림】 편 서장 ~ 제5장 풀 보이스 추가<br>2. 보유 카드 상한 500까지 증가, 보유 카드가 최대 900장까지!<br>3. 지난 이벤트의 애니멀 의상 및 오피스 의상 도면 ES 코인 교환소에 추가"
     }
   },
   "1571873795": {
@@ -1438,15 +1459,15 @@
     }
   },
   "1643509748": {
-    "researchedAt": "2026-11-30T14:46:55.243Z",
+    "researchedAt": "2026-12-07T00:32:25.134Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "컨텐츠 업데이트",
-      "short": "신규 버전 출시 추정, 구체 원인 기사 미확인",
-      "summary": "최신 한국어 기사는 찾지 못했습니다. 스토어 업데이트 내역은 새 버전 출시와 성능 최적화, 콘텐츠 제공을 언급하는 일반적인 문구뿐이라 11계단 상승의 직접 원인으로 확정하기 어렵습니다. 따라서 최근 버전 업데이트가 순위 상승과 관련이 있을 가능성은 있으나, 이벤트나 콜라보 등 구체적 원인은 검증되지 않았습니다.",
+      "category": "기타",
+      "short": "스토어 업데이트(성능 최적화·콘텐츠) 추정, 기사 미확인",
+      "summary": "검색에서 이 게임의 순위 상승을 직접 다룬 최신 한국어 기사를 찾지 못했습니다. 확인된 자료는 앱스토어·구글플레이 스토어 페이지와 게임 공략·모드 사이트뿐이었습니다. 제공된 최근 업데이트 내역은 새 버전 출시, 성능 최적화, 콘텐츠 제공이라는 일반적인 문구뿐이라 구체적인 상승 원인을 특정할 수 없습니다. 따라서 순위 상승은 업데이트 영향일 가능성이 있으나 추측에 머뭅니다.",
       "articles": [],
-      "icon": "https://play-lh.googleusercontent.com/eAeYjdl3YeCgqPktbVbMp5APjT1QaCwI1dNEnTXoM2bmcx1KJykj7GDTFuPwIYara9BItd22stpDtydbyenrbg=w128",
+      "icon": "https://play-lh.googleusercontent.com/zjnfmMcAvvuorHxErsU4Hw86cEiHaeyu8YjURhpKCE1EXIHI4dL3pbpyC98-3dbmtFPB5Z6dIZ9cofjGrgDD6g=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/a7sDWhMjAf-1kqo4_CJ3wlljIniO9J13mehNjXgF5WDzGC2gXbqhCxpgRMAvDramnVjCHagoQvue6HC3kkZi=w400",
         "https://play-lh.googleusercontent.com/eefaeKy-p2qTUhfaT0LwotN9ANX_DO14bzpvjscSQ-48_z6aRF_zKCmX-gHPPEqMelfPfv2vVjZ03RHYLpuYCw=w400",
@@ -2174,13 +2195,13 @@
     }
   },
   "6503603603": {
-    "researchedAt": "2026-12-05T00:31:51.602Z",
+    "researchedAt": "2026-12-07T00:32:04.442Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "스토어 업데이트 문구만 있고 상승 원인 기사 미확인",
-      "summary": "검색에서 이 게임의 순위 상승 원인을 다룬 한국어 기사는 찾지 못했다. 모바일인덱스 주간 매출 순위에서는 50위(+12)로 집계됐지만 같은 자료의 App Store 매출 순위는 '순위 없음'으로 나타나, 제공된 App Store 차트 기준과 일치하지 않는다. 스토어 업데이트 내역은 '신나는 이벤트가 계속된다'는 문구뿐이라 구체적인 이벤트 종류나 콘텐츠를 특정할 수 없으므로, 원인은 추정에 그친다.",
+      "short": "원인 미확인: 공식 기사 없음, 업데이트 문구는 일반 홍보 문구",
+      "summary": "한국어 기사는 찾지 못해 검증되지 않았습니다. 스토어 업데이트 내역에는 '신나는 이벤트가 계속되니, 기대해 주세요!'라는 일반 문구만 반복되어 있고 구체적인 신규 콘텐츠, 이벤트, 콜라보, 매출 프로모션 내용은 확인되지 않습니다. 따라서 47위(7계단 상승)의 직접적인 원인은 특정할 수 없으며, 이벤트 진행 여부 정도만 추정 가능합니다. 정확한 원인 파악을 위해서는 인앱 공지나 개발사 공지를 추가로 확인해야 합니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/uVjVMEJrhT-xRoUtKIUj8tOVSbCWw4IsRHaTDYICRNjQycUj6SucVpeoAPiNZWeJ5JuzIt_ZZRo1X1pW6XJFAQE=w128",
       "screenshots": [
@@ -2365,25 +2386,25 @@
     }
   },
   "6618142292": {
-    "researchedAt": "2026-12-05T00:32:36.395Z",
+    "researchedAt": "2026-12-07T00:31:49.207Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "신규 요리·지역 추가 업데이트로 매출 순위 8계단 상승 추정",
-      "summary": "순위 상승 원인을 다룬 최신 한국어 기사는 찾지 못했다. 스토어 버전 기록에 따르면 최근 1.44.1 업데이트에서 신규 콘텐츠(새 요리·새 지역)와 문제 수정이 이뤄졌으며, 이것이 매출 순위 상승의 계기였을 가능성이 있다. 다만 이는 업데이트 내역을 근거로 한 추정이며, 상승 폭과 시점을 직접 입증하는 자료는 확인되지 않았다.",
+      "short": "새 버전 출시 등 스토어 업데이트로 매출 순위 상승 추정",
+      "summary": "검색으로는 이번 순위 상승을 직접 설명하는 한국어 기사를 찾지 못했습니다. 제공된 스토어 업데이트 내역은 '새 버전 출시'와 성능 최적화, 신규 콘텐츠 제공을 알리는 문구뿐이므로 컨텐츠 업데이트가 상승 원인일 가능성이 있으나 확정할 수 없습니다. 다만 모바일인덱스 순위 자료에서도 이 게임이 47위에서 등장하는 등 최근 순위 변동이 확인되며, 구글플레이 등록 정보에는 신규 요리·재료와 신규 지역 추가가 적혀 있어 콘텐츠 확장이 영향을 줬을 수 있습니다.",
       "articles": [],
-      "icon": "https://play-lh.googleusercontent.com/DxEYTS_nNDbesjgAGulDTgl8V2cV42UUmeOGPei2c95XRW7GY_XgihSsaPF7rnRua18Egkd1-siIgbkVjq73Hg=w128",
+      "icon": "https://play-lh.googleusercontent.com/zjnfmMcAvvuorHxErsU4Hw86cEiHaeyu8YjURhpKCE1EXIHI4dL3pbpyC98-3dbmtFPB5Z6dIZ9cofjGrgDD6g=w128",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/Hre6jQuJQP_MWviZUP3CR8A5vrYjEjO3quBgJI2QARLMgRhcXrhrUAHTPD0FO_Ma7sAhwdgvgT_sjNbRiHt9vA=w400",
-        "https://play-lh.googleusercontent.com/54TLYBbWevQAdO14Baj6mF_K9BwIwxc3lZdec4-ENE0e7LsaY7mpNWKXA49nxSv-ZWfEDt26opGVIQEMKfLRfw=w400",
-        "https://play-lh.googleusercontent.com/LK3_Slg2_VSF3Do5M9kHQ6GDqjJuP61Eb84oI4XDa1UgH3bgvmhjIKy4FVizAEujKxkj8182fe5LeUcoQOfp=w400",
-        "https://play-lh.googleusercontent.com/CRCXkpbHgRRrdjzZiCFHgSqBCnNNzFi9T6_nmtzQ3suN4v2_hR6gX84MY1yUXsx-iTfJPniBUjzZJfGXMb65aw=w400"
+        "https://play-lh.googleusercontent.com/a7sDWhMjAf-1kqo4_CJ3wlljIniO9J13mehNjXgF5WDzGC2gXbqhCxpgRMAvDramnVjCHagoQvue6HC3kkZi=w400",
+        "https://play-lh.googleusercontent.com/eefaeKy-p2qTUhfaT0LwotN9ANX_DO14bzpvjscSQ-48_z6aRF_zKCmX-gHPPEqMelfPfv2vVjZ03RHYLpuYCw=w400",
+        "https://play-lh.googleusercontent.com/fFex91x5-WO_qgaX_5ZenRiRsQOdNoGREXhtWywt6f0pP9bpAJY1FGInaz9tdMofSnW2Sw0vpp2-ATFEhf-i=w400",
+        "https://play-lh.googleusercontent.com/fZrvsN8lkYB6VPNe5zKwdJe98OWqPECyuc7a-Mm7hLW3IDJtZfr0OA9beZJBxY2oLKQo9g4qgsYQ9Us-q5mmiw=w400"
       ],
-      "video": "https://www.youtube.com/embed/J_sky_sDYNE?vq=large&rel=0&autohide=1&showinfo=0",
-      "videoImage": "https://play-lh.googleusercontent.com/wck34bRsgqkmwNTDk2FVzkLuqlMDk1WJnUTwzMu2mxeRGnqOy5O8bMcPh5dBVHTIdR01fLdVwvlM7ZKiSMhx=w480",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.cola.game&hl=ko&gl=kr",
-      "recentChanges": "신규 콘텐츠<br>레스토랑을 운영할 준비 되셨나요? 과거 그 어느 때보다 멋진 최신 업데이트가 출시되었습니다!<br>신규 요리: 각종 신선한 식재료와 음식을 마음껏 즐겨보세요!<br>신규 지역: 탐색하고 리모델링할 수 있는 새로운 지역이 추가되었습니다!<br>문제 수정: 여러 골치 아픈 문제를 수정했습니다!"
+      "video": "https://www.youtube.com/embed/Mvd8yCzLLKc?vq=large&rel=0&autohide=1&showinfo=0",
+      "videoImage": "https://play-lh.googleusercontent.com/qyu7yRExNjiWG1EWJLsnZBypEXrVux2HMRVb-ct6CEE1YxdXiEUf2ahWbcv899S3XWvNq0Fs4JIxg4CAPxL6vA=w480",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.merge.cooking.theme.restaurant.food&hl=ko&gl=kr",
+      "recentChanges": "돌아오신 것을 환영합니다, 셰프님!<br>새 버전의 머지 쿠킹이 출시되었습니다!<br>더 나은 사용자 경험을 위해, 저희는 게임 성능 최적화와 흥미로운 콘텐츠 제공에 힘쓰고 있습니다.<br>게임 플레이 동안 즐거움이 가득하길 바랍니다!<br>게임에 처음 오셨나요? 걱정하지 마세요. 각 단계별 설명을 통해 안내하겠습니다. 저희와 함께 즐겨봐요!"
     }
   },
   "6448786147": {
@@ -3469,21 +3490,33 @@
     }
   },
   "6780387121": {
-    "researchedAt": "2026-11-29T07:46:13.912Z",
-    "verified": false,
+    "researchedAt": "2026-12-07T00:32:10.917Z",
+    "verified": true,
     "data": {
-      "verified": false,
-      "category": "기타",
-      "short": "9월 정식 출시 홍보 기사 확인, 11월 상승 원인은 미확인",
-      "summary": "검색된 기사는 2026년 9월 1일 정식 출시와 출시 기념 혜택(210회 무료 뽑기, 쿠폰 코드, 박지환 광고, 창작 공모전)을 다루고 있습니다. 다만 이 기사들은 9계단 상승과 현재 14위 진입 시점(11월)의 원인을 설명하지 않아 직접적인 근거로 보기 어렵습니다. 스토어 업데이트 내역(recentChanges)도 제공되지 않아 상승 원인은 확인되지 않은 상태입니다.",
+      "verified": true,
+      "category": "신규 오픈",
+      "short": "9월 1일 정식 출시와 출시 기념 혜택이 상승 원인으로 보임",
+      "summary": "이월드게임이 2026년 9월 1일 해상 생존 시뮬레이션 게임을 정식 출시했고, 배우 박지환을 모델로 한 광고 영상과 210회 무료 뽑기 및 전용 쿠폰 등 출시 혜택을 함께 내놓았다. 영웅 수집과 실시간 전투, 연맹 협력 콘텐츠도 출시 직후 주목 요소로 소개됐다. 다만 기사들은 출시 사실과 이벤트를 전할 뿐 매출 순위 변화를 직접 분석하지는 않았으므로, 신규 진입 효과가 순위 상승의 주된 원인이라는 판단은 기사 정황에 따른 추정이다.",
       "articles": [
         {
-          "title": "'아쿠아랜드: 크레이지 서바이벌' 정식 출시",
+          "title": "'아쿠아랜드: 크레이지 서바이벌' 정식 출시 (인벤)",
           "url": "https://www.inven.co.kr/webzine/news/?news=320270"
         },
         {
-          "title": "해상 생존 시뮬 신작 '아쿠아랜드: 크레이지 서바이벌', 1일 정식 출시",
-          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=307930"
+          "title": "'아쿠아랜드: 크레이지 서바이벌' 정식 서비스 시작…기념 이벤트 전개 (엑스포츠뉴스)",
+          "url": "https://www.xportsnews.com/article/2190837"
+        },
+        {
+          "title": "'아쿠아랜드: 크레이지 서바이벌' 정식 출시 (다음)",
+          "url": "https://v.daum.net/v/qTB6nHRfh4"
+        },
+        {
+          "title": "아쿠아랜드: 크레이지 서바이벌, 정식 출시 (게임샷)",
+          "url": "https://m.gameshot.net/common/con_view.php?code=GA6a96613a3c57b"
+        },
+        {
+          "title": "'아쿠아랜드: 크레이지 서바이벌' 정식 서비스 시작…기념 이벤트 전개 (네이트 뉴스)",
+          "url": "https://m.news.nate.com/view/20260901n39303"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/eDxdGytER34b52oX4FB5m5AyCdQLjJEy9mzmI2lHfKs_a90-8TvK3TSKvafp1uetKZliECkGXPRTEOAeTGYDWg=w128",
@@ -4034,13 +4067,13 @@
     }
   },
   "6755455500": {
-    "researchedAt": "2026-11-23T14:46:53.051Z",
+    "researchedAt": "2026-12-07T00:31:42.573Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "컨텐츠 업데이트",
-      "short": "78챕터 공개와 추수감사절·겨울 이벤트 예고가 상승 요인으로 추정",
-      "summary": "검색에서는 이 게임의 순위 상승을 직접 다룬 한국어 기사를 찾지 못했다. 스토어 업데이트 내역에 따르면 78챕터가 새로 열렸고, 11월 24일 추수감사절 디너 파티와 12월 2일 크리스마스 드레스 도전 및 겨울 스포티 콘텐츠가 예고되어 있다. 이러한 신규 스토리·이벤트 콘텐츠가 매출 상승에 영향을 준 것으로 보이나, 기사로 확인되지 않은 추정이므로 verified는 false로 둔다.",
+      "category": "시즌·패스",
+      "short": "크리스마스 패스 오픈(12/4) 등 연말 업데이트 효과로 추정",
+      "summary": "관련 기사는 찾지 못했고, 확인되지 않은 추정입니다. 스토어 업데이트 내역상 12월 4일 크리스마스 패스 오픈이 가장 가까운 상승 요인으로 보입니다. 이어서 12월 8일 스티커 이벤트와 12월 10일 펫 카페 오픈이 예정되어 있어 단기 매출 유입이 이어질 가능성이 있습니다. 다만 매출 순위 변동의 정확한 원인은 기사나 공식 발표로 확인되지 않았습니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/5mzN7_uKeXNnloF-zlXGxiwKuepToEdRwbFUK_aQqk7ORLUGPsMwQK__J9IL9DBMWty-zuLvZ4FYHikK2xCttIw=w128",
       "screenshots": [
@@ -4051,7 +4084,7 @@
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.hollywood.merge&hl=ko&gl=kr",
-      "recentChanges": "지금 업데이트하고 새로운 기능을 만나보세요!<br>- 78챕터 전격 오픈! 아름다운 풍경 뒤에 숨겨진 균열<br>- 12월 2일 새로운 영광의 도전 오픈! 크리스마스 드레스를 해제해 보세요!<br>- 11월 24일 오픈하는 추수감사절 디너 파티에서 맛있는 만찬을 즐겨보세요!<br>- 눈꽃이 흩날려요! 12월 2일부터 겨울 스포티를 함께 즐겨보세요!"
+      "recentChanges": "지금 업데이트하고 새로운 기능을 만나보세요!<br>- 에피소드 79 오픈! 스튜디오 오픈이 임박한 가운데 신비한 방문자가 먼저 찾아왔어요!<br>- 12월 4일 크리스마스 패스 오픈! 전용 챌린지와 보상을 해제해 보세요!<br>- 12월 8일 크리스탈 찬가 스티커 이벤트 등장! 스티커를 모아 푸짐한 보상을 획득하세요!<br>- 12월 10일 펫 카페 오픈! 귀여운 펫 점원과 함께 즐거운 시간을 보내세요!"
     }
   },
   "com.ncsoft.lineagem": {
@@ -4232,13 +4265,13 @@
     }
   },
   "com.supercell.brawlstars": {
-    "researchedAt": "2026-11-22T14:46:42.898Z",
+    "researchedAt": "2026-12-07T00:32:32.609Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "업데이트 70 경쟁전 초기화·신규 브롤러 루비·레이·선더 프로그 공개 영향 추정",
-      "summary": "업데이트 70(2026년 11월~12월)에서 경쟁전이 솔로 플레이어 중심으로 정교해지고 매칭과 픽/밴 옵션이 개선되었습니다. 신규 브롤러 루비·레이와 선더 프로그, 추가 핀 슬롯과 신규 게임 모드, 하이퍼차지 등이 함께 들어와 복귀 및 신규 유입을 자극했을 가능성이 있습니다. 다만 이번 순위 상승을 직접 보도한 최신 한국어 기사는 찾지 못해, 스토어 업데이트 내역을 근거로 한 추정이며 검증되지 않았습니다.",
+      "short": "경쟁전 개편·신규 브롤러 루비/레이 등 업데이트 70 영향(추정)",
+      "summary": "2026년 11~12월 업데이트 70은 경쟁전 시즌 초기화 방식을 완화하고 잠금 해제 조건을 바꾸었으며, 루비와 레이·선더 프로그 등 신규 브롤러와 신규 모드·매칭 개선을 함께 넣었다. 찾은 한국어 기사들은 2024~2025년 경쟁전 개편을 다룬 것이라 이번 업데이트를 직접 보도하지 않았고, 순위 상승과의 인과관계는 스토어 업데이트 내역에 근거한 추정이다. 따라서 신규 브롤러 출시와 경쟁전 개편이 Google 매출 순위 5계단 상승의 원인일 가능성이 있으나 확정된 근거는 없다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/c0hXyphuxh-gpnhSJGZV1I0IpWbq9IdEc1pautS7SmHlXNBrCff7bMqK-u63pJdfP3KJoxamG7W1dRMKr7ZzWKs=w128",
       "screenshots": [
@@ -4821,41 +4854,33 @@
     }
   },
   "6789467258": {
-    "researchedAt": "2026-11-22T14:46:11.571Z",
+    "researchedAt": "2026-12-07T00:32:19.274Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "신규 오픈",
-      "short": "10/23 정식 출시 후 초반 신규 유입으로 순위 상승 추정",
-      "summary": "고릴라스튜디오의 로그라이크 비행 슈팅 '탕탕에이스'는 10월 23일 구글 플레이와 앱스토어에 정식 출시됐고, 탕탕특공대의 공식 후속작으로 소개됐다. 출시 기사들은 자동 조준과 한 손 조작, 무작위 스킬 선택 기반의 빌드 구성을 특징으로 꼽았다. 출시 직후 첫 7일 동안 30만 원 이상의 아이템과 재화를 무료로 주는 혜택과 기간 한정 이벤트가 예고돼 있어, 신규 진입과 초기 매출 상승의 배경으로 볼 수 있다. 다만 기사들이 26계단 상승의 직접 원인을 수치로 밝힌 것은 아니므로, 순위 변동은 출시 효과에 따른 해석이다.",
+      "short": "10/23 정식 출시 후 출시 이벤트로 신규 유입 증가 추정",
+      "summary": "고릴라스튜디오는 탕탕특공대의 정식 후속작 '탕탕에이스'를 10월 23일 구글 플레이와 앱스토어에 출시했다. 출시 후 7일간 재화와 아이템을 무료로 지급하고, 3일 차부터 28일간 '기지 출항' 이벤트를 진행하며, 8일 차부터는 '별바다 낚시 시즌' 이벤트가 이어진다. 기사에서는 순위 변동을 직접 다루지 않으므로, 6계단 상승은 정식 출시와 출시 이벤트에 따른 신규 유입으로 보는 것이 타당하다. 다만 스토어 업데이트 내역의 '설원 탐험' 이벤트와 '나이트메어' 전투기 추가는 기사에서 확인되지 않았다.",
       "articles": [
         {
-          "title": "고릴라스튜디오, 탕탕에이스 정식 출시",
-          "url": "https://www.betanews.net/article/view/beta202610230044"
+          "title": "'탕탕특공대' 정식 후속작 '탕탕에이스' 정식 출시… 한 손 조작 로그라이크 비행 슈팅",
+          "url": "https://ssalmuk.com/game-event/post/2026-10-24-news-02"
         },
         {
-          "title": "탕탕에이스 출시, 손가락 떼면 전투가 느려지는 한 손 비행 슈팅…첫 7일 30만 원 혜택",
-          "url": "https://www.wikitree.co.kr/articles/1168786"
-        },
-        {
-          "title": "하늘까지 번진 좀비 바이러스…'탕탕특공대' 후속작 '탕탕에이스' 정식 출시",
-          "url": "https://www.xportsnews.com/article/2210654"
-        },
-        {
-          "title": "고릴라스튜디오, 로그라이크 비행 슈팅 '탕탕에이스' 출시",
-          "url": "https://www.ipnn.co.kr/news/articleView.html?idxno=418015"
+          "title": "Survivor.io Successor, New Shooting Game 'TangTang Ace' Released - Gamemeca",
+          "url": "https://www.gamemeca.com/en/view.php?gid=1782271"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/ciepMe-hIKyUBSzynCpzeP9pjTT0S2gSV0byg7mI42O1pJJgw9BuK_uh0cbO590JoZDIvqd3bdV7le3r4C1jfg=w128",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/mi9KQBLhmR7FTpd9gwfpPMkAd7-NzpgHH_9UCx3V5F8hNYRkkUDc79EqKtjN2VjJ7xV9gHbEm2s-aYXqtlWH6A=w400",
-        "https://play-lh.googleusercontent.com/C-hCMr3x-T6OWAkM7PzXvXm2Unxo3s56nQ8cqhZkwDgoehbZ4eB6xmW1uy67Vwlgs0tHExdyjNx0yguuxvRsUQ=w400",
-        "https://play-lh.googleusercontent.com/lC6IApaTPZyDXW4gPyoPafCX1jr9RDeWsrbMGgSDojdGM56WJ3KG7sSEqZnZ9IaHqgSFKzyfxxvWp7vSsp-1dA=w400",
-        "https://play-lh.googleusercontent.com/G2rEYanfYUgh2fUryKx0yTF4M4Len6baW9k1yNQh7fBCB79KuZKgyziWuAAzAM55a7u4Z2XxDKZkg8EXJbOT=w400"
+        "https://play-lh.googleusercontent.com/GRuFPwbhWYqj_XlYE58Gu6ret1mJJ-n37k5_aazm8pCQPoze5hbmrV17G_f3FUYflT3dJhC5w2JDg2RHxQ4v=w400",
+        "https://play-lh.googleusercontent.com/uo1H436M2X6-Fpb5wzhQnlLbkBXdean55C0_C1hdJtywrKzpMSIOX_kovxa2rgH3Jv0dNCTq1BsFedySIr_VVj4=w400",
+        "https://play-lh.googleusercontent.com/ahqiw8sSKSlK9ba02YYrmifvEC5uLCZ9ZaCxf56yKnzKp6PuB1OeArAAb5WeSEL2zDvnqda3cSC7iGgD9tchEA=w400",
+        "https://play-lh.googleusercontent.com/4EkzY7RjPMvouKuqJZ3smirs7IcAgyfqdKMSyBH4rbXf_cUYLOZAV3FGrjCXTcZU1C3xkh_kljQWZjgMygP-0Ls=w400"
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.survivor.ace&hl=ko&gl=kr",
-      "recentChanges": ""
+      "recentChanges": "【새로운 콘텐츠】<br>1. 신규 기간 한정 이벤트 「설원 탐험」 오픈! 얼음과 눈으로 뒤덮인 신비로운 세계를 탐험해 보세요.<br>2. 신규 전설 등급 전투기 「나이트메어」 등장!<br>3. 신규 길드 꾸미기 기능 「계류장」 추가<br>4. 신규 무기 5종 추가<br>5. 신규 파일럿 4명 추가<br>6. 다양한 콘텐츠에 신규 챕터 추가! 새로운 도전에 나서 보세요.<br>【개선 및 수정】<br>1. 전투 성능을 최적화하여 전투 중 끊김 현상을 완화했습니다.<br>2.폴더블 기기 화면에 맞춰 UI를 개선했습니다.<br>3. 알려진 문제를 수정하고 게임 이용 환경을 개선했습니다."
     }
   },
   "com.nexon.bluearchive": {
@@ -5638,6 +5663,44 @@
       "videoImage": "https://play-lh.googleusercontent.com/pcsb/AEecphbwbXeUS4PWE9e_i5F3tB3iRYX2pTQCambgUoPz48hK1z0IlgsFhB210eO9V7Y7yWN1u8szjRLq8m2yAg6gy5P2LQXrfhw=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.nexon.nsc.maplem&hl=ko&gl=kr",
       "recentChanges": "▶ 【잃어버린 빛의 추적자! 네 번째 SHINE 캐릭터, 노아 등장!】<br>▶ 【1+4 레벨업과 강력한 성장 버프! 챌린저스 월드 OPEN】<br>▶ 【사냥으로 모으는 겨울 선물! 잔빛 코인 상점 OPEN】<br>▶ 【더 높은 곳을 향해! 최대 레벨 320 확장】"
+    }
+  },
+  "com.neowizgames.game.browndust2": {
+    "researchedAt": "2026-12-07T00:32:40.040Z",
+    "verified": true,
+    "data": {
+      "verified": true,
+      "category": "컨텐츠 업데이트",
+      "short": "3.5주년 겨울 이벤트팩·신규 캐릭터팩·영지 토벌 공개(12/3)",
+      "summary": "네오위즈는 3.5주년을 맞아 12월 3일 겨울 이벤트팩 '오퍼레이션 크리스마스'를 공개하고, 신규 캐릭터팩 '펄스 리버티'와 신규 전투 콘텐츠 '영지 토벌'을 함께 내놓았다. 같은 기간 개인 스토리 추가, 신규·프레스티지 스킨, 인연손님 합류, 인기투표가 이어져 복수의 업데이트가 한꺼번에 몰린다. 다만 기사들은 업데이트 내용만 전할 뿐 매출 순위 상승과의 직접적인 인과관계는 확인해주지 않으므로, 순위 상승은 이 업데이트 효과로 추정되는 수준이다.",
+      "articles": [
+        {
+          "title": "브라운더스트2, 3.5주년 맞아 ‘펄스 리버티’와 ‘영지 토벌’ 추가한다",
+          "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=113603"
+        },
+        {
+          "title": "‘브라운더스트2’ 3.5주년 업데이트, 크리스마스 신규 스토리 공개",
+          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=310894"
+        },
+        {
+          "title": "브라운더스트2, 3일 겨울 이벤트팩 공개",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324007"
+        },
+        {
+          "title": "'브라운더스트2', 3.5주년 기념 겨울 이벤트 및 신규 캐릭터팩 공개",
+          "url": "https://www.playforum.net/news/articleView.html?idxno=635982"
+        }
+      ],
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaiZwpaNO-bEOZU3VQ8AxA9CUiYwgqVmyGAn90WKzx4gSbxk9WBnq3eRpBvxaA_C_HFgoDHKdLV1GEoPgEdlkRtzOkGsuRz=w128",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/5qDnYI9bUhKGW7eY2hxchUVlvC8CWJCifRyGVwB56MiIuEQ5QMjqjqYWNscIYakboGQkUr1ZVYgVwTdeqWnK=w400",
+        "https://play-lh.googleusercontent.com/IpGffwXZ15nJuJTgOfCky6cvM-IyAJ88ob0286BMlsgFCxbPgWxlZh6iYmocMwWdZEW8m_qlUNyuNQUuodwVAg=w400",
+        "https://play-lh.googleusercontent.com/A4BZ2HXVG_B1Gpst2x3_E8gpTeltwrBvNTk9O2HJJPJ26CCP2HI8514Cw4fFxIPc1lQ0IWBCZKuUWY_88cRAdfY=w400",
+        "https://play-lh.googleusercontent.com/AIE4rgmPXcMxZvXqpr-bLTjoGMrMC7Nl249swsjd5VUouHV8485JToVLsYzOMuJ4W2PJ5XWtLXebB9Z4xqS5=w400"
+      ],
+      "video": null,
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.neowizgames.game.browndust2&hl=ko&gl=kr",
+      "recentChanges": "마스터님들과 함께한 가슴 벅찬 3.5주년! 8주 동안 진행 되는 1,200회 이상의 뽑기 기회와 매지컬 윈터 올리비에 스페셜 스킨 무료 배포를 놓치지 마세요!<br><br>[신규 캐릭터팩] 크리스마스를 앞두고 위기에 빠진 노엘 컴퍼니,「Operation Chirstmas」공개!<br>[신규 코스튬] 퓨어 산타 신성 유스티아, 미라클 산타 마모니르 등장!<br>[시즌 이벤트] 게나르 인더스트리의 신입 사원 유스티아의 이야기, 「Honest Clause」진행 중!<br>[복각 코스튬] 나이트메어 바니 이클립스, 마스커레이드 바니 셀리아 복각 진행!<br>[신규 컨텐츠] 성유물을 찾아 떠나는 실시간 액션 모험, 영지 토벌 업데이트!<br>[이벤트] 3.5주년 캐릭터 인기 투표 진행 중! 마스터님의 최애를 뽑아주세요."
     }
   }
 }

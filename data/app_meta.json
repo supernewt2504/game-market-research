@@ -11416,14 +11416,14 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/01/SE202607071154494090069522/0001008101/ko/img/original/0001008101_20261201221328.png",
     "released": "2026.09.01",
     "developer": "ONEUNIVERSE Co., Ltd",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "토이 드림 헌터스 : 어드벤쳐 RPG 게임"
   },
   "one:데블2m": {
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202607/22/SE202506031629454610066665/0001006587/ko/img/original/0001006587_20260722171526.jpg",
     "released": "2026.08.12",
-    "developer": "",
+    "developer": "SUNFLOWER NETWORK TECHNOLOGY C",
     "country": null,
     "source": "kr-onestore",
     "title": "데블2M"
@@ -11431,11 +11431,44 @@
   "gal:명인바둑": {
     "icon": "https://play-lh.googleusercontent.com/nONCSD30j7Qjclbo0_SWuytdQLt0dI8aDih0a53seMciTnWw8ukZ7DBSojo0gxe4Qf1RhhPxeaxoMnOWHo2NANI=w48",
     "developer": "mobirix",
-    "country": null,
+    "country": "KR",
     "released": "2023.12.20",
     "url": "https://play.google.com/store/apps/details?id=com.mobirix.mobigo&hl=ko&gl=kr",
     "appId": "com.mobirix.mobigo",
     "source": "kr-google-match",
     "title": "명인바둑"
+  },
+  "com.vizorapps.merge": {
+    "released": "2026.02.16",
+    "developer": "VIZOR APPS LTD.",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/UoXdA72zj9COWscdqypevzJbBKnsrTaQ9qp3QA3OSO6j2BnKdH8L_8ufT5uoVo8MAbYL7YgrB0cfQzr4xwcD=w48",
+    "source": "google"
+  },
+  "one:아토즈포커": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202607/07/SE202507151614265920066896/0001007301/ko/img/original/0001007301_20260707175523.png",
+    "released": "2026.10.01",
+    "developer": "CAPYBARA Corporation",
+    "country": "JP",
+    "source": "kr-onestore",
+    "title": "아토즈 포커"
+  },
+  "one:프로젝트세카이컬러풀스테이지fer": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/11/SE201911181948373760049253/0000761375/ko/img/original/0000761375_20260911174025.png",
+    "released": "2022.04.06",
+    "developer": "Nuverse (Hong Kong) Limited",
+    "country": "HK",
+    "source": "kr-onestore",
+    "title": "프로젝트 세카이 컬러풀 스테이지 fer"
+  },
+  "gal:솔리테어팜빌리지": {
+    "icon": "https://play-lh.googleusercontent.com/bfuiSYofjzfwG6zcSB9rm_RUAUg-8sRGHNnSyy6SjPtsFlwLPgC2BRBJzLVmXGzRvjQ7dfobW9wf5dA_lJy2F4s=w48",
+    "developer": "StickyHands Inc.",
+    "country": null,
+    "released": "2019.06.03",
+    "url": "https://play.google.com/store/apps/details?id=com.stickyhands.farmville&hl=ko&gl=kr",
+    "appId": "com.stickyhands.farmville",
+    "source": "kr-google-match",
+    "title": "솔리테어 팜 빌리지 - 귀여운 클래식 카드게임"
   }
 }
