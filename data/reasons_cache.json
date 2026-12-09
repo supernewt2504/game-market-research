@@ -512,14 +512,23 @@
     }
   },
   "1241893973": {
-    "researchedAt": "2026-11-19T14:46:36.894Z",
-    "verified": false,
+    "researchedAt": "2026-12-09T00:31:29.797Z",
+    "verified": true,
     "data": {
-      "verified": false,
+      "verified": true,
       "category": "컨텐츠 업데이트",
-      "short": "복각 료마 이벤트·순령의 축제 11탄 픽업 집중으로 신규 진입",
-      "summary": "검색된 한국어 기사 중 11월 앱스토어 순위 변동의 원인을 직접 다룬 기사는 확인되지 않았다. 스토어 업데이트 내역 기준으로는 11/5~11/26 복각 구다구다 료마위기일발 이벤트와 여러 픽업(이즈모노 오쿠니, 사카모토 료마, 타카스기 신사쿠), 순령의 축제 11탄 및 쯩 자매·타케다 신겐 픽업, 캐스터 픽업 소환 2탄이 동시에 진행 중이다. 이 같은 픽업·복각 이벤트 집중이 신규 진입의 요인으로 추정되나, 기사로 확인된 사실이 아니므로 verified는 false로 둔다.",
-      "articles": [],
+      "short": "12/1 메인 스토리 '주장Ⅳ' 업데이트와 9주년 AGF 행사로 신규 진입",
+      "summary": "넷마블은 12월 1일 메인 스토리 '주장Ⅳ 인류재결법정 트리니티 메타트로니오스'를 업데이트하며 신규 육성 아이템과 ★5 단테 알리기에리, ★4 아소카왕 소환 추가를 알렸다. 같은 시기 한국 서비스 9주년을 맞아 12월 4~6일 AGF 2026에 부스를 열고 12월 5일 성우 무대와 2027년 상반기 로드맵을 공개했다. 다만 기사에서 앱스토어 순위와의 직접적 연관은 확인되지 않았고, 스토어 내역의 복각 이벤트 대부분은 11월 26일 전후로 종료된 것으로 보여 순위 상승은 메인 스토리 업데이트와 9주년 행사의 영향으로 추정된다.",
+      "articles": [
+        {
+          "title": "넷마블 ‘페이트/그랜드 오더’에 신규 메인 스토리 추가...11월 '페이트' 관심도 71% 상승",
+          "url": "https://www.thebigdata.co.kr/view.php?ud=202612011742283283d0a8833aad_23"
+        },
+        {
+          "title": "[AGF 2026] 9주년 넘어 새로운 여정으로, 페이트/그랜드 오더 향후 로드맵 공개",
+          "url": "https://www.betanews.net/article/view/beta202612050011"
+        }
+      ],
       "icon": "https://play-lh.googleusercontent.com/HA3nOzVN1Osr5sN0rGbHBRPr59r5PJ3kYWOwb9xzXjReoIOTNEuvr_oubfKLf8zCeG_V4tPFSApmeF7rDnqO_Tk=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/jI4Idng3gj5XYd7bik9w_9lqEGfBGsT3Sk6G0jkMRHIpRCuJ8JgrL8XXeIZbkM82oGKRPgETuUYcC1y-Ip_rDg=w400",
@@ -1155,15 +1164,15 @@
     }
   },
   "1571873795": {
-    "researchedAt": "2026-11-24T03:04:54.381Z",
+    "researchedAt": "2026-12-09T00:31:22.055Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "매출 이벤트",
-      "short": "3성 선택권·픽업·3성 확률 2배로 매출 순위 상승 추정",
-      "summary": "검색된 최신 한국어 기사 중 이번 기간(11/10~11/23)의 순위 상승을 직접 다룬 기사는 없었다. 스토어 업데이트 내역상 [특별] 페스 3성 학생 선택권, 수영복 픽업, 무료 모집 200회 이벤트가 겹쳐 있고, 11/17부터 3성 학생 그룹 획득 확률 합산 수치가 2배로 늘어나 과금 유인이 커진 것으로 보인다. 다만 이는 업데이트 내역에 근거한 추정이며 실제 매출 집계 기사로 확인되지 않았다. 참고로 과거 기사들은 페스·대규모 업데이트 시기마다 블루 아카이브가 매출 상위권에 오른다고 보도했지만 이는 이번 건의 직접 근거가 아니다.",
+      "category": "컨텐츠 업데이트",
+      "short": "12/8 메인 스토리 Vol.2 및 코코로·코토네 픽업으로 신규 진입 추정",
+      "summary": "검색된 한국어 기사는 2026년 6월 스팀 매출 1위와 1월 일본 5주년 업데이트 관련 보도뿐이며, 이번 12월 8일 이후 신규 진입을 다룬 기사는 찾지 못했다. 따라서 스토어 업데이트 내역(recentChanges)을 근거로 판단하면, 12월 8일 시작된 메인 스토리 Vol.2 오디세이아편과 코코로·코토네 픽업이 주된 유입 요인으로 보인다. 여기에 이벤트 스토리 Dive into OCEAN!과 총력전 페로로지라 진행이 함께 겹치면서 매출 순위 신규 진입을 이끈 것으로 추정되지만, 이는 기사로 확인되지 않은 추측이다.",
       "articles": [],
-      "icon": "https://play-lh.googleusercontent.com/2Va8nfkK6S1TNOf8d4Eqa2TB-8hVq_VvZ278Alldh6ce99yI97D08H_7_2iYx4mKqQeqrJNXM8dtH0_DGhXZtg=w128",
+      "icon": "https://play-lh.googleusercontent.com/bxcxRYaSnY9da09oKpPQYFHKB-CZgb0L5tNfrtwue5LDp4y2ykQjZjVWK5u_cuyyz2rakpWS3B0cd5NskKO2ARI=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/NZCRPmkmrE-uZfb4BY0dId2aja8SDwcxInY4CEJFgwwNc6Nkj3F66Y46UOkI3o4feCJRXgKzytc91xLK8Jct=w400",
         "https://play-lh.googleusercontent.com/kEvxA6nxoYKGoX-FQ0OcWdj69NgYA2s0xCAeoFp1vJc90XYwBqqiMWLXiSVk-tktxG_v-oYB-TwDXjivNBM3xkk=w400",
@@ -1173,17 +1182,17 @@
       "video": "https://www.youtube.com/embed/cIKu_XHsi2g?vq=large&rel=0&autohide=1&showinfo=0",
       "videoImage": "https://play-lh.googleusercontent.com/mp2VbSm8Gp7qrwvzChAcSNu68QrBh9tKybF1Mgr1OzwfDhkI3nEuBq_NfOH6kqwlWeC4CR-jG6McNYo3nx6hDZM=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.nexon.bluearchiveteen&hl=ko&gl=kr",
-      "recentChanges": "1. 마코토(수영복), 사츠키(수영복) 픽업 추가 (11/10~11/16)<br>2. 무료 모집 &#39;200회&#39; 이벤트 진행 (11/10~11/16)<br>3. [특별] 페스 3성 학생 선택권 (11/10~12/7)<br>4. 메인 스토리 Vol.1 - 불꽃과 그림자 편 (11/10~)<br>5. 메인 스토리 1부 최종편 1장~4장 한국어 더빙 추가 (11/10~)<br>6. 이벤트 스토리 - 출항! 만마선 마코토 의장님의 화려한 피서 추가 (11/10~11/23)<br>7. 제약해제결전 세트의 분노(경장갑) 진행 (11/11~12/7)<br>8. 총력전 예로니무스(시가전) 진행 (11/17~11/23)<br>9. 이로하(수영복), 이부키(수영복) 픽업 추가 (11/17~11/23)<br>10. 3성 학생 그룹의 획득 확률 합산 수치 2배 증가 (11/17~11/23)"
+      "recentChanges": "1. 코코로, 코토네 픽업 추가 (12/8~12/21)<br>2. 메인 스토리 Vol.2 - 오디세이아편 (12/8~)<br>3. 이벤트 스토리 - Dive into OCEAN! (12/8~12/21)<br>4. 총력전 페로로지라(실내전) 진행 (12/15~12/21)<br>5. 카스미(수영복) 픽업 추가 (12/22~1/4)"
     }
   },
   "1582390510": {
-    "researchedAt": "2026-12-01T05:11:16.035Z",
+    "researchedAt": "2026-12-09T00:31:48.788Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "매출 이벤트",
-      "short": "11월 스페셜 세일즈로 신규 진입, 기사 미확인",
-      "summary": "공개 스토어 업데이트 내역에 따르면 11월 정기 업데이트에 스페셜 세일즈가 포함되어 있어, 이것이 이번 App Store 매출 신규 진입(35위)의 주된 요인일 가능성이 있다. 다만 이번 차트 변동을 직접 다룬 최신 한국어 기사는 찾지 못했다. 검색된 기사는 주로 구글 플레이 기준이거나 과거 시점의 내용이며, 웹보드 게임의 월초 결제 한도 초기화 효과를 다룬다. 따라서 이 기사들을 근거로 현재 순위 상승 원인을 확정할 수 없어 verified는 false로 둔다.",
+      "short": "11월 스페셜 세일즈 진행 등 스토어 업데이트 기반 추정(기사 미확인)",
+      "summary": "검색으로 찾은 기사는 대부분 2022년 추석 연휴 성과나 과거 업데이트를 다룬 것이라 이번 App Store 12계단 상승(현재 48위)의 직접 근거가 되지 못했습니다. 확인 가능한 최신 자료로는 2026년 11월 첫째 주 구글 플레이 매출 순위에서 28위였다는 보도가 있으나 App Store 순위와 48위 기록을 뒷받침하지 않습니다. 따라서 스토어 최근 업데이트 내역의 '11월 스페셜 세일즈 진행'을 근거로 월초 결제 한도 초기화에 따른 매출 이벤트 효과로 잠정 판단하며, 이는 검증되지 않은 추정입니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/Hv-D0Heegr2EW_eyGcfNv-HzI_WRrjxMqnN575pY17XaRfXA4wjmAtTwWsO_ON6WqVtTP0ajH2bKKRDx6CNXhQ=w128",
       "screenshots": [
@@ -2403,13 +2412,13 @@
     }
   },
   "6448786147": {
-    "researchedAt": "2026-12-08T00:31:42.795Z",
+    "researchedAt": "2026-12-09T00:31:43.592Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "특수 열쇠·패스키 계정 연동 신규 추가 (기사 미확인, 추정)",
-      "summary": "이번 순위 상승의 직접 원인으로 확인된 기사는 찾지 못했다. 검색된 한국어 기사들은 대부분 수백~천 일 전의 주간 순위나 과거 흥행 기사였고, 이번 11계단 상승과 연결되지 않는다. 스토어 업데이트 내역에 따르면 최근에는 [특수 열쇠] 연동 방식과 패스키 관리 기능이 추가되었으나, 이것이 매출 순위 상승을 직접 유발했다는 근거는 없어 추정에 머문다. 따라서 원인은 신규 연동 기능 출시에 따른 계정 관련 변화로 보는 것이 합리적이나, 확정하려면 최신 매출 데이터와 이벤트 공지를 추가로 확인해야 한다.",
+      "short": "스토어 업데이트 '특수 열쇠' 연동 추가, 기사 근거 미확인",
+      "summary": "검색으로 찾은 기사들은 대부분 과거 주간 순위나 게임 소개 글이라, 현재 24위로 18계단 오른 시점을 직접 설명하는 최신 기사는 확인되지 않았습니다. 스토어 업데이트 내역에는 새 로그인 연동 방식인 '특수 열쇠'와 계정 화면의 패스키 관리 기능이 추가됐다는 항목만 있습니다. 이 변경이 순위 상승을 이끌었다는 근거는 없으므로, 상승 원인은 추정으로 남기고 추가 확인이 필요합니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pugw09Lkr4dsuVQWRFVp82xe9YXD1ST5wPJRS-aj2Msr5oq297sR0KESQUHLgwR-e5IyHwnqTe_f00FAokXlGMc=w128",
       "screenshots": [
@@ -2424,13 +2433,13 @@
     }
   },
   "6767834940": {
-    "researchedAt": "2026-11-27T03:20:12.094Z",
+    "researchedAt": "2026-12-09T00:32:06.901Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "이모티콘 10종 추가(채팅·월드맵). 상승 원인 기사 미확인",
-      "summary": "상승 원인을 다룬 최신 한국어 기사는 찾지 못했다. 제공된 스토어 업데이트는 가위바위보 이모티콘 1종과 영주 이모티콘 9종 추가로, 채팅과 월드맵에서 사용할 수 있는 콘텐츠다. 이 변화가 App Store 매출 5계단 상승을 직접 일으켰다는 근거는 없으므로 추정으로 남긴다.",
+      "short": "채팅 이모티콘 추가 업데이트 반영, 원인 기사 미확인(추정)",
+      "summary": "순위 상승의 직접적인 원인을 설명하는 최신 한국어 기사는 찾지 못했다. 검색된 순위 자료는 App Store 매출 6위를 확인해 주지만, 상승 이유는 다루지 않는다. 스토어 최근 업데이트 내역에 채팅 빠른 답글 이모티콘('웃픈 표정')과 '동전 던지기' 이모티콘 추가가 있어 이를 근거로 한 추정이며, 검증되지 않은 판단이다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/F9Nk01jBia2OZFGndBuTP-rJ-ThbicTHpxJj3iZIk-M1-V8qFhVuVQWYAG_zCuggkiRXHrfqyU5XwZPhAJyAfA=w128",
       "screenshots": [
@@ -2441,7 +2450,7 @@
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.gamespark.topking.gp&hl=ko&gl=kr",
-      "recentChanges": "가위바위보 이모티콘 1종 및 영주 이모티콘 9종 추가. 채팅 및 월드맵에서 사용 가능."
+      "recentChanges": "⭐채팅 빠른 답글 이모티콘 &#39;웃픈 표정&#39; 추가.<br>&#39;동전 던지기&#39; 이모티콘 추가."
     }
   },
   "6739554056": {
@@ -2522,15 +2531,15 @@
     }
   },
   "com.project.idle.cd": {
-    "researchedAt": "2026-11-08T14:46:47.050Z",
+    "researchedAt": "2026-12-09T00:31:53.301Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "컨텐츠 업데이트",
-      "short": "대통령 아이템 자동승인·전리품 공유 등 업데이트 반영(기사 미확인)",
-      "summary": "검색으로 확인된 한국어 기사는 없어 스토어 업데이트 내역을 근거로 판단했습니다. 최근 업데이트에는 대통령 아이템 권한 신청의 자동 승인 기능, 핵의 심판 전리품 수령 한도 최적화, 채팅 채널 전리품 공유 기능이 포함되어 있습니다. 다만 이것이 47위 상승의 직접 원인이라는 근거는 확인되지 않았으므로, 콘텐츠 업데이트가 상승 요인일 가능성으로만 봐야 합니다.",
+      "category": "시즌·패스",
+      "short": "신규 시즌 [S1: 방사능 위기] 추가 등 업데이트 반영(기사 미확인)",
+      "summary": "검색으로는 Top Force(탑 포스) 순위 상승을 다룬 최신 한국어 기사를 찾지 못했다. 따라서 스토어 업데이트 내역을 근거로 판단했으며, 가장 앞선 항목인 신규 시즌 모드 [S1: 방사능 위기]가 순위 상승의 유력한 계기로 보인다. 다만 시즌 시작 시점과 실제 매출 영향은 확인되지 않았고, 아랍어 추가, 진동 설정, [전장 결전] 이벤트 UI 개선, 연맹 채팅 이미지 인용 등은 보조 요인일 수 있다.",
       "articles": [],
-      "icon": "https://play-lh.googleusercontent.com/dIGYOhW1mwhxLLCti6-O-VQAL_5oz7yzyLkP5WJH80i6j3HWcaIOfTnJ-FaQC1tQ7DC2pR5BphwkZJ9tFQe_ag=w128",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYU1gGvfPoycCo5Jvo3DgiLp30iW1RnlAhF9om6rOXcyq2yPiabKlSyRhdN80YujOWixmp4J1wG9vpv0vRSiJyzIUMzeQ=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/5Jo5XmNHTS9x9R0U9mfEoUc1miy_cMPccXOMph-vu4Aypcgn2joXBL0Nenq5iyt-8adhCjUZV4eGcn10fP-E8Q=w400",
         "https://play-lh.googleusercontent.com/THKO90CIC5QAB0qKBsxe8BtNo_DvHrZL5UGCE1rgx1WJtrK52LxIDyHHzv1-R6HALKkS-VKSncmPYD5qbcaS=w400",
@@ -2539,7 +2548,7 @@
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.project.idle.cd&hl=ko&gl=kr",
-      "recentChanges": "【신규 및 최적화】<br>1. ‘대통령 아이템’ 사용 권한 신청에 자동 승인 기능을 추가했습니다. 대통령이 자동 승인을 켜면 목록의 신청이 순서대로 승인됩니다.<br>2. 게임 내 현지 시간 표시를 계절별 시간 변경에 맞게 최적화했습니다.<br>3. ‘핵의 심판’ 전리품 수령 한도를 최적화하고 채팅 채널에서 전리품을 공유하는 기능을 추가했습니다."
+      "recentChanges": "[신규 기능]<br>1. 신규 시즌 모드 [S1: 방사능 위기]가 추가되었습니다. 해당 시즌은 곧 시작될 예정이며, 서버가 일정 진행도에 도달하면 해제됩니다.<br>2. 신규 게임 언어로 아랍어가 추가되었습니다.<br>3. [설정] &gt; [일반 설정]에 진동을 켜거나 끌 수 있는 옵션이 추가되었습니다.<br>4. [전장 결전] 이벤트 상세 화면에 시간대 전환 버튼이 추가되었습니다.<br>5. 연맹 채팅 답글에 이미지 인용 기능이 추가되었습니다."
     }
   },
   "com.percent.aos.luckydefense": {
@@ -2677,13 +2686,13 @@
     }
   },
   "6753862216": {
-    "researchedAt": "2026-12-05T00:31:30.397Z",
+    "researchedAt": "2026-12-09T00:31:58.939Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "신규 레벨·스토리 추가 업데이트로 순위 상승, 기사 미확인",
-      "summary": "검색에서 이 게임의 순위 상승을 직접 다룬 최신 한국어 기사는 찾지 못했다. 스토어 업데이트 내역에는 새 레벨(재료 합성 및 손님 응대)과 새 레스토랑 스토리 챕터, 버그 수정 및 성능 개선이 포함되어 있다. 이 콘텐츠 추가가 매출 순위 상승의 원인일 가능성이 있으나, 기사나 공식 발표로 확인된 인과관계는 아니므로 추정으로 보아야 한다.",
+      "short": "신규 레벨·스토리 추가 업데이트로 순위 7계단 상승(근거 미검증)",
+      "summary": "최신 한국어 기사는 찾지 못해 스토어 업데이트 내역을 근거로 판단했습니다. 업데이트에는 새로운 레벨(재료 합성 및 손님 응대), 새 레스토랑 스토리 챕터, 버그 수정과 성능 개선이 포함되어 있어 기존 이용자 복귀와 신규 유입을 유도했을 가능성이 있습니다. 다만 순위 상승과의 인과관계는 기사나 공식 발표로 확인되지 않아 추정입니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/Im8ZgA8vxRQwoc0PdmVjkPEPpU115CAsXfXuYc830Px6r4O7N-g2xY-7xM40CpIdz4oJKQRQY94uKGvHOpRj-o0=w128",
       "screenshots": [
@@ -5417,14 +5426,18 @@
     }
   },
   "6816853767": {
-    "researchedAt": "2026-11-28T14:46:26.374Z",
+    "researchedAt": "2026-12-09T00:31:37.689Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "신규 오픈",
-      "short": "11/26 정식 오픈 및 7일 오픈 선물 패키지로 신규 진입",
-      "summary": "스카이워크가 2026년 11월 26일 오전 10시에 국내 정식 출시하면서 앱스토어 신규 진입이 이루어졌다. 출시 전 앱스토어와 구글 플레이에서 사전예약을 받았고, 초기 접속자에게 7일간 재화·의상·차량 등을 담은 오픈 기념 패키지를 지급한다. 원작은 2025년 10월 서비스를 종료했다가 권리를 확보해 재개된 작품이라 이용자 관심이 이어진 것으로 보인다. 다만 기사에는 순위 수치나 매출 집계가 없어, 39위 진입의 정확한 기여도는 확인되지 않았다.",
+      "short": "2026.11.26 재오픈 및 사전예약 효과로 매출 순위 상승 추정",
+      "summary": "스카이워크가 카카오게임즈·메타보라와 계약해 글로벌 사업권과 IP 공동소유권을 확보한 뒤 서비스를 재개했고, 2026년 11월 26일 정식 재오픈이 예정되어 있다. 사전예약자에게 7일간 재화·의상·자동차·오르골 등으로 구성된 오픈 기념 선물 패키지를 주는 방식으로 초기 접속을 유도했다. 기사에 순위 상승의 직접 원인이 명시된 것은 아니므로, 재오픈 이후 신규 유입과 초기 이벤트가 22계단 상승의 주된 배경으로 보인다.",
       "articles": [
+        {
+          "title": "놀러와 마이홈, 글로벌 빌드 재분양 개시",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4026680"
+        },
         {
           "title": "스카이워크, 놀러와 마이홈 국내 사전예약 시작",
           "url": "https://www.inven.co.kr/webzine/news/?news=322631"
@@ -5443,7 +5456,7 @@
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.skywalkgames.myhome.reboot&hl=ko&gl=kr",
-      "recentChanges": "출시용 빌드"
+      "recentChanges": "클라이언트 최적화<br>일부 오류 수정"
     }
   },
   "com.nexon.azurpromilia": {
@@ -5705,13 +5718,13 @@
     }
   },
   "com.playrix.township": {
-    "researchedAt": "2026-12-08T00:31:46.961Z",
+    "researchedAt": "2026-12-09T00:32:20.740Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "시즌·패스",
-      "short": "크리스마스·알파인 패스 등 시즌 업데이트로 9계단 상승 추정",
-      "summary": "관련 한국어 기사를 찾지 못해 스토어 업데이트 내역을 근거로 판단했습니다. 최근 업데이트는 알파인 패스와 크리스마스 패스를 중심으로 한 시즌 어드벤처, 크리스마스 카드 컬렉션, 마이크로프트·리처드·엘런이 등장하는 신규 모험, 크리스마스 크루즈 레가타 시즌 등으로 구성되어 있습니다. 연말 시즌 콘텐츠가 매출 상승의 원인일 가능성이 있으나, 이는 기사로 확인되지 않은 추정입니다.",
+      "short": "크리스마스 컬렉션·패스·크루즈 등 연말 시즌 업데이트로 추정(기사 미확인)",
+      "summary": "기사 검색에서는 이번 순위 상승을 직접 다룬 최신 한국어 기사를 찾지 못했고, 검색된 결과는 스토어 페이지와 커뮤니티 글이었습니다. 따라서 제공된 스토어 최근 업데이트 내역을 근거로 판단했습니다. 업데이트의 중심은 크리스마스 카드 컬렉션, 알파인 패스와 크리스마스 패스, 크리스마스 크루즈 레가타 시즌 등 연말 한정 시즌 콘텐츠이며, 신규 건물(바리스타 학교)과 마이크로프트·리처드·엘런 관련 모험도 함께 추가되었습니다. 연말 시즌 콘텐츠가 매출 유입을 늘려 순위가 오른 것으로 보이지만, 실제 매출 집계나 프로모션 규모는 확인되지 않아 추정에 해당합니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/bVg7mo4Mdc1bq882a-q3SxgiWKIiRLsW1MdYcwXvtLEDlXrKorLm3p8kHB2MUJhWL5tjVk6_-_I2DOAIwmR2EA=w128",
       "screenshots": [
@@ -5745,6 +5758,40 @@
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.dreamgames.royalkingdom&hl=ko&gl=kr",
       "recentChanges": "즐거운 신규 업데이트를 맞이할 준비를 하세요!<br>• 새로운 레벨 100개를 만나 보세요! 재미있고 신나는 도전을 즐겨 보세요!<br>• 새로운 구역 &#39;발전소&#39;를 탐험하세요! 왕국을 확장해 가며 새로운 장소들을 확인해 보세요!<br>• 새로운 기능, &#39;어드벤트 캘린더&#39;를 만나 보세요! 매일 깜짝 선물을 받고 금 캘린더를 잠금 해제하여 2배의 보상을 받으세요!<br>• 새로운 시즌 &#39;북극 컬렉션&#39;과 함께 마법같은 겨울 나라를 탐험하세요! 시즌 기간 동안 모든 카드를 모아 씰 토큰을 획득하세요!<br>• 버그 수정과 퍼포먼스 개선으로 한층 더 쾌적해진 게임 플레이를 경험하세요!<br>지금 로얄 킹덤을 플레이하세요!"
+    }
+  },
+  "6758372976": {
+    "researchedAt": "2026-12-09T00:32:16.052Z",
+    "verified": true,
+    "data": {
+      "verified": true,
+      "category": "신규 오픈",
+      "short": "11월 2일 정식 출시 후 R1 대회 예선 진행으로 순위 상승",
+      "summary": "러너소프트는 11월 2일 모바일 텍사스 홀덤 게임 '러너포커'를 정식 출시했고, 총상금 11억 원 규모의 'R1 RUNNER ONE POKER SERIES' 온라인 예선을 11월 2일부터 12월 11일까지 운영한다. 예선은 정식 새틀라이트와 프리롤로 구성되며, 게임 내 멀티테이블 기능도 11월 4일 추가되었다. 다만 확인된 기사들은 출시와 대회 운영을 다룰 뿐 매출 순위 변동의 직접 원인을 명시하지 않으므로, 6계단 상승과의 인과관계는 기사만으로 확정되지 않는다.",
+      "articles": [
+        {
+          "title": "러너포커, 총상금 11억 원 'R1' 온라인 예선 진행…오프라인 무대 도전 기회 제공",
+          "url": "https://sports.khan.co.kr/article/202611091115003/"
+        },
+        {
+          "title": "러너소프트, 모바일 홀덤 게임 '러너포커' 출시…12월 R1 포커 대회 개최",
+          "url": "https://www.livesnews.com/news/article.html?no=65776"
+        },
+        {
+          "title": "러너포커, 'R1 RUNNER ONE POKER SERIES' 온라인 예선 진행",
+          "url": "https://www.stardailynews.co.kr/news/articleView.html?idxno=601628"
+        }
+      ],
+      "icon": "https://play-lh.googleusercontent.com/bfuEV5z2PXjvu_qKX_1bBuNx7FsL8dSzogEN6L-wEmuQFnLFAODjHAe5vS9ZpSCc42Ah28YAIi0YiKLjPtR9pg=w128",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbi8mXPaqgtIzYjMtuxCAXhbnS46kha-k3H7z-a_bHgSXZdpJYaie5FA1TuJPGNuMlNEEQwPxHEAg8jdxMBXJBXHtpvsks=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYzCHOUqyAcjJoygd_dqo3LzBwY_vQQimpXAKng5R0x1N9GsqyUO7JCILv1hGWH5OsY7hj0FvJgI1O3nK4e0M_T25TxTGk=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaAeMUa4Z-iCDtk5lhOPnUxfTQ85y_mukyr1VQT1XAsMCHV8iQlOBfO0iFB0M1Oxp0g84tQFShyRWdb5kbMX2btgURfBA=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYW8gyitCPhC3xWSUL3geL08xrOoK03m5aAEZcyf4tNaEoDP5Z1k8EtV_B6Oy0EgLsAutxlgDCCSfVOMQZrrJ09Hg7-1g=w400"
+      ],
+      "video": null,
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.runner.poker&hl=ko&gl=kr",
+      "recentChanges": "- 알려진 버그 수정"
     }
   }
 }

@@ -76,6 +76,13 @@
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/d4/2e/65/d42e65c7-8f56-8998-ceb7-c916bebee4b3/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
     "source": "apple"
   },
+  "880047117": {
+    "released": "2015.07.30",
+    "developer": "Rovio Entertainment Oyj",
+    "country": "FI",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/3d/ae/4c3dae50-798f-496a-2fb8-492cd51e562a/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
+    "source": "apple"
+  },
   "880551258": {
     "released": "2015.04.16",
     "developer": "Com2uS Corp.",
@@ -270,6 +277,13 @@
     "developer": "Netmarble Corporation",
     "country": "KR",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/d6/25/fed625ae-9cff-0331-677c-a7fec399d042/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "1272085326": {
+    "released": "2017.08.21",
+    "developer": "Ho San Won",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/5a/8d/6d5a8df7-2c31-042d-a7cd-e54b16e858a6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
   "1273957743": {
@@ -11325,7 +11339,7 @@
   "io.burgermonster.outpick.stk": {
     "released": "2026.12.02",
     "developer": "CookApps",
-    "country": null,
+    "country": "KR",
     "icon": "https://play-lh.googleusercontent.com/nq8Pc49Xv4MPFx2_4AMaaNjcWTtXxE4bCNjy6XDapRnj2MwCRdmLRirTjGnbvdq7sUE8Hu_y5Jug3I0g5fWV=w48",
     "source": "google"
   },
@@ -11378,7 +11392,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/30/SE202503210116078820066208/0001007176/ko/img/original/0001007176_20260630220046.png",
     "released": "2026.07.30",
     "developer": "PLAYUC",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "집행검 클래식"
   },
@@ -11488,7 +11502,7 @@
   "com.sesisoft.cheonsangbim2.google": {
     "released": "2026.12.06",
     "developer": "Sesisoft",
-    "country": null,
+    "country": "KR",
     "icon": "https://play-lh.googleusercontent.com/Ht-FcynR1JQnLN6RoWmSjc_HV_Mq7-GKYvy8N9_nNKhNZo1GSwOzu0GowSR7Ap46PAvmE9jzST9A_97Aoqw9ric=w48",
     "source": "google"
   },
@@ -11503,7 +11517,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/03/IF1423501814720130923140945/0001010795/ko/img/original/0001010795_20261103102117.png",
     "released": "2026.12.07",
     "developer": "SESISOFT",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "천상비M2"
   },
@@ -11514,5 +11528,158 @@
     "country": null,
     "source": "kr-onestore",
     "title": "꼬마도깨비 키우기"
+  },
+  "com.krlqs.google": {
+    "released": "2026.11.26",
+    "developer": "Efun Company",
+    "country": "HK",
+    "icon": "https://play-lh.googleusercontent.com/lYKkIc1EpRAzJ7uvZyNS0BXgavMPoo8OTDy_nn1ndOHexmiy3dTLydSzxaz5zP6QQc611TvIkf0tvPWYijFiiIc=w48",
+    "source": "google"
+  },
+  "com.lighthouse.freeplay.kr": {
+    "released": "2026.01.22",
+    "developer": "Dinosaur-Games",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbRIYvxde_7i6bLTEuqcQp75_F_l5e1y25lyurVslkI10e1WpIiVI_QtBqrjuApY08-T0AKeUdTWxcgpgdJkTrRry6JvKc=w48",
+    "source": "google"
+  },
+  "6821798238": {
+    "released": "2026.12.08",
+    "developer": "Efun Mobile Company Limited",
+    "country": "HK",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/48/1c/b0481c78-b4d5-a2f8-2b79-0a45adbc8018/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6822542352": {
+    "released": "2026.12.07",
+    "developer": "Sesisoft",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/38/fa/3d38fa82-3b38-3ad6-3d79-1e2408fd1a84/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6747033069": {
+    "released": "2025.12.02",
+    "developer": "Crazy Labs",
+    "country": "IL",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/4a/b1/724ab118-6db1-db13-f8f8-eebad3d0cb21/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:드래곤w금기의마법": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/27/SE202606251257097140069418/0001011885/ko/img/original/0001011885_20261127170004.png",
+    "released": "2026.12.07",
+    "developer": "이펀 컴퍼니",
+    "country": "HK",
+    "source": "kr-onestore",
+    "title": "드래곤W: 금기의 마법"
+  },
+  "one:삼국지맹장전오호대장군": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202008/12/IF1423499941320130701113434/0000681579/img/original/0000681579_DP000101_20200812155732.jpg",
+    "released": "2015.03.25",
+    "developer": "이펀 컴퍼니 리미티드",
+    "country": "HK",
+    "source": "kr-onestore",
+    "title": "삼국지맹장전 : 오호대장군"
+  },
+  "one:무협의세계": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/20/SE202604091403061460068685/0001010889/ko/img/original/0001010889_20261020142319.png",
+    "released": "2026.12.08",
+    "developer": "",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "무협의 세계!"
+  },
+  "one:3d운전시티": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/04/SE202612042040111400072733/0001014191/ko/img/original/0001014191_20261204204341.png",
+    "released": "2026.12.07",
+    "developer": "nchgames",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "3D운전시티"
+  },
+  "one:불사용사키우기신규서버오픈": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/08/SE201612121604458290013492/0001004651/ko/img/original/0001004651_20261208160456.png",
+    "released": "2026.07.08",
+    "developer": "SUPERBOX",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "불사용사 키우기 : 신규 서버 오픈"
+  },
+  "one:스카이어비스혈맹의서약": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/04/SE201910231622326720048578/0001006244/ko/img/original/0001006244_20260604155058.png",
+    "released": "2026.07.07",
+    "developer": "Tenfool",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "스카이 어비스: 혈맹의 서약"
+  },
+  "gal:천상비m2": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/03/IF1423501814720130923140945/0001010795/ko/img/original/0001010795_20261103102117.png",
+    "released": "2026.12.07",
+    "developer": "SESISOFT CO., LTD",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "천상비M2"
+  },
+  "gal:드래곤w금기의마법": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/27/SE202606251257097140069418/0001011885/ko/img/original/0001011885_20261127170004.png",
+    "released": "2026.12.07",
+    "developer": "Efun Company Limited Korea Branch",
+    "country": "US",
+    "source": "kr-onestore",
+    "title": "드래곤W: 금기의 마법"
+  },
+  "gal:bicycleracingstuntgame": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/201712/08/SE201706240323008020015911/0000722424/img/original/0000722424_DP000101_20171208021039.png",
+    "released": "2017.12.08",
+    "developer": "Muhammad Ahmad",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "Bicycle Racing Stunt Game"
+  },
+  "gal:마작": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/21/SE202607231525527740069698/0001007782/ko/img/original/0001007782_20261121115343.png",
+    "released": "2026.07.31",
+    "developer": "BECKER SYLVAIN EDOUARD ROBERT RICHARD",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "마작"
+  },
+  "gal:스도쿠": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202003/09/SE202003060929346800050867/0000746749/img/original/0000746749_DP000101_20200309131935.png",
+    "released": "2020.03.06",
+    "developer": "JJPAPA",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "스도쿠"
+  },
+  "gal:나만의슈퍼마켓시뮬레이터쇼핑게임": {
+    "icon": "https://play-lh.googleusercontent.com/ifrfV-9ilfs5oeNd4eirpq_6ixx-UP_4meluyHoDYvLhmgG32saMClKH8z9fx_kOK6axNtNeIQBEtBkVfr8dpg=w48",
+    "developer": "KATIE LOUISE JEE",
+    "country": null,
+    "released": "2024.04.19",
+    "url": "https://play.google.com/store/apps/details?id=com.nokope.supermarket.simulator&hl=ko&gl=kr",
+    "appId": "com.nokope.supermarket.simulator",
+    "source": "kr-google-match",
+    "title": "슈퍼마켓 시뮬레이터"
+  },
+  "gal:가든러시": {
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbsixcSx2TrZTn03d8QM_GJy50Kxwd6a5SKP9VldQdxqMR1MOlL9oqwVYkOQicWmjC33MQb1acNHVJrnRKW95iBstSfijE=w48",
+    "developer": "Campus  Friends",
+    "country": null,
+    "released": "2026.12.04",
+    "url": "https://play.google.com/store/apps/details?id=camf.us.gardenrush&hl=ko&gl=kr",
+    "appId": "camf.us.gardenrush",
+    "source": "kr-google-match",
+    "title": "가든 러시"
+  },
+  "gal:activearcade": {
+    "icon": "https://play-lh.googleusercontent.com/94j1v1wErHa1m8iL7T7WHmG2HX78kyPWPuoDjkWHYMydWwShgo5ojg2MfPr7mzYpFoKKC27E4Wh9be_QCUQ32A=w48",
+    "developer": "John HJ",
+    "country": null,
+    "released": "2026.09.11",
+    "url": "https://play.google.com/store/apps/details?id=com.mycom.arcadefitz&hl=ko&gl=kr",
+    "appId": "com.mycom.arcadefitz",
+    "source": "kr-google-match",
+    "title": "ArcadeFitz: AR Fitness Games"
   }
 }
