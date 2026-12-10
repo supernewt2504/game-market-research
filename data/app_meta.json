@@ -11145,7 +11145,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/26/SE202507051940489630066848/0001013462/ko/img/original/0001013462_20261126230157.png",
     "released": "2026.12.01",
     "developer": "302GAMES",
-    "country": null,
+    "country": "CY",
     "source": "kr-onestore",
     "title": "여왕님은 귀찮아: 방치형 키우기"
   },
@@ -11153,7 +11153,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/22/SE201709141540141890018126/0001008689/ko/img/original/0001008689_20261022143049.png",
     "released": "2026.12.03",
     "developer": "PlayWorks Corporation",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "다크에덴R"
   },
@@ -11201,7 +11201,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/23/SE202609221847585480070601/0001009517/ko/img/original/0001009517_20260923113248.png",
     "released": "2026.10.27",
     "developer": "Heillia Games",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "어쩌다힐러"
   },
@@ -11292,7 +11292,7 @@
   "gal:barryprisonparkourescape": {
     "icon": "https://play-lh.googleusercontent.com/iDfL9hwLVTuqq1gSFaLSykZYVxtCkfxfz612UrcRwP66uRyHev7dXDQC6EWNPlwnUdv-tdRMKexNkmDiZDM5Gw=w48",
     "developer": "Playgama",
-    "country": null,
+    "country": "CY",
     "released": "2025.10.31",
     "url": "https://play.google.com/store/apps/details?id=com.playgama.barryprisonparkourescape27f21&hl=ko&gl=kr",
     "appId": "com.playgama.barryprisonparkourescape27f21",
@@ -11346,7 +11346,7 @@
   "com.easybrain.number.puzzle.game": {
     "released": "2021.08.26",
     "developer": "Easybrain",
-    "country": null,
+    "country": "CY",
     "icon": "https://play-lh.googleusercontent.com/S9e-E913xUQble2W1vkAQwDlsYnKijcybZ7Lvbhsy-_QjC1Prn__FTUidsyg0wpWDk2ESlE1CS9p3nH0zUJ-=w48",
     "source": "google"
   },
@@ -11462,7 +11462,7 @@
   "com.vizorapps.merge": {
     "released": "2026.02.16",
     "developer": "VIZOR APPS LTD.",
-    "country": null,
+    "country": "CY",
     "icon": "https://play-lh.googleusercontent.com/UoXdA72zj9COWscdqypevzJbBKnsrTaQ9qp3QA3OSO6j2BnKdH8L_8ufT5uoVo8MAbYL7YgrB0cfQzr4xwcD=w48",
     "source": "google"
   },
@@ -11485,7 +11485,7 @@
   "gal:솔리테어팜빌리지": {
     "icon": "https://play-lh.googleusercontent.com/bfuiSYofjzfwG6zcSB9rm_RUAUg-8sRGHNnSyy6SjPtsFlwLPgC2BRBJzLVmXGzRvjQ7dfobW9wf5dA_lJy2F4s=w48",
     "developer": "StickyHands Inc.",
-    "country": null,
+    "country": "US",
     "released": "2019.06.03",
     "url": "https://play.google.com/store/apps/details?id=com.stickyhands.farmville&hl=ko&gl=kr",
     "appId": "com.stickyhands.farmville",
@@ -11592,7 +11592,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/04/SE202612042040111400072733/0001014191/ko/img/original/0001014191_20261204204341.png",
     "released": "2026.12.07",
     "developer": "nchgames",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "3D운전시티"
   },
@@ -11681,5 +11681,148 @@
     "appId": "com.mycom.arcadefitz",
     "source": "kr-google-match",
     "title": "ArcadeFitz: AR Fitness Games"
+  },
+  "surf.beats.magic.song.game": {
+    "released": "2025.07.13",
+    "developer": "PulseBeat Studios",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaTNuQldgsMHTrmuBYZ2lIuzo-dmCVI95lmu3_eBGThK6XiPAym8xaUqPv_NjVwMOt1BsO546PESLwe0oyc4hTe_6CY4ut-=w48",
+    "source": "google"
+  },
+  "com.superpixel.undyinghero": {
+    "released": "2026.07.07",
+    "developer": "SUPERBOX Inc",
+    "country": "KR",
+    "icon": "https://play-lh.googleusercontent.com/mc_DLqb5lC_s_og0gxTqOG-RlSrhGoGPGA8BEZ8WJzLdfuTDT5h4I7eUHhP7ZafOleADINarW2NZYTekPMqBGg=w48",
+    "source": "google"
+  },
+  "com.zozicgames.kingswordidle": {
+    "released": "2026.11.30",
+    "developer": "Zozic Games Inc.",
+    "country": "US",
+    "icon": "https://play-lh.googleusercontent.com/xzw3LunUJcYXU-g7cjbYvRB7hbtjtUBibc8x45W8sihJQ0LVF4n_daYRD4CIr34KcL1xX2w6ZmoY3Uvfb1-yEA=w48",
+    "source": "google"
+  },
+  "com.playworks.aos.darkedenr": {
+    "released": "2026.11.26",
+    "developer": "Playworks. Corporation",
+    "country": "KR",
+    "icon": "https://play-lh.googleusercontent.com/z90o-9nlXCEeiIacKlS6aXXVfuDAtqKBUEXCKB96ZrshDDaIzzXSEWbeftzhWiKDr8TabpL9gTiNddTxLSVZfQ=w48",
+    "source": "google"
+  },
+  "6779879945": {
+    "released": "2026.12.01",
+    "developer": "Zozic Games Inc.",
+    "country": "US",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/d1/45/5ed1451d-2763-01ba-4562-21abbda517ef/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6784551416": {
+    "released": "2026.11.23",
+    "developer": "PLAYLINKS Corp.",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/1d/dd/691ddd66-dceb-a7aa-26ad-d81df8414e95/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6836779550": {
+    "released": "2026.12.08",
+    "developer": "SayGames LTD",
+    "country": "CY",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/d6/44/0ad64458-7fba-8e37-af19-9f84c12b54ad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6760736230": {
+    "released": "2026.08.20",
+    "developer": "Kakao Games Corp.",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/f6/7f/5cf67fdf-1b40-0820-d63b-4f93a8f1993c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6754967275": {
+    "released": "2026.11.22",
+    "developer": "BIT ODD",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/c4/14/b9c41433-f0bd-15ff-a43b-0ac1b8365bd9/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:한게임포커클래식7": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202512/18/IF1423400704020110531171530/0000766347/ko/img/original/0000766347_20251218105307.png",
+    "released": "2022.12.16",
+    "developer": "NHN Corp",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "한게임포커 클래식 for OneStore : 7'"
+  },
+  "one:픽셀슬래쉬끝없는모험": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/29/SE202610071432518260070822/0001011601/ko/img/original/0001011601_20261029184905.png",
+    "released": "2026.12.09",
+    "developer": "METAPLUG Inc",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "픽셀슬래쉬: 끝없는 모험"
+  },
+  "one:inli": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/201703/28/SE201702150224258410014228/0000713349/img/original/0000713349_DP000101_20170328171413.png",
+    "released": "2017.03.31",
+    "developer": "",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "InLI"
+  },
+  "one:욕망의발키리": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/25/SE202303281638006420061378/0000778130/ko/img/original/0000778130_20260625161721.png",
+    "released": "2024.08.21",
+    "developer": "commaggames",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "욕망의 발키리"
+  },
+  "one:전장의그녀519금성인게임": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202407/26/SE201501011112551970004667/0000777564/ko/img/original/0000777564_DP000101_20240726075059.png",
+    "released": "2024.07.26",
+    "developer": "zensty",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "전장의 그녀 5- 19금 성인게임"
+  },
+  "gal:질풍삼국": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202409/04/SE202407051714421270064264/0000777599/ko/img/original/0000777599_DP000101_20240904191706.png",
+    "released": "2024.09.18",
+    "developer": "WISDOM ENTERTAINMENT ONLINE INTERNATIONAL LIMITED",
+    "country": "HK",
+    "source": "kr-onestore",
+    "title": "질풍삼국"
+  },
+  "gal:the라그나로크": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202603/17/SE201702241157226910014376/0001004832/ko/img/original/0001004832_20260317151645.png",
+    "released": "2026.07.30",
+    "developer": "Gravity Co Ltd",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "THE 라그나로크"
+  },
+  "gal:포레스트사이네버랜드": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202607/28/SE202603161541105260068458/0001007384/ko/img/original/0001007384_20260728174036.png",
+    "released": "2026.09.14",
+    "developer": "Hongkong YouLeQu Network Technology Co., Limited",
+    "country": "HK",
+    "source": "kr-onestore",
+    "title": "포레스트 사이: 네버랜드​"
+  },
+  "gal:무협의세계": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/20/SE202604091403061460068685/0001010889/ko/img/original/0001010889_20261020142319.png",
+    "released": "2026.12.08",
+    "developer": "GoldFlowGames Co.,Ltd",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "무협의세계"
+  },
+  "gal:헤이즈리버브": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202511/13/SE202506241527594190066774/0001001806/ko/img/original/0001001806_20251113195700.jpg",
+    "released": "2025.11.11",
+    "developer": "Zenexus Corporation Limited",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "헤이즈 리버브"
   }
 }
