@@ -11583,7 +11583,7 @@
   "one:무협의세계": {
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/20/SE202604091403061460068685/0001010889/ko/img/original/0001010889_20261020142319.png",
     "released": "2026.12.08",
-    "developer": "",
+    "developer": "GoldFlowGames",
     "country": null,
     "source": "kr-onestore",
     "title": "무협의 세계!"
@@ -11640,7 +11640,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/21/SE202607231525527740069698/0001007782/ko/img/original/0001007782_20261121115343.png",
     "released": "2026.07.31",
     "developer": "BECKER SYLVAIN EDOUARD ROBERT RICHARD",
-    "country": null,
+    "country": "FR",
     "source": "kr-onestore",
     "title": "마작"
   },
@@ -11824,5 +11824,96 @@
     "country": null,
     "source": "kr-onestore",
     "title": "헤이즈 리버브"
+  },
+  "com.goldflowgames.wuxiaggl": {
+    "released": "2026.12.07",
+    "developer": "GoldFlowGames",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/NANtgAXSASw3J99B1mCRiA9-0-AmdySswZNubnL9BSd36hc1QA_g-5GZBIuyhgsN3GBlKNbfAE7o7dXCrGagFW4=w48",
+    "source": "google"
+  },
+  "com.cookapps.roaddefense": {
+    "released": "2026.11.30",
+    "developer": "Purplecow games",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/3XxQB_4t6TyllvnRAv8Uzdze4pAIDQdEH1YP2xOwuCQhAWzWg-ApsbzNZkDSTfA6WG-L1M9UquY_8hGZiAEy8Q=w48",
+    "source": "google"
+  },
+  "com.alexb.skyscraper": {
+    "released": "2026.12.08",
+    "developer": "SayGames Ltd",
+    "country": "CY",
+    "icon": "https://play-lh.googleusercontent.com/SL_-cfTla6PdtQL4AP1PQxBbkS5Xj3TY7IAdBiqkdJdHsQbyBkpGEu-RO5pD3bcYL3fx_B3sX26eo_KNzlzQdg=w48",
+    "source": "google"
+  },
+  "com.nut.stack.sort.puzzle": {
+    "released": "2026.06.16",
+    "developer": "Nova Games Technology Limited",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/6d2_YnHDPEJF1c3E1XUFzUjNQ5-QrPy-T336qyT7xrsve5J3lsAmG3PlCoRREwJ1hin_FgvodaTMywzuFJfEHw=w48",
+    "source": "google"
+  },
+  "6758293735": {
+    "released": "2026.07.08",
+    "developer": "SUPERBOX. Inc",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/b1/be/74b1bed7-f736-8d45-b8c0-bbaaecae45f6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6758292278": {
+    "released": "2026.12.10",
+    "developer": "ELEMENTA GAMES PTE. LTD.",
+    "country": "SG",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6748397500": {
+    "released": "2025.08.09",
+    "developer": "Lessmore GmbH",
+    "country": "DE",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/a6/60/fba6609a-b3d7-55c4-c5d8-9b43a4c8ff2b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:심쿵고양이소녀": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/22/SE202012211856089560054409/0001008575/ko/img/original/0001008575_20261022184440.png",
+    "released": "2026.12.10",
+    "developer": "NEOJOY",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "심쿵 ! 고양이 소녀"
+  },
+  "one:butcherhero몬스터방치형rpg": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/28/SE201602140238062270008713/0001013763/ko/img/original/0001013763_20261128002125.png",
+    "released": "2026.12.10",
+    "developer": "MULTICAST GAMES",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "Butcher Hero: 몬스터 방치형 RPG"
+  },
+  "one:트웰버즈": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/08/SE202604211625542440068792/0001010079/ko/img/original/0001010079_20261008024906.png",
+    "released": "2026.12.10",
+    "developer": "damster. 004",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "트웰버즈"
+  },
+  "gal:미니히어로즈reborn": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202406/06/SE202208082126183160059683/0000776464/ko/img/original/0000776464_DP000101_20240606133013.png",
+    "released": "2024.07.10",
+    "developer": "MAX GAME PTE LTD",
+    "country": "SG",
+    "source": "kr-onestore",
+    "title": "미니히어로즈: Reborn"
+  },
+  "gal:legoduplo월드": {
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbEB10hIRYAvIa43HP-WTkvFR8uqkT_SyDFcL_dpakg3NM1oWMrIMdhfbbik50j8kZBOu7jSld6LTaLNUeSYOx6BnyPeRc=w48",
+    "developer": "StoryToys",
+    "country": null,
+    "released": "2019.10.10",
+    "url": "https://play.google.com/store/apps/details?id=com.storytoys.lego.duplo.world.kids.play.free.friends.animals.android.googleplay&hl=ko&gl=kr",
+    "appId": "com.storytoys.lego.duplo.world.kids.play.free.friends.animals.android.googleplay",
+    "source": "kr-google-match",
+    "title": "LEGO® DUPLO® 월드"
   }
 }
