@@ -11915,5 +11915,84 @@
     "appId": "com.storytoys.lego.duplo.world.kids.play.free.friends.animals.android.googleplay",
     "source": "kr-google-match",
     "title": "LEGO® DUPLO® 월드"
+  },
+  "com.mad1.stresscrusher.relaxing.games": {
+    "released": "2024.11.27",
+    "developer": "Mad1 Games",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/spUBemSPuuM4jbKi1NsUy_pbTO2Whnaz5q7Aomkfv_UrDw2pEzwyJDxl2Qdd1svsXNPmibS5obt8PUUICO6M=w48",
+    "source": "google"
+  },
+  "com.elementagames.silverpalace.google": {
+    "released": "2026.12.08",
+    "developer": "Elementa Games",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/MtgEUppacG78tdQOmd8BfkKCNmK0XsMjO1BNU-cD4hfbbBU1vnfK0Iqieblr8n6eHoG4Ipmls4pUrL1_rQFxYw=w48",
+    "source": "google"
+  },
+  "com.sniper.shoot.hide.game": {
+    "released": "2025.12.02",
+    "developer": "CrazyLabs LTD",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/Q2tjqzvP0c8-sP4d0yWYCl0O0PEbfKI6CePsCkuiTqXKHFHsc3Zmzn48ZXL3ih-jvu55cYShHOfNzNu7gJ2IyQ=w48",
+    "source": "google"
+  },
+  "com.blackhammer.ember": {
+    "released": "2026.11.29",
+    "developer": "Black Hammer",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/bbiM_Qe1iQD-qhQW0ZpalajAR_KSzdiWoJ_mmi0hvLn3uiy_KdSFrN0JUwGH9CGgEkE4THhJnEFAXIKqRW_idEg=w48",
+    "source": "google"
+  },
+  "6825025047": {
+    "released": "2026.11.08",
+    "developer": "Yigit Oguzhan Atmaca",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/57/7e/e2577e4f-66c9-702f-ecdb-281371e135cd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:이용병단머지디펜스": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/04/SE202607231729193950069701/0001008297/ko/img/original/0001008297_20261204192720.png",
+    "released": "2026.12.11",
+    "developer": "DREAM CASTLE LIMITED",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "이 용병단 머지: 디펜스"
+  },
+  "one:던전원정대": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/01/SE202611261217046230072442/0001013955/ko/img/original/0001013955_20261201160530.png",
+    "released": "2026.12.11",
+    "developer": "Tiny Fun Games co. Ltd",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "던전원정대"
+  },
+  "gal:심쿵고양이소녀": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/22/SE202012211856089560054409/0001008575/ko/img/original/0001008575_20261022184440.png",
+    "released": "2026.12.10",
+    "developer": "NEORIGIN COLTD",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "심쿵! 고양이 소녀"
+  },
+  "gal:체스온라인오프라인": {
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZqG-j1IrSUXO-eNhVnAkUAU9OIgq5arMf17fa6cr6cgtHHXV2WX3GYvm0El7PkJUQ7ucMYjXDs7G2-4KXz_YAVfjY5AXY=w48",
+    "developer": "Splend Apps",
+    "country": null,
+    "released": "2024.09.04",
+    "url": "https://play.google.com/store/apps/details?id=com.splendapps.checkmate&hl=ko&gl=kr",
+    "appId": "com.splendapps.checkmate",
+    "source": "kr-google-match",
+    "title": "체스 온라인 & 오프라인 게임"
+  },
+  "gal:ungodly": {
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaxDrnsxrBtTL3I8AX6VotDjjWUv4itA7m2Tv4sB8cZVj_jKxAomBmbGQjjF8nEBEYpb_FMPWUIX9hB-9I-EcZ-_vAhBmo=w48",
+    "developer": "Azra Games",
+    "country": null,
+    "released": "2026.11.05",
+    "url": "https://play.google.com/store/apps/details?id=com.azragames.ungodly&hl=ko&gl=kr",
+    "appId": "com.azragames.ungodly",
+    "source": "kr-google-match",
+    "title": "UnGodly 언갓들리"
   }
 }
