@@ -11940,7 +11940,7 @@
   "com.sniper.shoot.hide.game": {
     "released": "2025.12.02",
     "developer": "CrazyLabs LTD",
-    "country": null,
+    "country": "IL",
     "icon": "https://play-lh.googleusercontent.com/Q2tjqzvP0c8-sP4d0yWYCl0O0PEbfKI6CePsCkuiTqXKHFHsc3Zmzn48ZXL3ih-jvu55cYShHOfNzNu7gJ2IyQ=w48",
     "source": "google"
   },
@@ -11954,7 +11954,7 @@
   "6825025047": {
     "released": "2026.11.08",
     "developer": "Yigit Oguzhan Atmaca",
-    "country": null,
+    "country": "TR",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/57/7e/e2577e4f-66c9-702f-ecdb-281371e135cd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -11978,7 +11978,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/22/SE202012211856089560054409/0001008575/ko/img/original/0001008575_20261022184440.png",
     "released": "2026.12.10",
     "developer": "NEORIGIN COLTD",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "심쿵! 고양이 소녀"
   },
@@ -12048,5 +12048,19 @@
     "appId": "com.aceproject.mpbr.aos.dist",
     "source": "kr-google-match",
     "title": "9UP 프로야구: KBO 모바일 야구 매니저"
+  },
+  "com.wlxq.kr.gp": {
+    "released": "2026.12.03",
+    "developer": "DREAM CASTLE LIMITED",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/khoUX4YaLU_0N5L5z_QDBBYs5MbBBXGsfJ-00B4yIYGBs77eaHxnvpp148i0s9H3kiRGpCVfcox7uCeDQJChWg=w48",
+    "source": "google"
+  },
+  "com.candy.king.blast.smash": {
+    "released": "2026.07.27",
+    "developer": "Sunwink Games",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/TdVuSs9fzexb7hqDN2WAmcQh4Pxm-LKpg1ZhkZO7DoF_4Bu5P-ILNVHAfXectsz1tSZbpbcy6XSic4CivxKWjQ=w48",
+    "source": "google"
   }
 }

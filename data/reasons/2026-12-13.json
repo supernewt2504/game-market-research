@@ -2,8 +2,8 @@
   "431946152": {
     "verified": false,
     "category": "기타",
-    "short": "앱스토어 매출 9계단 상승 원인 기사 미확인, 업데이트 내역만 확인",
-    "summary": "이번 9계단 상승(현재 1위)을 직접 다룬 최신 한국어 기사를 찾지 못했다. 검색된 기사들은 5월 어린이날·가정의 달 특수로 구글플레이 1위에 오른 사례나 2024년 설 연휴 이후 10대 결제 증가 사례처럼 다른 시점의 기사였다. 스토어 업데이트 내역에는 버그 수정과 속도·안정성 개선만 적혀 있어 매출 상승의 직접 원인으로 보기 어렵다. 따라서 원인은 연말 방학 등 계절적 결제 수요로 추정할 수 있으나 확인되지 않은 추측이다.",
+    "short": "앱스토어 매출 9계단 상승 원인 기사 미확인, 정기 업데이트 내역 기준 추정",
+    "summary": "이번 상승 원인을 직접 설명하는 최신 한국어 기사를 찾지 못했습니다. 검색된 기사들은 과거 이용자·매출 순위 보도이거나 이번 9계단 상승 시점과 맞지 않아 근거로 쓸 수 없었습니다. 스토어 업데이트 내역에는 버그 수정과 속도·안정성 개선 같은 정기 업데이트만 나와 있어, 특정 콘텐츠나 이벤트가 상승을 이끌었다고 확정할 수 없습니다. 따라서 원인은 추정이며, 매출 이벤트나 신규 콘텐츠 여부는 추가 확인이 필요합니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/QqZj22aXblAyYDxLQw-Gg0ycW0QkKhrDnwqgERZU9BMRXZnMlgXfq-94sikG5mEpt_I0lzZxcUzfLblmQgwYzUE=w128",
     "screenshots": [
@@ -20,9 +20,18 @@
   "947258826": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "42시티배 알까기 대회 이벤트 및 스킨 추가로 매출 상승 추정",
-    "summary": "스토어 최근 업데이트 내역에는 '타격! 42시티배 알까기 대회'가 열렸고 스킨이 추가되었다는 내용이 있습니다. 검색으로 찾은 기사는 2025년 5월 이벤트 출시 소식이라 현재 6계단 상승과 직접 연결되는 최신 기사가 없어 검증되지 않았습니다. 다만 나무위키 등에는 2026년 11월 26일부터 12월 21일까지 같은 이벤트가 진행된다는 정보가 있어, 이 기간의 알까기 이벤트와 한정 아이템이 순위 상승의 원인일 가능성이 있습니다.",
-    "articles": [],
+    "short": "타격! 42시티배 알까기 대회 이벤트 및 스킨 추가로 매출 순위 상승 추정",
+    "summary": "앱스토어 업데이트 내역의 '타격! 42시티배 알까기 대회' 이벤트와 스킨 추가가 순위 상승의 유력한 계기로 보인다. 다만 찾은 기사들은 2025년 5월 29일 출시된 같은 이름의 미니게임을 다루고 있어, 이번 6계단 상승과의 직접적 인과관계는 확인되지 않았다. 커뮤니티 자료에는 2026년 11월 26일부터 12월 21일까지 같은 이벤트가 열린다는 내용이 있지만 뉴스 기사로 검증되지 않아 verified=false로 둔다. 매출 이벤트나 한정 아이템 효과가 함께 작용했을 가능성도 있으나 확인되지 않았다.",
+    "articles": [
+      {
+        "title": "마피아42, '알까기'를 품은 미니게임 업데이트 - 게임조선",
+        "url": "https://m.gamechosun.co.kr/news/view.php?no=214178"
+      },
+      {
+        "title": "팀42 '마피아42', 신규 미니게임 '알까기' 업데이트 지난 29일(목) 진행 - 루리웹",
+        "url": "https://bbs.ruliweb.com/news/read/211237"
+      }
+    ],
     "icon": "https://play-lh.googleusercontent.com/WDmskcXWZg3KGLKdTd4DOAmMCfO3fuV7J3-074To22GFvVaFVE3Nyu-RJdVTrG4hqMD7AK5oKm3-0uzhj80cWzs=w128",
     "screenshots": [
       "https://play-lh.googleusercontent.com/pcsb/AEecphZ6Ucf6AflmV0bGab0XN6eBSSdLJXqMdebIZNCYk5aWc-embuoBKuV17iaSM7qIm80-W0tqaaZnmAog5Wp5hyPBX4HD77k=w400",
@@ -37,18 +46,9 @@
   "1094591345": {
     "verified": false,
     "category": "기타",
-    "short": "스토어 내역만으론 원인 불명, 12월 이벤트 영향 추정",
-    "summary": "찾은 한국어 기사는 2026년 7월 10주년 이벤트 시기의 앱스토어 매출 급등을 다루며, 이번 12월 23위 변동과 직접 연결되는 보도는 확인되지 않았다. 제공된 스토어 최근 업데이트 내역은 버그 수정과 성능 개선 문구뿐이어서 상승 원인을 특정할 근거가 부족하다. 12월 22일부터 28일까지 Winter Holiday 이벤트와 GO Pass가 예정되어 있어 이것이 영향을 줬을 가능성이 있지만, 이는 추정이며 검증되지 않았다.",
-    "articles": [
-      {
-        "title": "나이언틱, '포켓몬 고' 양대 마켓 최상위권…10주년 효과에 매출 급증",
-        "url": "http://inews24.com/view/1984908"
-      },
-      {
-        "title": "포켓몬GO, 10주년 온-오프라인 축제 힘입어 차트 역주행",
-        "url": "https://m.news.nate.com/view/20260713n31743"
-      }
-    ],
+    "short": "원인 미확인: 12월 커뮤니티데이 등 일정은 있으나 순위 연결 기사 없음",
+    "summary": "현재 23위로 18계단 오른 원인을 뒷받침하는 최신 한국어 기사는 찾지 못했다. 검색된 한국어 기사는 2026년 9월 '포켓몬 고 페스트: 메가 피날레'와 11월 '와일드 위크' 등 이전 시기의 매출 상승을 다룬 것이다. 12월 12~13일 커뮤니티데이 등 이벤트 일정은 확인되지만 이것이 이번 순위 상승의 원인이라는 근거는 없다. 스토어 최근 업데이트 내역에는 '버그 수정 및 성능 개선'만 적혀 있어 구체적인 콘텐츠 변화도 확인되지 않는다.",
+    "articles": [],
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha52voW5L6gOvpBj6Ab_CAa_Z7rmRJ7deony0livs4LBmWbOInhTwkj69Mbsq0puv5lYWnwE-RqBuEQ3XaxSwZArJqE0kc=w128",
     "screenshots": [
       "https://play-lh.googleusercontent.com/6iwdVNFpFk2Q0KAmh-6TKX1vHjgj2fRzMVyhemqdMA8NT8SNnVPH5EQdVmx8LAA6EtGpnsW9ltobdkcooR6J=w400",
@@ -64,8 +64,8 @@
   "1105855019": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "크리스마스 익스프레스 신규 이벤트 공개 (기사 미확인, 추정)",
-    "summary": "검색으로는 Gardenscapes의 순위 상승을 직접 다룬 한국어 기사를 찾지 못했습니다. 스토어 업데이트 내역에 있는 '크리스마스 익스프레스' 이벤트 공개가 순위 상승과 시기적으로 맞물린다는 점에서 원인으로 추정할 수 있으나, 이는 근거가 확인되지 않은 추측입니다. 이벤트의 매출 효과나 순위 변동 원인은 공식 발표나 매출 분석 자료로 확인이 필요합니다.",
+    "short": "홀리데이 업데이트로 크리스마스 익스프레스 이벤트 추가(기사 미확인)",
+    "summary": "검색으로 순위 상승을 직접 설명하는 한국어 기사는 찾지 못했다. 스토어 업데이트 내역 기준으로는 11월 말 홀리데이 업데이트(10.1.0)에서 크리스마스 익스프레스 이벤트가 추가됐다. 같은 시기 시즌 패스와 특별 이벤트도 함께 진행 중인 것으로 보여, 연말 업데이트와 시즌 콘텐츠가 매출 상승에 기여했을 가능성이 있다. 다만 이는 스토어 기록에 근거한 추정이며 매출 증가의 직접 원인으로 확정할 수 없다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/C5Yp55qwwU8zJAkfO9DQTtHauJcmQgMM59HH8odxPM6KlHiqO6WY9jZsWnIN1k3pfgwo2o3e3ygiizwHSIPbY-w=w128",
     "screenshots": [
@@ -81,8 +81,8 @@
   "1195621598": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "사막 고대도시 이벤트 신규 업데이트로 매출 9계단 상승 추정",
-    "summary": "검색으로는 Homescapes 순위 상승을 다룬 최신 한국어 기사를 찾지 못했다. 스토어 최근 업데이트 내역에는 레이첼과 함께 사막의 고대 도시를 찾는 신규 이벤트와 모래 폭풍 속 탈출 요소, 패트릭과 리사의 아파트 리모델링 완료 목표가 나와 있다. 이 내용을 근거로 신규 콘텐츠와 이벤트 보상이 매출 상승에 기여했을 것으로 추정하지만, 이는 확인되지 않은 추측이다.",
+    "short": "사막 고대 도시 이벤트 등 신규 콘텐츠 업데이트로 9계단 상승 추정",
+    "summary": "Homescapes를 다룬 최신 한국어 기사는 검색되지 않아 검증된 근거가 없습니다. 스토어 업데이트 내역에 따르면 레이첼과 함께 사막의 고대 도시를 찾는 신규 이벤트와 모래 폭풍 속 유적 탈출 콘텐츠가 추가됐고, 패트릭과 리사의 아파트 리모델링 이어지는 스토리도 공개됐습니다. 이러한 콘텐츠 업데이트가 신규 이용자 유입과 매출 상승으로 이어졌을 가능성이 있으나, 이는 업데이트 내역에 근거한 추정이며 실제 순위 변동 원인으로 확인된 것은 아닙니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/98F-rCvO3NbMvijqi_bRDAt4x9y3sBbTffMFxK0iOn8W0SlFqs7BkmKE9UsqgPH07yDNj2B2IrKeoYGjvGGYcHU=w128",
     "screenshots": [
@@ -99,8 +99,8 @@
   "1229016807": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "경쟁전 개편·신규 브롤러 3종 추가로 인한 업데이트 효과 추정",
-    "summary": "업데이트 70에서는 경쟁전 시즌 초기화 방식이 완화되고 개편된 경쟁전이 도입됐으며, 신규 브롤러 루비·레이·선더 프로그와 추가 핀 슬롯, 신규 모드 등이 함께 제공됐다. 이번 조사에서 업데이트 70을 직접 다룬 한국어 기사는 찾지 못해 스토어 업데이트 내역과 슈퍼셀 공식 릴리스 노트를 근거로 판단했다. 따라서 17계단 상승의 원인은 신규 브롤러와 경쟁전 개편이 신규·복귀 유저를 끌어들였을 가능성이 높다는 추정이며, 매출 증가 수치로 확인된 사실은 아니다.",
+    "short": "경쟁전 개편·신규 브롤러 루비/레이 등 11~12월 대규모 업데이트",
+    "summary": "2026년 11월 릴리스 노트에 따르면 경쟁전이 대폭 개편되어 잠금 해제 조건이 트로피 5,000개로 상향되고 모든 랭크에 파워 레벨 11 브롤러가 필요해졌으며, 시즌 초기화 시 랭크 하락 폭은 6단계에서 2단계로 줄었습니다. 같은 업데이트에 신규 브롤러 루비와 레이, 선더 프로그, 추가 핀 슬롯과 신규 모드가 포함되었고, 브롤 패스 시즌 56·57이 이어졌습니다. 12월에는 브롤리데이 어드벤트 캘린더 이벤트(12월 1일~24일)와 시즌 57 시작이 겹치면서 유저 복귀와 신규 진입을 함께 끌어올린 것으로 보입니다. 다만 한국어 뉴스 기사는 확인하지 못했으므로 순위 상승의 직접 원인은 스토어 업데이트 내역에 근거한 추정입니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/c0hXyphuxh-gpnhSJGZV1I0IpWbq9IdEc1pautS7SmHlXNBrCff7bMqK-u63pJdfP3KJoxamG7W1dRMKr7ZzWKs=w128",
     "screenshots": [
@@ -140,8 +140,8 @@
   "1480616990": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "7.3 패치: 신규 챔피언·3대3 신모드 등 컨텐츠 공개",
-    "summary": "스토어 업데이트 내역에 따르면 7.3 패치로 흐웨이, 사일러스, 렉사이 등 신규 챔피언이 추가되고 3대3 신규 모드와 무작위 총력전 신규 증강이 도입되어 스포트라이트 이벤트가 열렸습니다. 검색으로는 이 상승 원인을 직접 다룬 최신 한국어 기사를 찾지 못해 근거가 스토어 업데이트 내역에 한정되며, 검색된 공식 패치 노트에서는 7.3g·7.3h 등 이후 밸런스 패치도 확인되어 순위 상승이 후속 패치의 영향일 가능성도 있습니다. 따라서 원인은 컨텐츠 업데이트로 추정하되 기사 기반 검증은 되지 않았습니다.",
+    "short": "7.3 패치(신규 챔피언·3대3대3대3 모드) 공개가 순위 상승 요인으로 추정",
+    "summary": "순위 상승을 직접 다룬 최신 한국어 기사는 찾지 못했습니다. 스토어 업데이트 내역에 따르면 9월부터 7.3 패치가 적용되어 신규 챔피언 흐웨이·사일러스·렉사이, 신규 모드인 3대3대3대3 난투, 커뮤니티 크리에이터 행사 '스매쉬', 신규 증강과 특별 스킨이 추가되었습니다. 이러한 대규모 콘텐츠 업데이트가 신규 유입과 매출 증가로 이어졌을 가능성이 있으나, 매출 순위와의 인과관계는 확인되지 않았습니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/7-kbcpgrCOE1mleJ9g0d61sJeoqKcQRIj4iFvJ8DjPlRIfocOWfOQsXzKWw2I5oHySVdbjR2fvzfCCz1FYQ-RQ=w128",
     "screenshots": [
@@ -158,8 +158,8 @@
   "1507872328": {
     "verified": false,
     "category": "기타",
-    "short": "원인 기사 미확인, 최근 업데이트는 버그 수정뿐",
-    "summary": "15계단 상승의 원인을 직접 설명한 최신 한국어 기사를 찾지 못했다. 스토어 최근 업데이트 내역은 버그 수정과 UI/UX 최적화뿐이라 순위 상승의 직접 원인으로 보기 어렵다. 검색된 홀덤 마스터스 관련 기사는 대회 시작 시점(2026년 3월 말)의 안내라 현재 상승과의 연관성을 확인할 수 없어 근거로 쓰지 않았다. 원인은 추정에 그치므로 매출 이벤트나 대회 연계 여부는 추가 확인이 필요하다.",
+    "short": "기사 미확인, 최근 업데이트는 버그 수정만 확인",
+    "summary": "최신 한국어 기사에서 WPL의 15계단 상승 원인을 직접 다룬 내용은 찾지 못했다. 스토어 최근 업데이트 내역은 버그 수정과 UI/UX 최적화뿐이라 순위 상승과의 연관성을 확인할 수 없다. 공식 사이트의 2026년 4월 토너먼트 상금 상향 및 신규 토너먼트 추가 공지는 확인되지만 현재 상승 시점과의 직접 연결은 입증되지 않아 원인은 미확정이다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/QQVS3cmt_fMF91ecz8fHExUP_VJUty-9dCmA7sOZQR3086-4nD-2ANOA2cOkFeiHt5eFW55CZJGpiaO_BahNZA=w128",
     "screenshots": [
@@ -172,42 +172,11 @@
     "storeUrl": "https://play.google.com/store/apps/details?id=com.zempot.wplpoker&hl=ko&gl=kr",
     "recentChanges": "■ 업데이트 내용<br><br>버그 수정<br>- 기타 버그 수정 및 UI/UX 최적화가 적용되었습니다.<br>"
   },
-  "com.netmarble.thered": {
-    "verified": false,
-    "category": "기타",
-    "short": "출시 초반 매출 1위 기사 확인, 현재 12계단 상승 원인은 미확인",
-    "summary": "검색된 기사는 2025년 8~9월 출시 직후의 매출 1위(구글·애플 양대 마켓, 국내 모바일 매출 1위) 보도와 출시 기념 보상, 과도한 광고 집행을 다룹니다. 현재 기준 12계단 상승의 직접적 원인(업데이트, 이벤트, 콜라보 등)을 설명하는 최신 기사는 찾지 못했습니다. 따라서 이번 상승 원인은 확인되지 않았으며, 스토어 업데이트 내역(recentChanges)을 확보해 검증할 필요가 있습니다.",
-    "articles": [
-      {
-        "title": "넷마블 '뱀피르', 구글과 애플 매출 순위 동시 1위 달성 - 게임뷰",
-        "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=51461"
-      },
-      {
-        "title": "\"광고 3배 쏟아부은 '뱀피르', 8년 장수 '리니지M' 꺾고 1위 등 - 게임와이(GameY)",
-        "url": "http://www.gamey.kr/news/articleView.html?idxno=3014567"
-      },
-      {
-        "title": "넷마블 '뱀피르', 매출 1위-하반기 우수게임 수상 '겹경사' - Daily e-sports",
-        "url": "https://www.dailygame.co.kr/view.php?ud=20251014121628716021ad998911_26"
-      }
-    ],
-    "icon": "https://play-lh.googleusercontent.com/O3AtBJqCPmOHow-d2tskDjwXGWpYpgz2bPEJC5s-FQ1BzmtxnFTQ4h6OTTJ74pyih8KBs78UsTk7w6PAHkbt=w128",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/5s7BW0ysrij6d-maqChBiC7G3ZV8d9d5juJJv0Xpew4KH01Ok4B2oIjBbX6nXasZXq6DTelDxRyWe1uqnAuHfAE=w400",
-      "https://play-lh.googleusercontent.com/qYONTJDy1c-xNaQ_yuHJ_GIbCrY7EyzfMzY-7dsiPXh-ce0XyxvV_xvtyCJJ73BfhS_ZZfmWysz33C_l3b43=w400",
-      "https://play-lh.googleusercontent.com/ZP-qzRN5wxfZp8XkkGMqdwX8j6XE-pmoqe2AWE2kNrAihYkubLyrDDG2iQPtQrdPEpkYIVvlOmGbeH3tmELatw=w400",
-      "https://play-lh.googleusercontent.com/K6imnHkw9gEvJgiJ3sE62MVRzCjGoMVxsaJaCWlKlr7WQk8hYPp3xTfCmehdpCM2oIBYSXYizfb3nb9_wDKu=w400"
-    ],
-    "video": "https://www.youtube.com/embed/NfKr3S9_4VM?vq=large&rel=0&autohide=1&showinfo=0",
-    "videoImage": "https://play-lh.googleusercontent.com/ccZGldfpvRMEzwRPeWvQghBhOK0GsCLO8uIuZvst1ZyB5SSw5-6j1IJNslzczrUt7R7UdZVXh5R4c7D9d4rU=w480",
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.netmarble.thered&hl=ko&gl=kr",
-    "recentChanges": ""
-  },
   "6475757306": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "신규 레벨·캐릭터·기능 업데이트 추정, 기사 미확인 (9계단 상승)",
-    "summary": "현재 상승 원인을 직접 다룬 최신 한국어 기사는 찾지 못했다. 제공된 스토어 업데이트 내역에는 새 레벨, 새 디즈니 캐릭터 잠금 해제, 새 디즈니 기능, 성능 개선이 반복 기재되어 있어 이 업데이트가 상승의 계기였을 가능성이 있다. 다만 상승 시점과 업데이트 시점의 직접 연결은 확인되지 않았으며, 검색된 2025년 기사들은 출시 초기 매출이나 광고 성과를 다룬 것이라 현재 9계단 상승과 무관하다.",
+    "short": "신규 레벨·디즈니 캐릭터·기능 추가 업데이트로 매출 순위 9계단 상승",
+    "summary": "이번 조사에서 순위 상승을 직접 다룬 최신 한국어 기사는 찾지 못했다. 검색된 기사는 2025년 신작 매출 순위 정리 등이며 이번 상승 원인을 설명하지 않는다. 따라서 스토어 최근 업데이트 내역을 근거로 판단하면, 새로운 레벨 추가, 디즈니 캐릭터 잠금 해제, 신규 디즈니 기능 추가 및 성능 개선이 매출 순위 상승의 원인으로 보인다. 다만 이는 추정이므로 verified는 false로 둔다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbNV5_ZF9nailam7SYYvy6MLRv7YMhWGnDcTlAWaO9bBcwx1qylw7toEt7mUhpQrNKuYjcaNp3uyU7WUOiCSZYJdgHyjHvh=w128",
     "screenshots": [
@@ -223,8 +192,8 @@
   "com.kingsgroup.sos": {
     "verified": false,
     "category": "기타",
-    "short": "원인 미확인: 최신 기사 없음, 최적화·수정 업데이트만 확인됨",
-    "summary": "최근 한국어 기사에서는 이번 7계단 상승의 직접 원인을 확인하지 못했습니다. 검색된 기사는 2020~2021년 출시 및 초기 매출 순위 보도라 현재 상승과 연결할 수 없습니다. 제공된 최근 스토어 업데이트는 '최적화&수정'뿐이라 순위 상승을 설명하는 근거로 보기 어렵고, 신규 이벤트나 콜라보 등 실제 원인은 추가 확인이 필요합니다.",
+    "short": "최신 상승 원인 기사 미확인, 스토어 업데이트는 최적화·수정뿐",
+    "summary": "최근 상승 원인을 다룬 한국어 기사를 찾지 못했습니다. 검색된 기사는 2020~2021년 출시 초기와 순위 기록에 관한 것이라 현재 42위 상승을 설명하지 못합니다. 제공된 스토어 업데이트 내역은 일부 문제 수정과 최적화뿐이므로 매출 상승의 직접 원인으로 보기 어렵습니다. 공식 사이트에 이벤트 관련 내용이 있으나 날짜가 확인되지 않아 근거로 채택하지 않았습니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/v4gBYHQkkjokISNaGIogV1PyR6vFJr-dFvoybqbtW5g4Zwk9l2mRHOL0rSwbigyVIIFe3FDuiqtESq4SJAeMNg=w128",
     "screenshots": [
@@ -272,34 +241,37 @@
     "storeUrl": "https://play.google.com/store/apps/details?id=com.tomato.and.ssbhckr&hl=ko&gl=kr",
     "recentChanges": " 그랜드 오픈!<br>백화점 경영자가 되어 나만의 꿈의 쇼핑몰을 만들어보세요! <br>지금 바로 시작하고, 나만의 스타일로 펼쳐가는 특별한 경영의 세계를 만나보세요!"
   },
-  "com.stove.epic7.google": {
-    "verified": false,
-    "category": "컨텐츠 업데이트",
-    "short": "12/10 Ver.8.8 업데이트(신속성 에테르·프시케 픽업) 직후 상승으로 추정",
-    "summary": "12월 10일 Ver.8.8 업데이트로 에피소드 6 Part2 '재의 묵시', 8년 만의 신규 속성 '에테르', 프시케 픽업이 공개되었고 같은 날 파운드리 서버 월드 아레나도 열린다. 다만 찾은 기사들은 업데이트 내용만 다루며 구글 매출 순위가 6계단 오른 원인을 직접 설명하지 않아 순위 상승과의 인과관계는 확인되지 않았다. 따라서 이 판단은 업데이트 일정을 근거로 한 추정이며, 개발사는 기사상 슈퍼크리에이티브(개발)·스마일게이트 메가포트(서비스)로 표기되어 있다.",
+  "com.iyagames.flotshelter": {
+    "verified": true,
+    "category": "신규 오픈",
+    "short": "9월 1일 정식 출시 및 210회 무료 뽑기 등 출시 혜택",
+    "summary": "이월드게임이 9월 1일 해상 생존 시뮬레이션 게임을 정식 출시하면서 순위 상승이 시작된 것으로 보입니다. 출시 기념으로 로그인만 해도 받는 210회 무료 뽑기와 배우 박지환 전용 쿠폰이 함께 제공됐고, 사전예약 목표 달성 보상도 더해졌습니다. 공식 모델 박지환이 출연한 광고 영상과 창작 공모전 '표류자의 해상 파티'가 출시 홍보를 뒷받침했습니다. 다만 출시 직후 매출 상승을 직접 집계한 자료는 찾지 못해, 순위 변화의 원인은 출시 이벤트가 중심이라는 정황 근거에 가깝습니다.",
     "articles": [
       {
-        "title": "8년 만에 신규 속성 '에테르' 추가, 에픽세븐 12월 업데이트 공개 (인벤)",
-        "url": "https://www.inven.co.kr/webzine/news/?news=324103"
+        "title": "'아쿠아랜드: 크레이지 서바이벌' 정식 출시",
+        "url": "https://www.inven.co.kr/webzine/news/?news=320270"
+      },
+      {
+        "title": "'아쿠아랜드: 크레이지 서바이벌' 정식 서비스 시작…기념 이벤트 전개",
+        "url": "https://www.xportsnews.com/article/2190837"
       }
     ],
-    "icon": "https://play-lh.googleusercontent.com/wL6DsSkRWI0TxT2ikzBXGvpp1w1L1IXqV5LlUUhhuVS3angPMPksWTzlDmwrcuX3Pd7Ei63kvv55Q5JyvM9_GME=w128",
+    "icon": "https://play-lh.googleusercontent.com/eDxdGytER34b52oX4FB5m5AyCdQLjJEy9mzmI2lHfKs_a90-8TvK3TSKvafp1uetKZliECkGXPRTEOAeTGYDWg=w128",
     "screenshots": [
-      "https://play-lh.googleusercontent.com/pcsb/AEecphYUQnzS_4Yjei7Ox9QJIgoDMzEiyMWLRDTsxz-R5RJSDgdHEU5d7-oY9NmISEYJZNHbrG18dpVwXX-hc-AA5uZYWt0wkws=w400",
-      "https://play-lh.googleusercontent.com/pcsb/AEecphaGrUkWVqJZLOpcJRSpUTbtkU3qbau3Uovhrf2dDGl34LqcCjpGa_s9bsdgcioyoe9br5g2qIhrEndrKH5gCKISf1QNiBf0=w400",
-      "https://play-lh.googleusercontent.com/pcsb/AEecphb4OV6Hk9tH-RUrOqUxVDV_sR9E63vXzdVRpcqkW9H_8j8uXYsrbbjspZI-TuAc0dqWiBqPgpEZzhtC7jJzN5eDz8muOb8=w400",
-      "https://play-lh.googleusercontent.com/pcsb/AEecphYdela_hTKUM358r3EAAs0meCwk9lwCj3-mw-UTyyICXg6_0KBimRfSLDx0cLl-f7LmPmJ1bWvN-s0UtNOZj7jYrvOeINk=w400"
+      "https://play-lh.googleusercontent.com/3mFWfU5tX3KTOB9p4trHIQL-StxzRgiMxpzZ9F0p4I9jNkkTFiDNeaVutmgZkpnEDZAmRFKe5H15n9j0n1Zx_iI=w400",
+      "https://play-lh.googleusercontent.com/mtfRc9jIo3vSDuUtP7hf2hmTQhXA82LDNmK6X6IxEzbayIeMyYSpcGIPLFlSI0_oQ02A1da-Hf6RJ6VVB3B9=w400",
+      "https://play-lh.googleusercontent.com/GyygEMwFlHDyZA3xqQ0YzkjCYVKNOvcyX0P0z7YL4-HOr_926gGkr-iwKNEDrRDG2OYFPPjOZdpceciTNbUB_IA=w400",
+      "https://play-lh.googleusercontent.com/9C-aIAfB63nsG4rDEXlMF558tzE2Cq4UqFs348diwVlCXRks90PvRq55FkJ1ZnZA8Q9zVq25Zxk2CsdAJU9e=w400"
     ],
-    "video": "https://www.youtube.com/embed/JtYGMUWkZi4?vq=large&rel=0&autohide=1&showinfo=0",
-    "videoImage": "https://play-lh.googleusercontent.com/ig-5QRYQcIJcnO5U73POiKpmYWuP-OvPqURduxDSwPGX_oSrNqvK6OyUh3Af6ofz8r7KTNLpioQLudBfFEk7VA=w480",
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.stove.epic7.google&hl=ko&gl=kr",
+    "video": null,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.iyagames.flotshelter&hl=ko&gl=kr",
     "recentChanges": ""
   },
   "6443575749": {
     "verified": false,
     "category": "기타",
-    "short": "버그 수정 위주 업데이트, 5계단 상승 직접 원인 기사 미확인",
-    "summary": "검색된 한국어 기사 중 이번 App Store 매출 5계단 상승의 직접 원인을 다룬 기사는 찾지 못했다. 기사들은 2024~2026년 국내 매출 순위 1위나 2위 기록 등 일반적인 흥행 흐름을 다룰 뿐 특정 시점의 순위 변동 원인은 설명하지 않는다. 스토어 최근 업데이트 내역은 여러 버그를 수정해 안정성을 강화했다는 최적화·조정 패치뿐이어서, 이를 근거로 콘텐츠나 이벤트 상승을 단정할 수 없다. 따라서 상승 원인은 추정 수준이며 확인된 원인으로 보기 어렵다.",
+    "short": "스토어 업데이트는 버그 수정뿐, 상승 원인 기사 미확인",
+    "summary": "최근 스토어 업데이트 내역은 버그 수정으로 안정성을 높였다는 내용뿐이라 순위 상승을 직접 설명하지 못합니다. 검색으로 찾은 기사 중에는 2026년 8월 기준 WOS가 양대 마켓 매출 1위였다는 보도가 있었지만, 현재 5계단 상승의 원인을 설명하는 자료는 확인되지 않았습니다. 따라서 원인은 확정하지 않고 '기타'로 분류합니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/tNMaMiJ4wTQy_TeZSWHdSlP5qH0PGig9g9sDJu2QFvCHdnrbo2u17pX55W4i6KITo56v_ZyICkqLgA2svH9ycQ=w128",
     "screenshots": [
@@ -353,8 +325,8 @@
   "6618142292": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "신규 요리·지역 추가 업데이트로 순위 상승 추정(기사 미확인)",
-    "summary": "순위 상승 원인을 다룬 최신 한국어 기사는 찾지 못했습니다. 제공된 스토어 업데이트 내역에는 신규 요리, 신규 지역 추가, 문제 수정이 포함되어 있어 콘텐츠 업데이트가 상승 배경일 가능성이 있습니다. 다만 이는 추정이며, 매출 이벤트나 외부 프로모션 여부는 확인되지 않았습니다.",
+    "short": "신규 요리·지역 추가 업데이트로 매출 순위 5계단 상승(추정)",
+    "summary": "검색으로 순위 상승 원인을 직접 설명하는 최신 한국어 기사는 찾지 못했습니다. 확인된 자료는 공략·쿠폰 페이지와 순위 집계 페이지뿐이며, 순위 변동 사유를 다루지 않습니다. 따라서 제공된 스토어 업데이트 내역(신규 요리, 신규 지역 추가, 문제 수정)을 근거로 한 추정이며, 매출 이벤트나 외부 프로모션 여부는 확인되지 않았습니다. 최근 업데이트 이후 신규 콘텐츠가 유입을 늘렸을 가능성이 있다고 보지만 검증되지 않은 판단입니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/DxEYTS_nNDbesjgAGulDTgl8V2cV42UUmeOGPei2c95XRW7GY_XgihSsaPF7rnRua18Egkd1-siIgbkVjq73Hg=w128",
     "screenshots": [
