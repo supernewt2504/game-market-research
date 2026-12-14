@@ -12062,5 +12062,35 @@
     "country": null,
     "icon": "https://play-lh.googleusercontent.com/TdVuSs9fzexb7hqDN2WAmcQh4Pxm-LKpg1ZhkZO7DoF_4Bu5P-ILNVHAfXectsz1tSZbpbcy6XSic4CivxKWjQ=w48",
     "source": "google"
+  },
+  "com.combo.knockout": {
+    "released": "2026.06.30",
+    "developer": "Combo Game",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/znXwhixoLeAfAyQe3-jisa-72IsfkP1UG0wTDZrGadNHWPlsoXjOj8ZP_5J5tHUMQPAu5Tg0ZB7qVZ1ZsBycLw=w48",
+    "source": "google"
+  },
+  "com.tfgco.apps.coloring.free.color.by.number": {
+    "released": "2018.01.04",
+    "developer": "Wildlife Studios",
+    "country": "BR",
+    "icon": "https://play-lh.googleusercontent.com/LEpaZUt5zwmzZnIy5PG8x_-pygwO-B8g2E7EYIcQBs9bkVoLVRyCDuts_VVy-BxiULLL-6BPn5pOgZ_9RWE7=w48",
+    "source": "google"
+  },
+  "one:섹스타닷넷더무비이제는689": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/05/SE202307251506337130062051/0001006409/ko/img/original/0001006409_20260605204405.png",
+    "released": "2026.08.28",
+    "developer": "adultfactory19",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "섹스타닷넷 더 무비 : 이제는 689"
+  },
+  "one:꼬마도사레이드요괴보스액션": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/12/SE202610221416034980071207/0001014879/ko/img/original/0001014879_20261212011148478.png",
+    "released": "2026.12.11",
+    "developer": "StocKi",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "꼬마 도사 레이드 - 요괴 보스 액션"
   }
 }
