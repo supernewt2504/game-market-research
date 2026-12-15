@@ -713,6 +713,13 @@
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/6f/89/f26f8907-8ad5-6a22-8ebc-4061737734c7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
+  "1591587100": {
+    "released": "2021.11.09",
+    "developer": "Voodoo",
+    "country": "FR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/93/9f/89939f20-dfba-046d-080a-35514058a554/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
   "1598881852": {
     "released": "2022.05.20",
     "developer": "Nuverse",
@@ -12092,5 +12099,71 @@
     "country": null,
     "source": "kr-onestore",
     "title": "꼬마 도사 레이드 - 요괴 보스 액션"
+  },
+  "com.chopchop.greatSwordRPG": {
+    "released": "2026.09.05",
+    "developer": "ChopChopGames",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/A16ZO6TJwy8LW79PJC5pg_ln2Tu9E_tSMiFa3N18z_snlvQBqzqlS6HgaI4kE0YUd3GTqIbe-OoZ0_gjgSz6t7I=w48",
+    "source": "google"
+  },
+  "6751537447": {
+    "released": "2025.08.30",
+    "developer": "Superboost Soft Limited",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/f9/43/22f94303-8512-9b21-b587-3f21bc25d91d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6504279468": {
+    "released": "2024.09.13",
+    "developer": "Guru Smart Holding Limited",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/13/39/c5133996-6125-52ea-06fe-8fc3b6e0efb5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6504122823": {
+    "released": "2024.06.11",
+    "developer": "Voodoo",
+    "country": "FR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/f0/4a/0bf04ad8-d22f-99b8-e613-0c1bb50fec39/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6840861932": {
+    "released": "2026.12.08",
+    "developer": "POPZLE Inc.",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/e8/b9/eae8b9b9-7a46-74f6-a978-38175bb3ac88/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6823053979": {
+    "released": "2026.11.08",
+    "developer": "Mobigames INC.",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/e1/d0/32e1d060-40ff-8ff6-7792-2010dac007d8/AppBranding-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:서리와불kingofavalon": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202208/10/SE202108261510110180056618/0000711627/ko/img/original/0000711627_DP000101_20220810123448.png",
+    "released": "2017.02.23",
+    "developer": "FunPlus International AG",
+    "country": "CN",
+    "source": "kr-onestore",
+    "title": "서리와 불 : King of Avalon"
+  },
+  "one:다함께돔황챠": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202612/02/SE202607231140199900069690/0001014015/ko/img/original/0001014015_20261202113043.jpg",
+    "released": "2026.12.14",
+    "developer": "MainQuest",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "다함께 돔황챠"
+  },
+  "gal:monopolygo": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202306/02/SE201602140238062270008713/0000769602/ko/img/original/0000769602_DP000101_20230602181139.png",
+    "released": "2023.07.25",
+    "developer": "Scopely Inc",
+    "country": "US",
+    "source": "kr-onestore",
+    "title": "MONOPOLY GO!"
   }
 }

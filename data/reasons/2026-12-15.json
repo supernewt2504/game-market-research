@@ -1,0 +1,349 @@
+{
+  "1117270703": {
+    "verified": false,
+    "category": "컨텐츠 업데이트",
+    "short": "커뮤니티 기능·퍼스트 피치 모드 추가로 순위 상승 추정",
+    "summary": "스토어 업데이트 내역에 따르면 유저 간 교류를 위한 '커뮤니티' 기능과 세계 각국 국가대표와 대전하는 '퍼스트 피치' 모드가 추가되었고, 중계 언어와 축구 라이선스 등 데이터도 갱신되었습니다. 검색으로는 한국어 기사를 찾지 못했으며, 일본어 매체에서 6.2.0 업데이트의 커뮤니티 기능이 상위권 유지 요인으로 언급된 자료만 확인되어 순위 상승 원인은 확정하지 못했습니다. 따라서 27계단 상승의 직접 원인은 추정이며, 해당 기간의 한국 앱스토어 매출 기사로 재검증이 필요합니다.",
+    "articles": [],
+    "icon": "https://play-lh.googleusercontent.com/jn-jaGEFUPiu0dBP9O6PjiRk-BCwFFLm0RdeOjLH-qLYjhHJlzNBMgl3Sah24htajj67_fdve-DzGsqmMUx1tqQ=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/CfFU4pqBrg8fQRMF6uXwiHY_xSFkT3O-BKkiOITrEQ6XxOe0RDg3O9o3H4d9RT7z4ZEU2C3mv3GUU6wTMGNVB_0=w400",
+      "https://play-lh.googleusercontent.com/BkLwbQbxSUnf_s3uAI3aNk15hauWxNNLDYIuETSHCoiOrLXyJfq0MI3E8lwyhptP0KKA_e_3If5c6Vc4m6-0Qg=w400",
+      "https://play-lh.googleusercontent.com/lzCZ46EO5QUP3KjILZeUn6cfD9f9bwgIdpeirBD89EEwvwPTXhFYtkgEPSvSM1X13eqO5bGwQsi6qpGb3KBObEk=w400",
+      "https://play-lh.googleusercontent.com/dqNo612VALs4EhaUDTIeSOyJtSIFgujOAHpbmKJ9HBWlgCZ0z1deaMVdIMBWJWz1lAce0B-fokJeWcKxomUz=w400"
+    ],
+    "video": "https://www.youtube.com/embed/Zq_kk5ycl2Q?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/icYdbHP_gF_rgr9UjrpXy5faLDH1Apqozq-EuTbBp7MRRloCw_9Gg7mz--0vWBjYJNGr1xP6PIxFfc8m8_cx7QI=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=jp.konami.pesam&hl=ko&gl=kr",
+    "recentChanges": "■사양/기능 추가 및 변경<br>・ 유저끼리 다양한 방식으로 교류할 수 있는 새로운 기능 &#39;커뮤니티&#39;를 추가했습니다.<br>・세계 각국의 국가대표 팀과 대전하여 보상을 획득할 수 있는 새로운 모드 &#39;퍼스트 피치&#39;를 추가했습니다.<br>・ 커스텀 대회의 규정 설정에 &#39;선수 카드 타입&#39;을 추가했습니다.<br>・커스텀 대회에서 대회 이름을 설정할 수 있게 되었습니다.<br>・ 플레이 설정에 &#39;컨트롤러 조작&#39;을 추가하여 컨트롤러 사용 시 커맨드 설정을 변경할 수 있게 되었습니다.<br>・ 경기장 안내 방송에 영어 외 일부 언어를 추가했습니다.<br>・ 표시 언어에 힌디어와 말레이어를 추가했습니다.<br><br>■데이터 업데이트<br>・중계 언어에 태국어를 추가했습니다.<br>・축구 라이선스를 업데이트했습니다.<br>・게임 내 각종 데이터를 업데이트했습니다.<br><br>그 외의 각종 오류를 수정했습니다.<br>상세 정보는 게임의 뉴스에서 확인하십시오."
+  },
+  "1128255542": {
+    "verified": true,
+    "category": "컨텐츠 업데이트",
+    "short": "12/2 'UNBREAKABLE' 대규모 업데이트(기사·마법사 리부트)가 매출 반등 견인",
+    "summary": "12월 2일 적용된 대규모 업데이트 'UNBREAKABLE'의 기사·마법사 클래스 리부트, 연금술 통합, 신규 성장 시스템 '연성'이 매출 반등의 핵심 요인으로 꼽힌다. 업데이트 직전 매출 7위였던 리니지M은 3일 구글 플레이 1위에 올랐고, 앱스토어에서도 1위를 되찾았다. 다만 제공된 차트 기준 현재 35위는 기사 시점의 1위 기록과 다른 집계 시점으로 보이며, 12월 16일 마스터 던전 '에오딘의 알현실' 오픈도 추가 상승 요인으로 예고되어 있다.",
+    "articles": [
+      {
+        "title": "엔씨 리니지M, 182일 만에 매출 1위 귀환... 비결은?",
+        "url": "https://www.gameple.co.kr/news/articleView.html?idxno=217145"
+      },
+      {
+        "title": "정상 탈환한 엔씨 '리니지M', 카카오게임즈 '도깨비의 세계' 재탈환 노려",
+        "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63015"
+      },
+      {
+        "title": "[월요게임순위] 리니지M, 국내 구글 매출 1위 복귀",
+        "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321703"
+      }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/MzMjZDpV2qLj34eMjWXBNSyOaSINWvqjWuzF7W0LiazKbWbqae230F0BwkATJl4eQd1a6S1Lp1SLeRn6tRUt=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbr-Ihaol6hxezyAg5Ksy8JVzMo07r4OifpF5wpTagK6T66KuGCsG3F_9TGTFyyXRxXk3B6dBCcIIRMnMhklyufMvXNxk49=w400",
+      "https://play-lh.googleusercontent.com/y1SI3XFzYtd6_kex8xg-ir3JDGmY9TsG7eHeiZZPo8QbvOxtrqUTK9n6FTwvVHIvWXY-mMBOxBu5tcVCl5Dz=w400",
+      "https://play-lh.googleusercontent.com/cPoS-FUnPP4TrSXdTsY-LqT23ZiEY_GUGzhMaqIbJYNbGfQM_92S_QWQNiWwmLVlz_shS6Ro-igFac65Uhg_=w400",
+      "https://play-lh.googleusercontent.com/XZF4pNE5ouJO8dxDAK6hN8PY0qy-wP5m8fpFeAbIeWTllIyPdKamRyrQeu9VIqc91Pi48IYuPXFh_q75wg1lYAg=w400"
+    ],
+    "video": null,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.ncsoft.lineagem&hl=ko&gl=kr",
+    "recentChanges": ""
+  },
+  "com.elementagames.silverpalace.google": {
+    "verified": true,
+    "category": "신규 오픈",
+    "short": "12월 14일 글로벌 동시 출시로 매출 차트 신규 진입",
+    "summary": "엘리멘타가 서비스하는 오픈월드 추리 액션 RPG '실버 팰리스'가 12월 14일 안드로이드, iOS, PC, PS5에 동시 정식 출시되면서 모바일 매출 차트에 신규로 올라왔다. 출시 기념으로 신규 유저 대상 뽑기 보상과 출석 보상이 제공되어 초반 결제 유입을 끌어냈고, 출시 전 사전예약자 수가 크게 늘어 관심도 높았던 것으로 보인다. 다만 사전예약자 수는 기사마다 3,500만 명과 2,500만 건으로 다르게 보도되어 확정 수치로 보기는 어렵다.",
+    "articles": [
+      {
+        "title": "실버 팰리스, 14일 글로벌 출시…추리와 액션 결합",
+        "url": "https://news.jkn.co.kr/post/1157070"
+      },
+      {
+        "title": "3,500만 명이 기다린 은빛 미스터리 '실버 팰리스' 출시",
+        "url": "https://www.gamemeca.com/en/view.php?gid=1785523"
+      },
+      {
+        "title": "추리와 액션 통합 도전하는 ‘실버 팰리스’, 어떤 게임일까",
+        "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63067"
+      }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/MtgEUppacG78tdQOmd8BfkKCNmK0XsMjO1BNU-cD4hfbbBU1vnfK0Iqieblr8n6eHoG4Ipmls4pUrL1_rQFxYw=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYsEj-sa4d6mZe_Pz_PKxthP7HDI2TxYprSg2GIowjlJlIL6-LUfOsCFYzsXhAILk2QDnaMqNus2MiHPFxv3F1PEcw7Rto=w400",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZSUzyTyAXPENoY425D0PfYuHEE4MNlelD1m0RJD6Mf5iShufyZ6w7rOs41ooSys6OdO8SMAYkO9IkZhXOn5b1TgWMyP7k=w400",
+      "https://play-lh.googleusercontent.com/pcsb/AEecpha84Msb-r_WZjCLRFz2W4E7l2cy2WnP6dcsviJU3QdUQvMR2iDGx7wXPTcro4MgOGo5npWxTfisYrfvxvAbs2gYrrm3EnY6=w400",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYuFo_l8D66rNewRNcUzP2h7_x0dHP2xukDhR6At4bQyLREoSV-z6_pP1_2r2BVQzQvuNX6sGinaH1-q583GLZU8tdAv3g=w400"
+    ],
+    "video": null,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.elementagames.silverpalace.google&hl=ko&gl=kr",
+    "recentChanges": "바야흐로 탐정의 황금시대다."
+  },
+  "6758292278": {
+    "verified": true,
+    "category": "신규 오픈",
+    "short": "12/14 글로벌 동시 출시 및 사전예약 2,500만 명 기반 신규 진입",
+    "summary": "엘리멘타가 글로벌 서비스하는 오픈월드 추리 액션 RPG로, 12월 14일 PC·PS5·iOS·안드로이드에 동시 출시되어 앱스토어 매출 차트에 처음 올라온 것이 신규 진입의 직접적 계기입니다. 출시 전 사전예약이 2,500만 명을 넘었다는 점이 관심을 모은 근거로 소개되었고, 출시 직후 잿더미 신데렐라 버전과 출석·출시 보상 이벤트가 함께 열렸습니다. 다만 참고한 기사들은 매출 순위 자체를 직접 다루지는 않아, 순위 상승의 구체적 수치 원인은 기사로 확인되지 않았습니다.",
+    "articles": [
+      {
+        "title": "[기획] 사전예약 2500만...AGF 기대작 1위 '실버 팰리스'",
+        "url": "http://www.gamey.kr/news/articleView.html?idxno=3020145"
+      },
+      {
+        "title": "첫 뽑기는 신데렐라, 3주 뒤 붉은 장미...'실버 팰리스' 일정표",
+        "url": "https://www.gamey.kr/news/articleView.html?idxno=3020358"
+      },
+      {
+        "title": "실버 팰리스, 14일 글로벌 출시…추리와 액션 결합",
+        "url": "https://news.jkn.co.kr/post/1157070"
+      },
+      {
+        "title": "추리와 액션 통합 도전하는 ‘실버 팰리스’, 어떤 게임일까",
+        "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63067"
+      }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/MtgEUppacG78tdQOmd8BfkKCNmK0XsMjO1BNU-cD4hfbbBU1vnfK0Iqieblr8n6eHoG4Ipmls4pUrL1_rQFxYw=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYsEj-sa4d6mZe_Pz_PKxthP7HDI2TxYprSg2GIowjlJlIL6-LUfOsCFYzsXhAILk2QDnaMqNus2MiHPFxv3F1PEcw7Rto=w400",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZSUzyTyAXPENoY425D0PfYuHEE4MNlelD1m0RJD6Mf5iShufyZ6w7rOs41ooSys6OdO8SMAYkO9IkZhXOn5b1TgWMyP7k=w400",
+      "https://play-lh.googleusercontent.com/pcsb/AEecpha84Msb-r_WZjCLRFz2W4E7l2cy2WnP6dcsviJU3QdUQvMR2iDGx7wXPTcro4MgOGo5npWxTfisYrfvxvAbs2gYrrm3EnY6=w400",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYuFo_l8D66rNewRNcUzP2h7_x0dHP2xukDhR6At4bQyLREoSV-z6_pP1_2r2BVQzQvuNX6sGinaH1-q583GLZU8tdAv3g=w400"
+    ],
+    "video": null,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.elementagames.silverpalace.google&hl=ko&gl=kr",
+    "recentChanges": "바야흐로 탐정의 황금시대다."
+  },
+  "com.kakaogames.umamusume": {
+    "verified": true,
+    "category": "컨텐츠 업데이트",
+    "short": "4.5주년 캠페인 1·2탄, 신규 육성 캐릭터·무료 픽업·재화 지급 효과",
+    "summary": "카카오게임즈는 12월 3일 4.5주년 캠페인 1탄을 시작해 로그인 보너스, 매일 1회 무료 픽업, 육성 TP 반감과 보상 2배 등을 제공했다. 이어 12월 13일부터 2탄을 진행하며 신규 3성 육성 캐릭터와 SSR 서포트 카드 2종을 추가하고, 최대 100회 무료 픽업과 쥬얼 최대 6,000개를 지급한다. 여기에 우마튜브 구독자 1억 명 챌린지 이벤트가 더해져 최근 순위 상승은 이런 주년 콘텐츠 업데이트가 신규·복귀 이용자의 육성과 뽑기 참여를 끌어올린 결과로 보인다.",
+    "articles": [
+      {
+        "title": "우마무스메 프리티 더비, 4.5주년 캠페인 시작",
+        "url": "https://www.inven.co.kr/webzine/news/?news=324162"
+      },
+      {
+        "title": "우마무스메, 13일 4.5주년 캠페인 2탄 시작",
+        "url": "https://www.inven.co.kr/webzine/news/?news=324509"
+      },
+      {
+        "title": "스틸 인 러브부터 픽업 이벤트까지…'우마무스메', 4.5주년 기념 선물 푼다",
+        "url": "https://m.news.nate.com/view/20261211n30091"
+      },
+      {
+        "title": "카카오게임즈 '우마무스메 프리티 더비', 4.5주년 기념 캠페인 시작",
+        "url": "https://zdnet.co.kr/view/?no=20261203175948"
+      }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZE6hNH3OkdUZPQrlS0ALxePp2HlLcU6is-bJ8tO1Ch5lFADSwJinE2nZByYG0Mo7CTjYs3U0_f6lYDJf0-OEXPYu1OLWsP=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/hFJwAkU3-rqeQ5lwhBMoXNmO2E09uk884wkr-gJjXkvm0yOwjzdLGsqHh-bpMWsB4TLInEfInFktfrf03Aid-Q=w400",
+      "https://play-lh.googleusercontent.com/NcPIPZeRHn4TDlCBb_RMe6wEF9yoNrU6XQwC99l7OdjIDlePzhWRtB0PvzWkjFkRQ28mOJ4deeSvMgTTL7SieQ=w400",
+      "https://play-lh.googleusercontent.com/RExdntIVmpaJX1P9mJ3X7ZsPJJFQkJnYFPYXD510Lt_wfK9rUlP9w2hU9E1exUrkTq_mnoZWv9sne0xnLRZtI3k=w400",
+      "https://play-lh.googleusercontent.com/7UjrUa9t4vXI25Mc6pQ1m7dxLhaC0hamM6y9NV8BF8P2QVFkYKQ93D5rfLnME4ffwe7f2L-8E4OgOyULSz9-Ug=w400"
+    ],
+    "video": null,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.kakaogames.umamusume&hl=ko&gl=kr",
+    "recentChanges": "4.5주년 업데이트"
+  },
+  "com.miHoYo.GenshinImpact": {
+    "verified": true,
+    "category": "컨텐츠 업데이트",
+    "short": "7.2 버전 「종말의 서막」(11/4) 신규 캐릭터·지역·마신 임무 효과",
+    "summary": "호요버스는 원신 7.2 버전 '종말의 서막'을 11월 4일에 업데이트한다고 발표했으며, 티바트 전역에 '땅 신성화' 현상이 발생하는 신규 마신 임무가 전개된다. 이번 버전에는 신규 캐릭터 미탸·발레리, 스네즈나야의 신 키테시성·날개 마루 지역 개방이 포함되어 있다. 검색된 기사들은 업데이트 내용을 다루며 매출 순위와의 직접적인 인과를 명시하지는 않으므로, 50위권 진입·21계단 상승은 이 업데이트 효과로 추정되는 수준으로 보는 것이 적절하다.",
+    "articles": [
+      {
+        "title": "Gather in Snezhnaya! 원신 '종말의 서막' 11월 4일 온다 - Gamemeca",
+        "url": "https://www.gamemeca.com/en/view.php?gid=1782362"
+      },
+      {
+        "title": "Unprecedented, Seven Nations Gather in Genshin Impact 7.2 'Snezhnaya' - Gamemeca",
+        "url": "https://www.gamemeca.com/en/view.php?gid=1782799"
+      },
+      {
+        "title": "원신 7.2 버전 「종말의 서막」 업데이트 안내 - 콘솔 정보 게시판 (루리웹)",
+        "url": "https://bbs.ruliweb.com/news/board/1001/read/2365667"
+      },
+      {
+        "title": "'원신' 7.2 버전 '종말의 서막', 6년 이어온 서사의 클라이막스 앞둔 정리구간 - 게임포커스",
+        "url": "https://gamefocus.co.kr/detail.php?number=180396"
+      }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/YQqyKaXX-63krqsfIzUEJWUWLINxcb5tbS6QVySdxbS7eZV7YB2dUjUvX27xA0TIGtfxQ5v-tQjwlT5tTB-O=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/I0Z2FnIYXmO9t0gZu7EaDTcAUmQ4K3IOK4x6LYeO6Q7SJYkx527Eh-nMLRJk5vB8oekU8XjEL3-B8Tc9rp7A2g=w400",
+      "https://play-lh.googleusercontent.com/jaOLiMjCC_YWo-7Pv2K6V3BO496uiINh0cgGgypMt1yPeXwtg-5COBXgsUAhMqoYrr9hGUwSgU9oIs0AYlh6=w400",
+      "https://play-lh.googleusercontent.com/XzumMlNUnGEug9k63jEfFIkDhwHg3cMY7AEy7tZHyAE8bSawC0fnkOeovxs5ZkdfHfhFn83gsNnoF1NMmFODbw=w400",
+      "https://play-lh.googleusercontent.com/lPjVj1ZV_8vDUI-nbwwU1zGUQjJOV48PEaD01P1M_30-of9vbnuliICLPXpoDGu-k_pXtZ05Wfk4P8Zyn7JDJqg=w400"
+    ],
+    "video": "https://www.youtube.com/embed/gPFkDw6grZQ?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/tshulrH3GhDi5kI-Ysq8XqvvugolD2ThbQJBRUko9vwa00PIuur5BJGukMRFIs9p4DXudQvTBLphawoTu6niGw=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact&hl=ko&gl=kr",
+    "recentChanges": "7.2 버전 「종말의 서막」 오픈!<br>[신규 캐릭터] 미탸, 발레리<br>[신규 지역] 신 키테시성, 날개 마루<br>[신규 스토리] 마신 임무 업데이트<br>[신규 이벤트] 버전 테마 이벤트 「티바트 방어전·하늘의 심판」, 단계성 이벤트 「쾅쾅 블록 격파」, 「투지 포착」<br>[신규 무기] 별빛 계시<br>[신규 몬스터] 고래 닻잡이<br>[별바다 세계 업데이트] 신규 별인형 코스튬 및 로비 추가<br>[일곱 성인의 소환 업데이트] 신규 캐릭터 카드 및 행동 카드 추가"
+  },
+  "com.playworks.aos.darkedenr": {
+    "verified": true,
+    "category": "신규 오픈",
+    "short": "12/10 정식 출시, 사전예약 100만 명 돌파 신작 MMORPG",
+    "summary": "플레이웍스의 호러 MMORPG '다크에덴R'이 12월 10일 구글 플레이, 애플 앱스토어, 원스토어와 자체 PC 클라이언트로 정식 출시되어 매출 차트에 새로 진입했습니다. 출시 전 사전예약자가 100만 명을 넘었고, 출시 기념 인게임 보상과 성장 지원 이벤트가 함께 진행됩니다. 원작 IP의 슬레이어·뱀파이어 종족 대결과 서버 간 종족 전쟁 콘텐츠가 핵심 홍보 포인트입니다. 다만 IndieTower는 구글 플레이 등록일을 11월 26일로 기록하고 있어, 기사 기준 정식 출시일과 스토어 등록일이 다르게 보도되고 있습니다.",
+    "articles": [
+      {
+        "title": "플레이웍스, 사전예약 100만 명 돌파한 ‘다크에덴R’ 정식 출시 - 경향게임스",
+        "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311253"
+      },
+      {
+        "title": "플레이웍스, ‘다크에덴R’ 정식 출시 - 아이러브PC방",
+        "url": "https://www.ilovepcbang.com/news/articleView.html?idxno=204216"
+      },
+      {
+        "title": "원작 세계관 그대로, MMORPG 신작 '다크에덴R' 출시 - 개임메카",
+        "url": "https://www.gamemeca.com/view.php?gid=1785285"
+      }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/z90o-9nlXCEeiIacKlS6aXXVfuDAtqKBUEXCKB96ZrshDDaIzzXSEWbeftzhWiKDr8TabpL9gTiNddTxLSVZfQ=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/Px41S1IdJrCjrlMASWUOjulJp77O6fper9ad5lVHVZW6lY8iTXjhCv0Xl-N1vA6KJ71xHOwZEN6ag5JpMhfsd5Q=w400",
+      "https://play-lh.googleusercontent.com/xe1GVKqJ6IPk_o5fAR5BocQwNgd6jWcotnopwiRp9F7j3VJNmp03wo3L2SJE-iBHZhHvnZlEZjv_cDNXoCiLbg=w400",
+      "https://play-lh.googleusercontent.com/hcU-9AHor95rXugy3UEjZoBUc9TSANH5RcDph1R1BhRifClge8yMNhZDDgVdKA_rb0ypDHnO2c80djVGitZHvg=w400"
+    ],
+    "video": "https://www.youtube.com/embed/q3vs-d6he6s?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/xs67mK3xQ9G-iDzRwhhOGOiwJszJkeapF7ngFcDlYqXkK0v-lF9KZd3V8QnfDmGaU6ql9pIKTWuMrDOBUg6sUnY=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.playworks.aos.darkedenr&hl=ko&gl=kr",
+    "recentChanges": "다크에덴R 정식 론칭!"
+  },
+  "6753862216": {
+    "verified": false,
+    "category": "컨텐츠 업데이트",
+    "short": "신규 레벨·스토리 추가 업데이트 후 17계단 상승(근거는 스토어 내역)",
+    "summary": "검색으로는 이 게임의 순위 상승을 다룬 최신 한국어 기사를 찾지 못했다. 스토어 업데이트 내역에 따르면 새 레벨과 새 스토리 챕터가 추가되었고 버그 수정과 성능 개선도 함께 이뤄졌다. 따라서 신규 콘텐츠 공개가 매출 순위 상승의 유력한 계기로 보이나, 이는 추정이며 공식 확인은 되지 않았다.",
+    "articles": [],
+    "icon": "https://play-lh.googleusercontent.com/Im8ZgA8vxRQwoc0PdmVjkPEPpU115CAsXfXuYc830Px6r4O7N-g2xY-7xM40CpIdz4oJKQRQY94uKGvHOpRj-o0=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/lnPJ43yjtryy3ba7hI5emzvpVS3mnJF9sUGUH4ueaIg5g_vajOzQZeWCPjJ9dp_N95NCxWa90Uh0feQCMSbQMQ=w400",
+      "https://play-lh.googleusercontent.com/CpiNQEEPXrl4uD9sBqqSnXWvWJxocghwccJGtyEmYA1kT3Q1u872DZz0z_zZ8npTlD9lk0zLfHrGK0ahkfoAtw=w400",
+      "https://play-lh.googleusercontent.com/VrH-_sEVNiSgGDU_yPXqFA8DLdj3qFWzku8RgngSGp2wXpVybPVzCSMaCbhY0iuV1VHTeZszy-Hq1BWrS2iX7w=w400",
+      "https://play-lh.googleusercontent.com/bmMAsdJZn5i2VuKa5bvsaMVYO6i6CJUyorkfDqbmoSVc5ZdmfLfU3RNeZjTNZKMSFDt0BJwJwtDJYsvjwCnu_A=w400"
+    ],
+    "video": "https://www.youtube.com/embed/QqIs3kqWK10?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/Hm_oqX7-lDqYT7e5M11rC_CjlTqe77ISfKNWduvaCbqWk37MWuMcW5WlTFjO21zXta2KCkOnoCs3zxWhSAA6zA=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.merge.game.foodstars&hl=ko&gl=kr",
+    "recentChanges": "푸드스타을 즐기고 계신가요? 🥘 최고의 머지 쿠킹 퍼즐 게임이 업데이트되었습니다!<br>🆕 새로운 소식:<br>• 새로운 레벨: 맛있는 재료를 합성하고 손님을 맞이하세요! 🧁<br>• 새로운 스토리: 레스토랑의 새로운 챕터를 확인하세요. 📖<br>• 최적화: 버그 수정 및 성능 향상. 🛠️<br>지금 업데이트하고 최고의 셰프가 되어보세요! 🌟"
+  },
+  "6448786147": {
+    "verified": false,
+    "category": "기타",
+    "short": "앱스토어 13계단 상승 원인 미확인; 최근 업데이트는 설명 수정",
+    "summary": "최근 스토어 업데이트는 머피 스킬 [기지 방어]의 설명 오류 수정으로, 실제 효과 변경이 없다고 명시되어 순위 상승의 직접 원인으로 보기 어렵다. 검색된 한국어 기사는 구글 플레이 매출 1위 달성이나 2024년 상반기 실적 등 과거 성과 중심이며, 이번 앱스토어 13계단 상승을 설명하는 기사는 찾지 못했다. 따라서 상승 원인은 확인되지 않았고 추측으로 판단하지 않았다.",
+    "articles": [],
+    "icon": "https://play-lh.googleusercontent.com/pugw09Lkr4dsuVQWRFVp82xe9YXD1ST5wPJRS-aj2Msr5oq297sR0KESQUHLgwR-e5IyHwnqTe_f00FAokXlGMc=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/qCOgHAZXkT9YdtvqDkX_453sWftwT1DodPsAXc2Vq2EQGjcZMQARfW-9taq9Eei5YKYTqddvyAGCtB7SCjCtAA=w400",
+      "https://play-lh.googleusercontent.com/jLqM7XUXlV_rg3XyHaHb6omH0UPqLgbgjiqVy1fu7K-iqTG6PjOBJ6PGuJGXywwr6nQEHUWkxdTgBRUVKVM6=w400",
+      "https://play-lh.googleusercontent.com/-4QLRC6J3YlXxFJ_58yALivhTpPw03vYHIsxIPPpRxIQvOADvP5jb9UY7L-S7kpbPa4tZ5qKwbgq94CtQbG1Vw=w400",
+      "https://play-lh.googleusercontent.com/3gcQQf5_1wbG8Uf29nbFKghOsYM6E1JaVI5hRekhqzwJcP4TMUhM_TrIUNuU5RGUtG45xub_xpo1TutKLbkQ7g=w400"
+    ],
+    "video": null,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&hl=ko&gl=kr",
+    "recentChanges": "[버그 수정]<br>머피 스킬 [기지 방어]의 설명 오류 수정. 적용 대상을 오버로드 포함 아군 1행으로 명확히 표기. 실제 효과 변경 없음."
+  },
+  "6761893238": {
+    "verified": false,
+    "category": "시즌·패스",
+    "short": "S1 방사능 위기 시즌 추가 등 업데이트로 순위 상승 추정",
+    "summary": "검색으로는 이 순위 상승을 직접 다룬 최신 한국어 기사를 찾지 못했습니다. 공식 사이트에는 2026년 12월 11일자 'Top Force - S1 Radiation Crisis' 이벤트 공지가 올라와 있어, 신규 시즌 모드 [S1: 방사능 위기] 추가가 매출 순위 상승의 가장 유력한 계기로 보입니다. 다만 이는 스토어 업데이트 내역(recentChanges)에 근거한 추정이며, 아랍어 추가와 같은 다른 업데이트의 기여도는 확인되지 않았습니다.",
+    "articles": [],
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYU1gGvfPoycCo5Jvo3DgiLp30iW1RnlAhF9om6rOXcyq2yPiabKlSyRhdN80YujOWixmp4J1wG9vpv0vRSiJyzIUMzeQ=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/5Jo5XmNHTS9x9R0U9mfEoUc1miy_cMPccXOMph-vu4Aypcgn2joXBL0Nenq5iyt-8adhCjUZV4eGcn10fP-E8Q=w400",
+      "https://play-lh.googleusercontent.com/THKO90CIC5QAB0qKBsxe8BtNo_DvHrZL5UGCE1rgx1WJtrK52LxIDyHHzv1-R6HALKkS-VKSncmPYD5qbcaS=w400",
+      "https://play-lh.googleusercontent.com/KpchkQHC1ZlK0W_A2yE7VccKhz1AYWgo2FDCPWgQDo37H2ukKIjMteW-Q8tfureNcG2GAVSeJPnm-foWFBJ-=w400",
+      "https://play-lh.googleusercontent.com/N40COevAks6AcIdMsRlbJAq9RRNCDyYRIBAC9MIMh5kTxErdYiQudDiMXncxevmRt0ahPmd3WJE040jEjPkE=w400"
+    ],
+    "video": null,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.project.idle.cd&hl=ko&gl=kr",
+    "recentChanges": "[신규 기능]<br>1. 신규 시즌 모드 [S1: 방사능 위기]가 추가되었습니다. 해당 시즌은 곧 시작될 예정이며, 서버가 일정 진행도에 도달하면 해제됩니다.<br>2. 신규 게임 언어로 아랍어가 추가되었습니다.<br>3. [설정] &gt; [일반 설정]에 진동을 켜거나 끌 수 있는 옵션이 추가되었습니다.<br>4. [전장 결전] 이벤트 상세 화면에 시간대 전환 버튼이 추가되었습니다.<br>5. 연맹 채팅 답글에 이미지 인용 기능이 추가되었습니다."
+  },
+  "6762359394": {
+    "verified": true,
+    "category": "콜라보",
+    "short": "애니 '코노스바! 3'와 12/14~12/31 콜라보, 한정 파트너·던전 공개",
+    "summary": "볼트레이 게임즈는 라이트 RPG '소드 x 스태프'에 애니메이션 '이 멋진 세계에 축복을! 3'의 콜라보를 12월 14일부터 31일까지 진행한다. 아쿠아, 메구밍, 다크니스, 카즈마가 한정 파트너로 등장하고 콜라보 전용 의상과 신규 시나리오가 추가되며, 전용 뽑기 콘텐츠와 몬스터 토벌 이벤트도 함께 열린다. 기사에는 매출 수치가 나오지 않아 31위 상승과의 직접적 인과는 확인되지 않았으며, 콜라보 시작 시점과 맞물린 것으로 보는 것이 합리적이다.",
+    "articles": [
+      {
+        "title": "소드 x 스태프, 애니메이션 코노스바! 3 콜라보레이션 12월 14일 시작",
+        "url": "https://www.betanews.net/article/view/beta202612110087"
+      },
+      {
+        "title": "‘소드 x 스태프’, 애니메이션 ‘코노스바! 3’ 컬래버레이션 확정",
+        "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311295"
+      }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphad7YxpiPOCRXoCS0C5naS_NULAl4m0Wi007LlIrjgj_t41zD_jIb3ZP_41GsmM3c7vhyNIAo728l0BJ0I3eyxmdoc63jc=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZYdOhsXkvHiR_X8_AJjfPJQCUmHn5H3JRwRZ_Avt1Eh3vW6Y3whLPZL5whYBiWvpYxje4YfKuQ_ExCih_UeQwDcByUjjY=w400",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYRmkW5OUdhsWL1dtNyTyc4Ymsqh-dE8iE1MuYYndbqctTUoknZe8isqekE7PmSGf4-cCvtOOKN4wjRSubR8szp3_zWEsE=w400",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphajkHkGYxH4m0OZBj_SnZSI1eV8Hsfo5WQuu6m-7NMpleHYKxQ87ds7_N1wNmc6QAAv04oooKEQ8d8yol1j2JuJtihqV7A=w400",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZIHYLNy1eGT14xw_MuSWJ99KMzS7vrIpJ1MeLKJOJ76s2f-G3MSfCr-JaPFBEWXbHQ1FXEykMqWfKF9AOt_SsQxesQLw4=w400"
+    ],
+    "video": null,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.zjcs.android.kr&hl=ko&gl=kr",
+    "recentChanges": ""
+  },
+  "6789467258": {
+    "verified": false,
+    "category": "컨텐츠 업데이트",
+    "short": "설원 탐험 이벤트·신규 전투기·파일럿 추가로 매출 7계단 상승 추정",
+    "summary": "검색된 기사는 10월 23일 정식 출시와 출시 초기 이벤트('기지 출항', '별바다 낚시 시즌')를 다루고 있어 현재의 7계단 상승 원인을 직접 설명하지 못합니다. 따라서 상승 원인은 제공된 스토어 최근 업데이트 내역을 근거로 한 추정입니다. 최근 업데이트에는 기간 한정 이벤트 '설원 탐험', 전설 등급 전투기 '나이트메어', 신규 무기 5종, 신규 파일럿 4명, 신규 챕터가 포함되어 있어 콘텐츠 보강이 매출 순위 상승의 유력한 원인으로 보입니다. 전투 최적화 등 품질 개선도 함께 이루어졌습니다.",
+    "articles": [],
+    "icon": "https://play-lh.googleusercontent.com/ciepMe-hIKyUBSzynCpzeP9pjTT0S2gSV0byg7mI42O1pJJgw9BuK_uh0cbO590JoZDIvqd3bdV7le3r4C1jfg=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/GRuFPwbhWYqj_XlYE58Gu6ret1mJJ-n37k5_aazm8pCQPoze5hbmrV17G_f3FUYflT3dJhC5w2JDg2RHxQ4v=w400",
+      "https://play-lh.googleusercontent.com/uo1H436M2X6-Fpb5wzhQnlLbkBXdean55C0_C1hdJtywrKzpMSIOX_kovxa2rgH3Jv0dNCTq1BsFedySIr_VVj4=w400",
+      "https://play-lh.googleusercontent.com/ahqiw8sSKSlK9ba02YYrmifvEC5uLCZ9ZaCxf56yKnzKp6PuB1OeArAAb5WeSEL2zDvnqda3cSC7iGgD9tchEA=w400",
+      "https://play-lh.googleusercontent.com/4EkzY7RjPMvouKuqJZ3smirs7IcAgyfqdKMSyBH4rbXf_cUYLOZAV3FGrjCXTcZU1C3xkh_kljQWZjgMygP-0Ls=w400"
+    ],
+    "video": null,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.survivor.ace&hl=ko&gl=kr",
+    "recentChanges": "【새로운 콘텐츠】<br>1. 신규 기간 한정 이벤트 「설원 탐험」 오픈! 얼음과 눈으로 뒤덮인 신비로운 세계를 탐험해 보세요.<br>2. 신규 전설 등급 전투기 「나이트메어」 등장!<br>3. 신규 길드 꾸미기 기능 「계류장」 추가<br>4. 신규 무기 5종 추가<br>5. 신규 파일럿 4명 추가<br>6. 다양한 콘텐츠에 신규 챕터 추가! 새로운 도전에 나서 보세요.<br>【개선 및 수정】<br>1. 전투 성능을 최적화하여 전투 중 끊김 현상을 완화했습니다.<br>2.폴더블 기기 화면에 맞춰 UI를 개선했습니다.<br>3. 알려진 문제를 수정하고 게임 이용 환경을 개선했습니다."
+  },
+  "6618142292": {
+    "verified": false,
+    "category": "컨텐츠 업데이트",
+    "short": "신규 요리·신규 지역 추가 업데이트로 매출 순위 상승 추정",
+    "summary": "이번 순위 상승의 직접적 원인을 다룬 최신 한국어 기사는 찾지 못했습니다. 검색된 자료는 다운로드 안내, 공략, 쿠폰 등 일반 정보뿐이었습니다. 스토어 업데이트 내역에 있는 신규 요리와 신규 지역 추가, 문제 수정을 근거로 콘텐츠 업데이트가 매출 상승에 영향을 줬을 가능성이 있다고 추정하지만, 이는 검증되지 않은 추측입니다.",
+    "articles": [],
+    "icon": "https://play-lh.googleusercontent.com/DxEYTS_nNDbesjgAGulDTgl8V2cV42UUmeOGPei2c95XRW7GY_XgihSsaPF7rnRua18Egkd1-siIgbkVjq73Hg=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/Hre6jQuJQP_MWviZUP3CR8A5vrYjEjO3quBgJI2QARLMgRhcXrhrUAHTPD0FO_Ma7sAhwdgvgT_sjNbRiHt9vA=w400",
+      "https://play-lh.googleusercontent.com/54TLYBbWevQAdO14Baj6mF_K9BwIwxc3lZdec4-ENE0e7LsaY7mpNWKXA49nxSv-ZWfEDt26opGVIQEMKfLRfw=w400",
+      "https://play-lh.googleusercontent.com/LK3_Slg2_VSF3Do5M9kHQ6GDqjJuP61Eb84oI4XDa1UgH3bgvmhjIKy4FVizAEujKxkj8182fe5LeUcoQOfp=w400",
+      "https://play-lh.googleusercontent.com/CRCXkpbHgRRrdjzZiCFHgSqBCnNNzFi9T6_nmtzQ3suN4v2_hR6gX84MY1yUXsx-iTfJPniBUjzZJfGXMb65aw=w400"
+    ],
+    "video": "https://www.youtube.com/embed/J_sky_sDYNE?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/wck34bRsgqkmwNTDk2FVzkLuqlMDk1WJnUTwzMu2mxeRGnqOy5O8bMcPh5dBVHTIdR01fLdVwvlM7ZKiSMhx=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.cola.game&hl=ko&gl=kr",
+    "recentChanges": "신규 콘텐츠<br>레스토랑을 운영할 준비 되셨나요? 과거 그 어느 때보다 멋진 최신 업데이트가 출시되었습니다!<br>신규 요리: 각종 신선한 식재료와 음식을 마음껏 즐겨보세요!<br>신규 지역: 탐색하고 리모델링할 수 있는 새로운 지역이 추가되었습니다!<br>문제 수정: 여러 골치 아픈 문제를 수정했습니다!"
+  },
+  "6504389641": {
+    "verified": true,
+    "category": "컨텐츠 업데이트",
+    "short": "100일 페스타·신규 길드 콘텐츠 등 업데이트 효과로 상승",
+    "summary": "서비스 100일을 앞두고 시작된 '100일 페스타'와 신규 콘텐츠·출석 미션 이벤트가 상승을 이끈 것으로 보도되었습니다. 이 기사는 구글 플레이 매출 2위(11월 14일 이후) 기준이며, 앱스토어 13계단 상승과 9위라는 수치는 직접 확인되지 않았습니다. 스토어 업데이트 내역의 공성전 개편, 항아리 상인, 오디세이아 기능 추가 등도 같은 흐름의 근거로 볼 수 있습니다.",
+    "articles": [
+      {
+        "title": "구글 플레이 스토어 매출 2위 제우스 오만의 신 100일 페스타 흥행",
+        "url": "https://www.sano.co.kr/%EA%B5%AC%EA%B8%80-%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%8A%A4%ED%86%A0%EC%96%B4-%EB%A7%A4%EC%B6%9C-2%EC%9C%84-%EC%A0%9C%EC%9A%B0%EC%8A%A4-%EC%98%A4%EB%A7%8C%EC%9D%98-%EC%8B%A0-100%EC%9D%BC-%ED%8E%98"
+      }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/Cn3mFHKMLbpjEBSZGiCKysZpRKXYNm5CH4vGFBLUMpWtZ7gk_2ONDoqAfJ6OIh_V-Lm3d8uZOmzKoAFdQxW4=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/4p7o8ypOMMsxlVT7JlKapxVC3F7KVyLpgXf-AL3FYZvcF6GDNPEYXReAYZqFqCtkTTsK2UsDDd8B_rwtTdp1aA=w400",
+      "https://play-lh.googleusercontent.com/TWBVQGor988tWjH0G-_pNHJmPLSo06RP4vFFuA1gs4JaXZmOvRV9EPN6Fc8zH8fFnwLZ3AppCvhKEKyMFxI3=w400",
+      "https://play-lh.googleusercontent.com/c5Tn2Wt6aS7TLGpvPwKf7lpBDI8iVUi50IYxmfG8aKawDTbEoGqkNjdbl-O3WylT2diQuyuZktXBp599O9I5WA=w400",
+      "https://play-lh.googleusercontent.com/fdR-3a2EaERsE5G-b_TzMUCXDbWwFUvWJnBzFgaRTpnOCEfTcf7EHHrF--fPIxB1KmKD_At0-sVglVtEo0HqkZw=w400"
+    ],
+    "video": "https://www.youtube.com/embed/7CChdbzWqyk?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/ao3XuPoyYHucR0I2z38AieWX6CDhjtz5jzET1UbPTnob_9WGgqN7IKCGqaEns0F9xYAlXboKMrOgLtjpyAMp=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.com2us.es.android.google.kr.normal&hl=ko&gl=kr",
+    "recentChanges": "[신규 콘텐츠]<br>- 신규 아티팩트 및 장착 슬롯 추가<br>- 영웅 &#39;축성&#39; 추가<br><br>[콘텐츠 확장 및 개선]<br>- &#39;공성전&#39; 길드 맞대결 방식 및 입찰 기준 개편<br>- &#39;항아리 상인&#39; 상시 배치 및 보스 소환 항아리 추가<br>- &#39;아카디아 제전&#39; 난이도 조절 기능 추가<br>- &#39;오디세이아&#39; 이전 기록 및 보상 확인 기능 추가<br>- 아티산 제작 품목 추가<br><br>[편의성 및 기능 개선]<br>- 성장 현황 &#39;성장도 비교&#39; 기능 추가<br>- &#39;서사시&#39; 편의 기능 개선<br>- &#39;길드 레이드&#39; 정보 안내 추가<br>- AI 모드 자동 분해 기준 개선<br><br>[버그 수정 및 개선]<br>- 일부 상황에서 게임이 종료되던 현상 수정<br>- 기타 확인된 오류 및 UI 표기 수정<br><br>여러분의 많은 관심과 기대 부탁드립니다."
+  }
+}
