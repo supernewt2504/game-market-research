@@ -206,14 +206,23 @@
     }
   },
   "947258826": {
-    "researchedAt": "2026-12-16T00:31:51.035Z",
+    "researchedAt": "2026-12-16T01:27:05.994Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "42시티배 알까기 대회 이벤트 개막 및 스킨 추가",
-      "summary": "스토어 업데이트 내역에 따르면 신규 이벤트 '타격! 42시티배 알까기 대회'가 열렸고 스킨도 추가됐다. 같은 이벤트명의 기사는 2025년 5월 업데이트 건만 확인되며, 현재 6계단 상승을 직접 설명하는 최신 기사는 찾지 못했다. 따라서 순위 상승 원인은 스토어 업데이트 내역을 근거로 한 추정이며 검증되지 않았다.",
-      "articles": [],
+      "short": "알까기 미니게임 '42시티배' 이벤트 업데이트로 순위 상승 추정",
+      "summary": "앱스토어 업데이트 내역의 '42시티배 알까기 대회' 이벤트 개시와 한정 스킨 추가가 순위 상승의 유력한 원인으로 보입니다. 다만 검색된 기사는 2025년 5월 말 같은 이벤트를 처음 열었을 때의 보도이며, 현재 시점의 순위 변동을 직접 설명하지는 않습니다. 커뮤니티 자료에는 2026년 11월 26일~12월 21일 이벤트가 언급되어 있지만 공식 기사로 확인되지 않아 verified=false로 둡니다.",
+      "articles": [
+        {
+          "title": "마피아42, '알까기'를 품은 미니게임 업데이트 - 게임조선 (2025.05.30)",
+          "url": "https://m.gamechosun.co.kr/news/view.php?no=214178"
+        },
+        {
+          "title": "팀42 '마피아42', 신규 미니게임 '알까기' 업데이트 지난 29일(목) 진행 - 루리웹",
+          "url": "https://bbs.ruliweb.com/news/read/211237"
+        }
+      ],
       "icon": "https://play-lh.googleusercontent.com/WDmskcXWZg3KGLKdTd4DOAmMCfO3fuV7J3-074To22GFvVaFVE3Nyu-RJdVTrG4hqMD7AK5oKm3-0uzhj80cWzs=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZ6Ucf6AflmV0bGab0XN6eBSSdLJXqMdebIZNCYk5aWc-embuoBKuV17iaSM7qIm80-W0tqaaZnmAog5Wp5hyPBX4HD77k=w400",
@@ -783,13 +792,13 @@
     }
   },
   "1471486284": {
-    "researchedAt": "2026-12-16T00:31:26.418Z",
+    "researchedAt": "2026-12-16T01:26:42.542Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "신규 슬롯 '제우스의 리스핀' 추가 등 업데이트 효과 추정",
-      "summary": "스토어 기록상 v4.17.13(2026년 11월 17일) 업데이트에 신규 슬롯 '제우스의 리스핀'과 콘텐츠 업데이트가 포함되어 있다. 이 업데이트가 App Store 매출 순위 14계단 상승의 직접 원인이라는 기사는 찾지 못했다. 검색된 기사들은 2022~2024년의 한게임포커 순위 상승 사례이며, 이번 상승과 직접 연결되지 않는다. 따라서 추정 근거는 recentChanges 기반의 업데이트 내역에 한정된다.",
+      "short": "신규 슬롯 출시·신규 콘텐츠 업데이트로 App Store 매출 14계단 상승 추정",
+      "summary": "검색으로 찾은 한게임포커 관련 기사는 추석 연휴, 웹보드 규제 완화, 2022년 반등 등 다른 시기의 순위 상승을 다뤄 이번 14계단 상승과 직접 연결되지 않아 검증된 근거로 쓸 수 없습니다. 스토어 최근 업데이트 내역에는 신규 슬롯 '제우스의 리스핀' 추가와 신규 콘텐츠(로즈 관련 이벤트성 문구)가 있어 컨텐츠 업데이트가 상승 원인일 가능성이 있습니다. 다만 업데이트 내역만으로는 매출 증가폭을 확인할 수 없으므로 추정으로만 봐야 합니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/Imi0dOs8mMcOxNvc4MGXbfdG1QNKgE70v1DYU4GTIXPlbCy5RGoC-XjBRdEwvb-jDGXAXFj9j43c7flORYphv7I=w128",
       "screenshots": [
@@ -994,13 +1003,13 @@
     }
   },
   "1507872328": {
-    "researchedAt": "2026-12-16T00:31:21.034Z",
+    "researchedAt": "2026-12-16T01:26:37.051Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "최근 업데이트는 버그 수정뿐, 상승 원인 미확인",
-      "summary": "스토어 최근 업데이트 내역은 버그 수정과 UI/UX 최적화만 담고 있어 매출 상승을 설명할 신규 콘텐츠나 이벤트가 확인되지 않는다. 검색된 기사는 홀덤 마스터스 등 대회 후원 소식이 대부분이며, 이번 15계단 상승과 직접 연결된 최신 기사는 찾지 못했다. 따라서 상승 원인은 확인되지 않았고, 추가 데이터(프로모션·대회 일정 등)가 필요하다.",
+      "short": "업데이트는 버그 수정뿐, 상승 원인 기사 미확인",
+      "summary": "검색으로 순위 상승 원인을 다룬 최신 한국어 기사는 찾지 못했다. 순위 사이트에서는 11월 말 한국 App Store 매출 93위(25계단 상승)로 확인되며, 이 게임이 카지노 카테고리 상위권에 있다는 정보는 있다. 그러나 스토어 최근 업데이트 내역은 버그 수정과 UI/UX 최적화뿐이라 신규 오픈, 콜라보, 이벤트 등 상승을 설명할 근거가 없어 원인은 확정할 수 없다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/QQVS3cmt_fMF91ecz8fHExUP_VJUty-9dCmA7sOZQR3086-4nD-2ANOA2cOkFeiHt5eFW55CZJGpiaO_BahNZA=w128",
       "screenshots": [
@@ -1451,13 +1460,13 @@
     }
   },
   "1643509748": {
-    "researchedAt": "2026-12-16T00:31:37.745Z",
+    "researchedAt": "2026-12-16T01:26:53.894Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "기타",
-      "short": "기사 미확인, 스토어 업데이트(성능 최적화·콘텐츠) 근거로 판단",
-      "summary": "검색으로는 이 게임의 순위 상승 원인을 다룬 최신 한국어 기사를 찾지 못했다. 제공된 스토어 업데이트 내역에는 게임 성능 최적화와 콘텐츠 제공을 위한 새 버전 출시만 적혀 있어 구체적 이벤트나 신규 콘텐츠는 확인되지 않는다. 따라서 7계단 상승의 직접 원인은 단정할 수 없으며, 업데이트 이후 유입 증가 정도로만 추정 가능하다.",
+      "category": "컨텐츠 업데이트",
+      "short": "새 버전 출시·콘텐츠 갱신 추정, 기사 미확인",
+      "summary": "관련 최신 한국어 기사를 찾지 못했으며, 매출 순위 상승의 직접 원인은 확인되지 않았습니다. 스토어 업데이트 내역에는 새 버전 출시, 게임 성능 최적화, 흥미로운 콘텐츠 제공을 추구한다는 내용만 있고 구체적인 신규 콘텐츠나 매출 이벤트는 명시되어 있지 않습니다. 따라서 이번 업데이트에 따른 콘텐츠 갱신이 상승 요인일 가능성이 있다는 추정에 그치며, 검증된 결론으로 보기는 어렵습니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/zjnfmMcAvvuorHxErsU4Hw86cEiHaeyu8YjURhpKCE1EXIHI4dL3pbpyC98-3dbmtFPB5Z6dIZ9cofjGrgDD6g=w128",
       "screenshots": [
@@ -2400,13 +2409,13 @@
     }
   },
   "6448786147": {
-    "researchedAt": "2026-12-16T00:31:33.021Z",
+    "researchedAt": "2026-12-16T01:26:48.050Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "최신 기사 미확인; 업데이트는 스킬 설명 오류 수정뿐이라 상승 원인 불명",
-      "summary": "이번 순위 상승(9계단, 현재 21위)을 다룬 최신 한국어 기사는 검색되지 않았다. 검색된 기사는 2024년 전후의 구글 매출 1위 달성과 광고 집행 관련 보도뿐이라 이번 상승의 근거로 쓸 수 없다. 스토어 최근 업데이트는 머피 스킬 설명 오류 수정으로 실제 효과 변경이 없다고 명시되어 있어 매출 상승을 설명하기 어렵다. 따라서 상승 원인은 확인되지 않았다.",
+      "short": "원인 미확인: 최근 업데이트는 버그 수정(효과 변경 없음)",
+      "summary": "이번 9계단 상승을 설명하는 최신 한국어 기사를 찾지 못했습니다. 제공된 스토어 최근 업데이트는 머피 스킬 [기지 방어]의 설명 오류 수정이며 실제 효과 변경은 없다고 명시되어 있어 매출 상승의 직접 원인으로 보기 어렵습니다. 따라서 상승 원인은 확인되지 않았으며, 이벤트나 프로모션 여부는 추가 자료로 검증이 필요합니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pugw09Lkr4dsuVQWRFVp82xe9YXD1ST5wPJRS-aj2Msr5oq297sR0KESQUHLgwR-e5IyHwnqTe_f00FAokXlGMc=w128",
       "screenshots": [

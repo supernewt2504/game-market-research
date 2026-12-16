@@ -2,9 +2,18 @@
   "947258826": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "42시티배 알까기 대회 이벤트 개막 및 스킨 추가",
-    "summary": "스토어 업데이트 내역에 따르면 신규 이벤트 '타격! 42시티배 알까기 대회'가 열렸고 스킨도 추가됐다. 같은 이벤트명의 기사는 2025년 5월 업데이트 건만 확인되며, 현재 6계단 상승을 직접 설명하는 최신 기사는 찾지 못했다. 따라서 순위 상승 원인은 스토어 업데이트 내역을 근거로 한 추정이며 검증되지 않았다.",
-    "articles": [],
+    "short": "알까기 미니게임 '42시티배' 이벤트 업데이트로 순위 상승 추정",
+    "summary": "앱스토어 업데이트 내역의 '42시티배 알까기 대회' 이벤트 개시와 한정 스킨 추가가 순위 상승의 유력한 원인으로 보입니다. 다만 검색된 기사는 2025년 5월 말 같은 이벤트를 처음 열었을 때의 보도이며, 현재 시점의 순위 변동을 직접 설명하지는 않습니다. 커뮤니티 자료에는 2026년 11월 26일~12월 21일 이벤트가 언급되어 있지만 공식 기사로 확인되지 않아 verified=false로 둡니다.",
+    "articles": [
+      {
+        "title": "마피아42, '알까기'를 품은 미니게임 업데이트 - 게임조선 (2025.05.30)",
+        "url": "https://m.gamechosun.co.kr/news/view.php?no=214178"
+      },
+      {
+        "title": "팀42 '마피아42', 신규 미니게임 '알까기' 업데이트 지난 29일(목) 진행 - 루리웹",
+        "url": "https://bbs.ruliweb.com/news/read/211237"
+      }
+    ],
     "icon": "https://play-lh.googleusercontent.com/WDmskcXWZg3KGLKdTd4DOAmMCfO3fuV7J3-074To22GFvVaFVE3Nyu-RJdVTrG4hqMD7AK5oKm3-0uzhj80cWzs=w128",
     "screenshots": [
       "https://play-lh.googleusercontent.com/pcsb/AEecphZ6Ucf6AflmV0bGab0XN6eBSSdLJXqMdebIZNCYk5aWc-embuoBKuV17iaSM7qIm80-W0tqaaZnmAog5Wp5hyPBX4HD77k=w400",
@@ -19,8 +28,8 @@
   "1471486284": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "신규 슬롯 '제우스의 리스핀' 추가 등 업데이트 효과 추정",
-    "summary": "스토어 기록상 v4.17.13(2026년 11월 17일) 업데이트에 신규 슬롯 '제우스의 리스핀'과 콘텐츠 업데이트가 포함되어 있다. 이 업데이트가 App Store 매출 순위 14계단 상승의 직접 원인이라는 기사는 찾지 못했다. 검색된 기사들은 2022~2024년의 한게임포커 순위 상승 사례이며, 이번 상승과 직접 연결되지 않는다. 따라서 추정 근거는 recentChanges 기반의 업데이트 내역에 한정된다.",
+    "short": "신규 슬롯 출시·신규 콘텐츠 업데이트로 App Store 매출 14계단 상승 추정",
+    "summary": "검색으로 찾은 한게임포커 관련 기사는 추석 연휴, 웹보드 규제 완화, 2022년 반등 등 다른 시기의 순위 상승을 다뤄 이번 14계단 상승과 직접 연결되지 않아 검증된 근거로 쓸 수 없습니다. 스토어 최근 업데이트 내역에는 신규 슬롯 '제우스의 리스핀' 추가와 신규 콘텐츠(로즈 관련 이벤트성 문구)가 있어 컨텐츠 업데이트가 상승 원인일 가능성이 있습니다. 다만 업데이트 내역만으로는 매출 증가폭을 확인할 수 없으므로 추정으로만 봐야 합니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/Imi0dOs8mMcOxNvc4MGXbfdG1QNKgE70v1DYU4GTIXPlbCy5RGoC-XjBRdEwvb-jDGXAXFj9j43c7flORYphv7I=w128",
     "screenshots": [
@@ -71,8 +80,8 @@
   "1507872328": {
     "verified": false,
     "category": "기타",
-    "short": "최근 업데이트는 버그 수정뿐, 상승 원인 미확인",
-    "summary": "스토어 최근 업데이트 내역은 버그 수정과 UI/UX 최적화만 담고 있어 매출 상승을 설명할 신규 콘텐츠나 이벤트가 확인되지 않는다. 검색된 기사는 홀덤 마스터스 등 대회 후원 소식이 대부분이며, 이번 15계단 상승과 직접 연결된 최신 기사는 찾지 못했다. 따라서 상승 원인은 확인되지 않았고, 추가 데이터(프로모션·대회 일정 등)가 필요하다.",
+    "short": "업데이트는 버그 수정뿐, 상승 원인 기사 미확인",
+    "summary": "검색으로 순위 상승 원인을 다룬 최신 한국어 기사는 찾지 못했다. 순위 사이트에서는 11월 말 한국 App Store 매출 93위(25계단 상승)로 확인되며, 이 게임이 카지노 카테고리 상위권에 있다는 정보는 있다. 그러나 스토어 최근 업데이트 내역은 버그 수정과 UI/UX 최적화뿐이라 신규 오픈, 콜라보, 이벤트 등 상승을 설명할 근거가 없어 원인은 확정할 수 없다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/QQVS3cmt_fMF91ecz8fHExUP_VJUty-9dCmA7sOZQR3086-4nD-2ANOA2cOkFeiHt5eFW55CZJGpiaO_BahNZA=w128",
     "screenshots": [
@@ -87,9 +96,9 @@
   },
   "1643509748": {
     "verified": false,
-    "category": "기타",
-    "short": "기사 미확인, 스토어 업데이트(성능 최적화·콘텐츠) 근거로 판단",
-    "summary": "검색으로는 이 게임의 순위 상승 원인을 다룬 최신 한국어 기사를 찾지 못했다. 제공된 스토어 업데이트 내역에는 게임 성능 최적화와 콘텐츠 제공을 위한 새 버전 출시만 적혀 있어 구체적 이벤트나 신규 콘텐츠는 확인되지 않는다. 따라서 7계단 상승의 직접 원인은 단정할 수 없으며, 업데이트 이후 유입 증가 정도로만 추정 가능하다.",
+    "category": "컨텐츠 업데이트",
+    "short": "새 버전 출시·콘텐츠 갱신 추정, 기사 미확인",
+    "summary": "관련 최신 한국어 기사를 찾지 못했으며, 매출 순위 상승의 직접 원인은 확인되지 않았습니다. 스토어 업데이트 내역에는 새 버전 출시, 게임 성능 최적화, 흥미로운 콘텐츠 제공을 추구한다는 내용만 있고 구체적인 신규 콘텐츠나 매출 이벤트는 명시되어 있지 않습니다. 따라서 이번 업데이트에 따른 콘텐츠 갱신이 상승 요인일 가능성이 있다는 추정에 그치며, 검증된 결론으로 보기는 어렵습니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/zjnfmMcAvvuorHxErsU4Hw86cEiHaeyu8YjURhpKCE1EXIHI4dL3pbpyC98-3dbmtFPB5Z6dIZ9cofjGrgDD6g=w128",
     "screenshots": [
@@ -106,8 +115,8 @@
   "6448786147": {
     "verified": false,
     "category": "기타",
-    "short": "최신 기사 미확인; 업데이트는 스킬 설명 오류 수정뿐이라 상승 원인 불명",
-    "summary": "이번 순위 상승(9계단, 현재 21위)을 다룬 최신 한국어 기사는 검색되지 않았다. 검색된 기사는 2024년 전후의 구글 매출 1위 달성과 광고 집행 관련 보도뿐이라 이번 상승의 근거로 쓸 수 없다. 스토어 최근 업데이트는 머피 스킬 설명 오류 수정으로 실제 효과 변경이 없다고 명시되어 있어 매출 상승을 설명하기 어렵다. 따라서 상승 원인은 확인되지 않았다.",
+    "short": "원인 미확인: 최근 업데이트는 버그 수정(효과 변경 없음)",
+    "summary": "이번 9계단 상승을 설명하는 최신 한국어 기사를 찾지 못했습니다. 제공된 스토어 최근 업데이트는 머피 스킬 [기지 방어]의 설명 오류 수정이며 실제 효과 변경은 없다고 명시되어 있어 매출 상승의 직접 원인으로 보기 어렵습니다. 따라서 상승 원인은 확인되지 않았으며, 이벤트나 프로모션 여부는 추가 자료로 검증이 필요합니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/pugw09Lkr4dsuVQWRFVp82xe9YXD1ST5wPJRS-aj2Msr5oq297sR0KESQUHLgwR-e5IyHwnqTe_f00FAokXlGMc=w128",
     "screenshots": [
@@ -183,75 +192,5 @@
     "video": null,
     "storeUrl": "https://play.google.com/store/apps/details?id=com.kakaogames.umamusume&hl=ko&gl=kr",
     "recentChanges": "4.5주년 업데이트"
-  },
-  "com.miHoYo.GenshinImpact": {
-    "verified": true,
-    "category": "컨텐츠 업데이트",
-    "short": "7.2 버전 「종말의 서막」(11/4) 신규 캐릭터·지역·마신 임무 효과",
-    "summary": "호요버스는 원신 7.2 버전 '종말의 서막'을 11월 4일에 업데이트한다고 발표했으며, 티바트 전역에 '땅 신성화' 현상이 발생하는 신규 마신 임무가 전개된다. 이번 버전에는 신규 캐릭터 미탸·발레리, 스네즈나야의 신 키테시성·날개 마루 지역 개방이 포함되어 있다. 검색된 기사들은 업데이트 내용을 다루며 매출 순위와의 직접적인 인과를 명시하지는 않으므로, 50위권 진입·21계단 상승은 이 업데이트 효과로 추정되는 수준으로 보는 것이 적절하다.",
-    "articles": [
-      {
-        "title": "Gather in Snezhnaya! 원신 '종말의 서막' 11월 4일 온다 - Gamemeca",
-        "url": "https://www.gamemeca.com/en/view.php?gid=1782362"
-      },
-      {
-        "title": "Unprecedented, Seven Nations Gather in Genshin Impact 7.2 'Snezhnaya' - Gamemeca",
-        "url": "https://www.gamemeca.com/en/view.php?gid=1782799"
-      },
-      {
-        "title": "원신 7.2 버전 「종말의 서막」 업데이트 안내 - 콘솔 정보 게시판 (루리웹)",
-        "url": "https://bbs.ruliweb.com/news/board/1001/read/2365667"
-      },
-      {
-        "title": "'원신' 7.2 버전 '종말의 서막', 6년 이어온 서사의 클라이막스 앞둔 정리구간 - 게임포커스",
-        "url": "https://gamefocus.co.kr/detail.php?number=180396"
-      }
-    ],
-    "icon": "https://play-lh.googleusercontent.com/YQqyKaXX-63krqsfIzUEJWUWLINxcb5tbS6QVySdxbS7eZV7YB2dUjUvX27xA0TIGtfxQ5v-tQjwlT5tTB-O=w128",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/I0Z2FnIYXmO9t0gZu7EaDTcAUmQ4K3IOK4x6LYeO6Q7SJYkx527Eh-nMLRJk5vB8oekU8XjEL3-B8Tc9rp7A2g=w400",
-      "https://play-lh.googleusercontent.com/jaOLiMjCC_YWo-7Pv2K6V3BO496uiINh0cgGgypMt1yPeXwtg-5COBXgsUAhMqoYrr9hGUwSgU9oIs0AYlh6=w400",
-      "https://play-lh.googleusercontent.com/XzumMlNUnGEug9k63jEfFIkDhwHg3cMY7AEy7tZHyAE8bSawC0fnkOeovxs5ZkdfHfhFn83gsNnoF1NMmFODbw=w400",
-      "https://play-lh.googleusercontent.com/lPjVj1ZV_8vDUI-nbwwU1zGUQjJOV48PEaD01P1M_30-of9vbnuliICLPXpoDGu-k_pXtZ05Wfk4P8Zyn7JDJqg=w400"
-    ],
-    "video": "https://www.youtube.com/embed/gPFkDw6grZQ?vq=large&rel=0&autohide=1&showinfo=0",
-    "videoImage": "https://play-lh.googleusercontent.com/tshulrH3GhDi5kI-Ysq8XqvvugolD2ThbQJBRUko9vwa00PIuur5BJGukMRFIs9p4DXudQvTBLphawoTu6niGw=w480",
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact&hl=ko&gl=kr",
-    "recentChanges": "7.2 버전 「종말의 서막」 오픈!<br>[신규 캐릭터] 미탸, 발레리<br>[신규 지역] 신 키테시성, 날개 마루<br>[신규 스토리] 마신 임무 업데이트<br>[신규 이벤트] 버전 테마 이벤트 「티바트 방어전·하늘의 심판」, 단계성 이벤트 「쾅쾅 블록 격파」, 「투지 포착」<br>[신규 무기] 별빛 계시<br>[신규 몬스터] 고래 닻잡이<br>[별바다 세계 업데이트] 신규 별인형 코스튬 및 로비 추가<br>[일곱 성인의 소환 업데이트] 신규 캐릭터 카드 및 행동 카드 추가"
-  },
-  "com.s01.global": {
-    "verified": false,
-    "category": "컨텐츠 업데이트",
-    "short": "채팅 시스템 개편·Lv.8 괴수 추가가 순위 상승과 연관된 것으로 추정",
-    "summary": "이번 판단은 검색으로 찾은 최신 한국어 기사가 없어, 스토어 업데이트 내역을 근거로 한 추정입니다. 업데이트에는 그룹 채팅 투표·방장 권한 이전·초대 승인·공지 기능과 타 제국 영주 채팅 시 제국 번호 표시 등 채팅 시스템 전면 개편이 포함되었습니다. 또한 제국이 필요 진행도에 도달하면 등장하는 신규 Lv. 8 괴수 '뇌각 야수'가 추가되어 콘텐츠 측면의 변화도 있었습니다. 다만 순위 상승과의 직접적인 인과관계는 기사나 공식 발표로 확인되지 않았습니다.",
-    "articles": [],
-    "icon": "https://play-lh.googleusercontent.com/4_JTVfSvadb3P01izF2fL47w183NO4oqje4gtwZIKf05-iCu9SI7ldG8vYfGZFpbN_-wXMWVexolzqqZqzJKWg=w128",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/HwO5Btp5omGBrSZcPGKrQXB7XNNzD4UUddnZJbECgHteFpcst4Nc12at10mwK8IsYGyrdHf-1VTZ0IOI7R0cdw=w400",
-      "https://play-lh.googleusercontent.com/s81B8Ted-QCCbHERO_NwG3hXgTvOUREsNdf-U8D1gD19q2hqOvpudRVI8VoNxBQM_K2D6AoiAiqbY5Kc2TFEW4U=w400",
-      "https://play-lh.googleusercontent.com/RMpMVuUaAZT7EP3WSa3xA-z1DYFZVElLW6g77H97zvUZWwGs8gpa2_cXJ5tE79LVib1rsLXdysn3_91VJ-wKqQ=w400",
-      "https://play-lh.googleusercontent.com/_FPIdnUV909RCagEATDGvW57lVetJwtyN8Uu-6hRoJf09kmxCqfS8WrA0pvP3HdOwNaUOZyhNpJwXM4jFsJOAw=w400"
-    ],
-    "video": null,
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.s01.global&hl=ko&gl=kr",
-    "recentChanges": "[신규 콘텐츠]<br>1. 더욱 풍성한 소셜 경험을 위해 채팅 시스템을 전면 개편했습니다:<br>(1) 그룹 채팅에 투표 기능을 추가했습니다.<br>(2) 그룹 채팅 방장 권한 이전 기능을 추가했습니다.<br>(3) 그룹 채팅 초대 승인 기능을 추가했습니다.<br>(4) 그룹 채팅 공지 기능을 추가했습니다.<br>(5) 이제 다른 제국의 영주와 채팅할 때 이름 앞에 해당 영주의 제국 번호가 표시됩니다.<br>2. 신규 Lv. 8 괴수:<br>제국이 필요 진행도에 도달하면 강력한 신규 도전 상대인 Lv. 8 뇌각 야수가 출현합니다."
-  },
-  "com.king.candycrushsaga": {
-    "verified": false,
-    "category": "기타",
-    "short": "한국어 기사 미확인, 스토어 업데이트 문구로만 판단",
-    "summary": "검색에서 캔디크러쉬사가의 순위 상승을 설명하는 한국어 기사는 찾지 못했다. 제공된 스토어 최근 업데이트 내역은 주간 업데이트와 복귀 유저 환영 등 일반적인 안내 문구뿐이며, 특정 신규 콘텐츠나 이벤트, 매출 프로모션을 명시하지 않는다. 따라서 5계단 상승의 구체적 원인은 확인되지 않으며, 정기 업데이트에 따른 일반적 노출 변동일 가능성만 있다.",
-    "articles": [],
-    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYM7ZpOPMuRh3sUy4ARKtIJCMYNqK5Y6Ncc4uzKgzgqf1F_V97lgpReNm2KwSry0xfNc6_WQG6-9T8zNSu6biXAWdT44C8F=w128",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/I-fCcHEmY0V7C71azU51BUUv5o9m4xrHeOhF9Bwi1b-gJgOin2_rUpzhA_PhZq4Yd0kI5RzGDqXiHEHdZgsOJwQ=w400",
-      "https://play-lh.googleusercontent.com/3kJf5NMU8kWhf5v4Z1DWFB47QNfKx2UIZo9xzDUTagZGgtJB9hoax0SK21N9A3MskfKDj3gkDR7tAakjStNj5A=w400",
-      "https://play-lh.googleusercontent.com/hLQvv5Y739o4CoHjvrDNzYkizqxpHdx18-xpD8JXUcWWCG-5AoReadewWT6rf3cO67BWYfakNurTAoLzj-Gd-Xs=w400",
-      "https://play-lh.googleusercontent.com/QGxdSmeqYtzSgIbj3NTlMn0zdCvp_5Wb208hSWzJJ3fp9J7NWReBlZmpzpaAKQkTQ5qTUajR-T4GqSa6xqyGZgk=w400"
-    ],
-    "video": "https://www.youtube.com/embed/A4VNH1YNolY?vq=large&rel=0&autohide=1&showinfo=0",
-    "videoImage": "https://play-lh.googleusercontent.com/A1HnUntaAwlO9BjuDyidxc5WDSzYQQsD6A_lLZi59TqSL-oAHFmZViGtoC8anTE6y6o57RF5vceEGahshNQJ=w480",
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.king.candycrushsaga&hl=ko&gl=kr",
-    "recentChanges": "캔디크러쉬사가에서 즐거운 시간 보내고 계신가요? 게임이 매주 새롭게 업데이트되니, 잊지 말고 최신 버전을 다운로드해서 새로운 기능과 레벨을 만나보세요!<br><br>게임이 처음이라면 수줍어하지 말고 즐기세요! <br><br>쉬다 돌아왔나요? 잘 왔어요! <br><br>함께 즐겨봐요!"
   }
 }

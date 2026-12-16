@@ -10221,7 +10221,7 @@
   "6816853767": {
     "released": "2026.11.26",
     "developer": "SKYWALK",
-    "country": null,
+    "country": "KR",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/fa/86/aefa8616-9018-e4e0-fc83-04143121eb0d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -10277,7 +10277,7 @@
   "com.skywalkgames.myhome.reboot": {
     "released": "2026.11.26",
     "developer": "SKYWALK",
-    "country": null,
+    "country": "KR",
     "icon": "https://play-lh.googleusercontent.com/l-ThixQFDG_yVvE3niIFdfVn45gPQLF3JhmZFeACtpx4oJNDToquO9M1dXuJtZ19ht1katiYs3xY21dq-WkAhw=w48",
     "source": "google"
   },
@@ -12201,5 +12201,93 @@
     "country": "HK",
     "source": "kr-onestore",
     "title": "검선귀환-아시아 서버"
+  },
+  "com.teddypush.lacearrow": {
+    "released": "2026.11.19",
+    "developer": "luisi",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/k4kyGEZD9uyMf--Lsc1c2W0jHrZk5Mx1W09PvShyQiacy_bKTDs6htlCsQFVeO3FtO5NwlaLlq7YLMNUnj2Gc6A=w48",
+    "source": "google"
+  },
+  "6845875231": {
+    "released": "2026.12.12",
+    "developer": "SANGSANGLYEOG",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/82/ed/0982edef-78f5-a1cf-3ada-137fc68e3ac6/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:빅가이키우기": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/04/SE202508120559279500067035/0001011466/ko/img/original/0001011466_20261104083716.png",
+    "released": "2026.12.15",
+    "developer": "메가몬",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "빅가이 키우기"
+  },
+  "one:팬덤시티클래식": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/30/SE202303281638006420061378/0001013863/ko/img/original/0001013863_20261130120718.png",
+    "released": "2026.12.15",
+    "developer": "YNH Games co.,Itd",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "팬덤시티 클래식"
+  },
+  "one:뉴어스서바이버": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/23/SE202604090946205270068680/0001011288/ko/img/original/0001011288_20261123172621.png",
+    "released": "2026.12.14",
+    "developer": "IndieCode",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "뉴어스 : 서바이버"
+  },
+  "one:omg여신키우기": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/20/SE202611021742158850071518/0001011808/ko/img/original/0001011808_20261120194625.png",
+    "released": "2026.12.15",
+    "developer": "",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "OMG:여신키우기"
+  },
+  "one:스텔라오더": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/12/SE202509121832285860067237/0001006189/ko/img/original/0001006189_20260612160253.png",
+    "released": "2026.06.15",
+    "developer": "FLY FLY Gamest",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "스텔라 오더"
+  },
+  "gal:합성검던지기방치형키우기": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202104/19/SE202102161743204010055013/0000755014/img/original/0000755014_DP000101_20210419224656.png",
+    "released": "2021.03.27",
+    "developer": "SuperMae",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "합성검 던지기 : 방치형 키우기"
+  },
+  "gal:solitaire": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202508/26/SE201602140238062270008713/0000780022/ko/img/original/0000780022_20250826193520.png",
+    "released": "2025.02.06",
+    "developer": "Mobile Card Games Inc",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "Solitaire"
+  },
+  "gal:블러드헌터도깨비전": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202409/06/SE201906121711239050043819/0000769412/ko/img/original/0000769412_DP000101_20240906190343.png",
+    "released": "2023.09.11",
+    "developer": "Pengtai Greater China Company Limited",
+    "country": "HK",
+    "source": "kr-onestore",
+    "title": "블러드 헌터: 도깨비전"
+  },
+  "gal:사격의왕": {
+    "icon": "https://play-lh.googleusercontent.com/bqFTxgBNuzPyOnKh7QiWL6Lf6Kr5mrnRN_4sMXYn3soKLeBIUdn6TrDUs1Nin-007Z1OnGT3JPx0povLYfOQJSQ=w48",
+    "developer": "mobirix",
+    "country": "KR",
+    "released": "2017.04.24",
+    "url": "https://play.google.com/store/apps/details?id=com.mobirix.shotingking&hl=ko&gl=kr",
+    "appId": "com.mobirix.shotingking",
+    "source": "kr-google-match",
+    "title": "사격의 왕"
   }
 }
