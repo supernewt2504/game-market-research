@@ -174,6 +174,13 @@
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/2c/96/e42c96f8-6bbb-c856-5deb-0f10e89c7a1d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
+  "1089225191": {
+    "released": "2018.03.21",
+    "developer": "Electronic Arts",
+    "country": "US",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/dc/71/58dc711f-fb62-92c7-a4bf-33b9f2605c34/AppIconClub-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
   "1094591345": {
     "released": "2017.01.23",
     "developer": "Scopely Explore, Inc.",
@@ -7503,7 +7510,7 @@
   "com.hp.clicker.diy.asmr.charm.master": {
     "released": "2026.10.27",
     "developer": "HIGAME Studio",
-    "country": null,
+    "country": "CN",
     "icon": "https://play-lh.googleusercontent.com/PekzZFcwigs-9QXd89vUiauwE120Jp-ef4ytfvpivBgGYx4F2OK0XCy5lL0uWO5-GYc0NLVGBdAlvYhtngipSA=w48",
     "source": "google"
   },
@@ -11459,7 +11466,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202607/22/SE202506031629454610066665/0001006587/ko/img/original/0001006587_20260722171526.jpg",
     "released": "2026.08.12",
     "developer": "SUNFLOWER NETWORK TECHNOLOGY C",
-    "country": null,
+    "country": "CN",
     "source": "kr-onestore",
     "title": "데블2M"
   },
@@ -12165,5 +12172,34 @@
     "country": "US",
     "source": "kr-onestore",
     "title": "MONOPOLY GO!"
+  },
+  "com.storytaco.pc14mclient": {
+    "released": "2026.12.10",
+    "developer": "StoryTaco.Inc",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/jO8inMts1_e8-5ifQxsMivQkmBHGcrFOHQHGSgnNWibVPtsh69_gwoUPPuM0MxV4tdr-0GyFVdu0SE8P98ztLg=w48",
+    "source": "google"
+  },
+  "com.rummikubfree": {
+    "released": "2017.10.03",
+    "developer": "Kinkajoo",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/F1SQPTmM9FhxlIxCQTWF3HipKHw_OUTwjTUZXeSR5KRy6m-R_j1nDzm7xKUj1hX6AV4y3IJ4IkQXzflgBi7s=w48",
+    "source": "google"
+  },
+  "6742903746": {
+    "released": "2026.04.06",
+    "developer": "Fanatee",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/c7/cc/1bc7cca7-6db3-3b52-c6fd-ca1d901d4bd3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:검선귀환아시아서버": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/10/SE201903121906059400039897/0001001712/ko/img/original/0001001712_20260910172049.png",
+    "released": "2025.11.27",
+    "developer": "HONGKONG LEITING INFORMATION TEC",
+    "country": "HK",
+    "source": "kr-onestore",
+    "title": "검선귀환-아시아 서버"
   }
 }
