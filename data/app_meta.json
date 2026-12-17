@@ -321,6 +321,13 @@
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/90/84/0e9084d5-a1ce-6967-b1de-220e8a40b444/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
+  "1343688545": {
+    "released": "2018.03.29",
+    "developer": "Bandai Namco Entertainment Inc.",
+    "country": "JP",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/75/9f/e6759f8b-e4e8-f907-0acf-8d517e59cb56/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
   "1344700142": {
     "released": "2020.03.11",
     "developer": "Mattel Game Studios HK Limited",
@@ -12243,8 +12250,8 @@
   "one:omg여신키우기": {
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/20/SE202611021742158850071518/0001011808/ko/img/original/0001011808_20261120194625.png",
     "released": "2026.12.15",
-    "developer": "",
-    "country": null,
+    "developer": "Miaowu Culture",
+    "country": "CN",
     "source": "kr-onestore",
     "title": "OMG:여신키우기"
   },
@@ -12289,5 +12296,126 @@
     "appId": "com.mobirix.shotingking",
     "source": "kr-google-match",
     "title": "사격의 왕"
+  },
+  "com.kiwigames.packthemess.find.sort": {
+    "released": "2026.11.17",
+    "developer": "LifeSim",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/eTp85rQFeXyZx3tnC2jn_UnU4R4yRUM9CoZwR3QHVpW2boqF72AggK-8hjAfMuImZzqlBulnRb1F3olryvyJLg=w48",
+    "source": "google"
+  },
+  "6508168951": {
+    "released": "2024.07.14",
+    "developer": "Sunbird Creative Labs LLC",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/ad/2f/d1ad2fbc-861b-279b-aec2-188d08b622b5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6838203800": {
+    "released": "2026.12.01",
+    "developer": "Superboost Soft Limited",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/92/19/ca92190c-b9be-9a11-792c-35b45081a953/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6747492600": {
+    "released": "2025.06.24",
+    "developer": "Nebula Studio",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/df/aa/f8dfaa3b-e91e-523a-e1b1-89d4bcad44b1/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6788498566": {
+    "released": "2026.07.23",
+    "developer": "Gartic",
+    "country": "BR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/b8/3d/32b83df8-9b8b-6808-b669-96a660507644/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:한게임포커클래식77": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202512/18/IF1423400704020110531171530/0000766347/ko/img/original/0000766347_20251218105307.png",
+    "released": "2022.12.16",
+    "developer": "NHN Corp",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "한게임포커 클래식 for Onestore: 7 7"
+  },
+  "one:영혼키우기두얼굴의소녀들": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202510/03/SE202309151445356220062381/0000777009/ko/img/original/0000777009_20251003150535.jpg",
+    "released": "2024.09.05",
+    "developer": "polepositiongames",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "영혼 키우기 : 두 얼굴의 소녀들"
+  },
+  "one:언데드워쫄병팡팡": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/26/SE202403191253539200063636/0001006000/ko/img/original/0001006000_20261126213742.png",
+    "released": "2026.12.16",
+    "developer": "HONGKONG JIUJIUWAN •••",
+    "country": "HK",
+    "source": "kr-onestore",
+    "title": "언데드 워: 쫄병팡팡"
+  },
+  "one:그냥데미지넣기방치형rpg": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/11/SE202610191838572650071113/0001014861/ko/img/original/0001014861_20261211185523.png",
+    "released": "2026.12.15",
+    "developer": "123dlagywns",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "그냥 데미지 넣기 - 방치형 RPG"
+  },
+  "one:아주르오스": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/27/SE202608201451188450070045/0001011055/ko/img/original/0001011055_20261127113056.png",
+    "released": "2026.12.16",
+    "developer": "GM 게임",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "아주르 오스"
+  },
+  "one:월하검객": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/13/SE202612131223261710072977/0001014946/ko/img/original/0001014946_20261213123732.png",
+    "released": "2026.12.16",
+    "developer": "djawns123",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "월하검객"
+  },
+  "one:여신키우기방치형rpg": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202608/07/SE202507311214219820066984/0001007974/ko/img/original/0001007974_20260807200421.jpg",
+    "released": "2026.08.20",
+    "developer": "Theplayplus",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "여신키우기: 방치형 RPG"
+  },
+  "gal:블록퍼즐마이다스": {
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha_0zV_e-H_d4uk6Xc9hPFipe4O7cQOb2EmEff-45CAtpNkIFAJDunCP-7pIYCH1QN7EZMylmrjb5yfMZkdK5A4pcVYGYM=w48",
+    "developer": "PalebluedotStudio",
+    "country": null,
+    "released": "2026.12.02",
+    "url": "https://play.google.com/store/apps/details?id=com.paleblue.blockpuzzlemidas&hl=ko&gl=kr",
+    "appId": "com.paleblue.blockpuzzlemidas",
+    "source": "kr-google-match",
+    "title": "블록퍼즐 마이다스"
+  },
+  "gal:sparklecleanmakeoverasmr": {
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYGe5cW16ZRpXgq5QUmq6c4LKu6PeN4cNjvPYREuwBTdHZ4oZM-FXgnjll8NLKrGcwJ9zuZi-4gG9Ly-4qitghqZisyTTU=w48",
+    "developer": "Motion Grid LTD",
+    "country": null,
+    "released": "2026.11.25",
+    "url": "https://play.google.com/store/apps/details?id=com.mg.sparkle.clean.makeover&hl=ko&gl=kr",
+    "appId": "com.mg.sparkle.clean.makeover",
+    "source": "kr-google-match",
+    "title": "Sparkle Clean Makeover: ASMR"
+  },
+  "gal:stuntbikemegarampgame": {
+    "icon": "https://play-lh.googleusercontent.com/g0zs5r3oJWOluaLBgUni5owVS8Atc8pusxIom0EkVEOcyX6BfNvEBgqXYxGOX0bPXzWsoUJwJ8BOEBQEkont_g=w48",
+    "developer": "Hyperkani",
+    "country": null,
+    "released": "2023.12.27",
+    "url": "https://play.google.com/store/apps/details?id=com.hyperkani.trialbike&hl=ko&gl=kr",
+    "appId": "com.hyperkani.trialbike",
+    "source": "kr-google-match",
+    "title": "Stunt Bike Extreme"
   }
 }

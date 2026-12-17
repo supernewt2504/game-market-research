@@ -285,14 +285,19 @@
     }
   },
   "1094591345": {
-    "researchedAt": "2026-12-13T01:26:24.239Z",
-    "verified": false,
+    "researchedAt": "2026-12-17T00:32:36.810Z",
+    "verified": true,
     "data": {
-      "verified": false,
-      "category": "기타",
-      "short": "원인 미확인: 12월 커뮤니티데이 등 일정은 있으나 순위 연결 기사 없음",
-      "summary": "현재 23위로 18계단 오른 원인을 뒷받침하는 최신 한국어 기사는 찾지 못했다. 검색된 한국어 기사는 2026년 9월 '포켓몬 고 페스트: 메가 피날레'와 11월 '와일드 위크' 등 이전 시기의 매출 상승을 다룬 것이다. 12월 12~13일 커뮤니티데이 등 이벤트 일정은 확인되지만 이것이 이번 순위 상승의 원인이라는 근거는 없다. 스토어 최근 업데이트 내역에는 '버그 수정 및 성능 개선'만 적혀 있어 구체적인 콘텐츠 변화도 확인되지 않는다.",
-      "articles": [],
+      "verified": true,
+      "category": "매출 이벤트",
+      "short": "10주년 대형 이벤트와 7월 패스 효과로 앱 매출 상승",
+      "summary": "출시 10주년 기념 온·오프라인 이벤트가 열리면서 국내 양대 앱마켓 매출 최상위권에 올랐다. 7월 7일부터 적용된 '7월 패스'의 무료 레이드패스 지급과 알 부화 거리 단축 등 혜택이 이벤트 효과를 키웠다. 메가에너지를 얻으려는 레이드 참여가 늘며 프리미엄 레이드패스 구매도 증가해 주말 매출을 끌어올린 것으로 분석된다. 다만 참고 기사는 2026년 7월 기준이라 현재 43위 시점의 직접적 원인은 확인되지 않았다.",
+      "articles": [
+        {
+          "title": "포켓몬GO, 10주년 온-오프라인 축제 힘입어 차트 역주행",
+          "url": "https://news.nate.com/view/20260713n31743"
+        }
+      ],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha52voW5L6gOvpBj6Ab_CAa_Z7rmRJ7deony0livs4LBmWbOInhTwkj69Mbsq0puv5lYWnwE-RqBuEQ3XaxSwZArJqE0kc=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/6iwdVNFpFk2Q0KAmh-6TKX1vHjgj2fRzMVyhemqdMA8NT8SNnVPH5EQdVmx8LAA6EtGpnsW9ltobdkcooR6J=w400",
@@ -727,13 +732,13 @@
     }
   },
   "1458848044": {
-    "researchedAt": "2026-12-05T00:33:31.758Z",
+    "researchedAt": "2026-12-17T00:32:43.536Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "클럽 대전 '작전실' 추가 등 스토어 업데이트로 매출 5계단 상승",
-      "summary": "최신 한국어 뉴스 기사는 찾지 못했고, 확인된 자료는 공식 커뮤니티 공지뿐이었다. 스토어 업데이트 내역에 따르면 클럽 대전 신규 기능인 '작전실'과 라커룸 리더 버프가 추가되었고, 편의성·인게임·UI/UX 개선과 버그 수정이 함께 이뤄졌다. 이러한 콘텐츠 업데이트가 순위 상승의 가능한 배경으로 보이나, 기사로 확인되지 않아 추정 단계이다.",
+      "short": "세트덱 확장·클럽 대전 통합 랭킹 등 콘텐츠 업데이트로 추정",
+      "summary": "검색된 기사는 2026년 3월 KBO 개막에 맞춘 대규모 업데이트(신규 선수 카드, 해설위원 합류, 스킬 최대 레벨 확대 등)를 다루며, 현재 차트 9계단 상승의 직접 원인으로 확인되지 않아 verified=false로 둔다. 스토어 최근 업데이트 내역의 세트덱 확장, 클럽 대전 통합 랭킹 추가, 골든글러브 카드 연도 추가, 편의성·UI 개선이 순위 상승의 근거로 보이나 이는 추정이다. 일반적으로 신규 콘텐츠와 랭킹 요소 추가는 활성 유저 유입과 매출 증가로 이어질 수 있으나, 실제 매출 이벤트나 프로모션 여부는 확인되지 않았다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/lFrail_ogSgoETUZcsAgLG7gC4lvjcOdffEURRt5kTAaIbr3pdm7s7hrIQNMl-jTu_Hbw7NDuU9gpJZDRsqY=w128",
       "screenshots": [
@@ -742,10 +747,10 @@
         "https://play-lh.googleusercontent.com/wNMbsdgOk13y1S_8RwNSH7vZBrha0JoSVqTqqmnb7afzHUiO_6An399CGynS86zt0ETcqoCatlEIH9_I4S5OeA=w400",
         "https://play-lh.googleusercontent.com/6iPzebDlkLRSqrSBIn4mi3F1lJY99VJdhHNgfZE0YoLJgzfpqPJ2ew4NeuQiAp4Y4_D1Jix6ByZMTgzBzXdIK2A=w400"
       ],
-      "video": "https://www.youtube.com/embed/SVvRP_poYFw?vq=large&rel=0&autohide=1&showinfo=0",
-      "videoImage": "https://play-lh.googleusercontent.com/VEUlql_X2pbhaOPFNuXWbLHtdFKVCwSIsQte5SCDsdwoUw4ACPyejXgNuMH7sxiJCXHBKf2qgTM2HoC5g3NE8w=w480",
+      "video": "https://www.youtube.com/embed/kQU1ZHOfTow?vq=large&rel=0&autohide=1&showinfo=0",
+      "videoImage": "https://play-lh.googleusercontent.com/l6oOsmoTYryCbbyrU7JleRHUkIMdW8lfVHTy_TLTgN_dzxDathfUU4Vyg5PISFcQ-HQpNxQ5KL4XEoB8V2_85Q=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.com2us.futurecpb.android.google.global.normal&hl=ko&gl=kr",
-      "recentChanges": "컴투스프로야구V26 업데이트!<br>현존 최고의 리얼리티 야구 게임을 경험해보세요!<br><br>- 클럽 대전 기능 추가 : 작전실<br>- 라커룸 리더 버프 추가<br>- 편의성 및 인게임 개선<br>- UI/UX 개선<br>- 버그 수정<br><br>여러분의 소중한 의견을 리뷰로 남겨주세요.<br>컴프야V26은 모든 리뷰를 확인합니다."
+      "recentChanges": "컴투스프로야구V26 업데이트!<br>현존 최고의 리얼리티 야구 게임을 경험해보세요!<br><br>- 세트덱 확장<br>- 클럽 대전 통합 랭킹 추가<br>- 신규 골든글러브 카드 연도 추가<br>- 편의성 및 인게임 개선<br>- UI/UX 개선<br>- 버그 수정<br><br>여러분의 소중한 의견을 리뷰로 남겨주세요.<br>컴프야V26은 모든 리뷰를 확인합니다."
     }
   },
   "1466736988": {
@@ -1024,14 +1029,23 @@
     }
   },
   "1509450845": {
-    "researchedAt": "2026-11-18T14:46:53.541Z",
-    "verified": false,
+    "researchedAt": "2026-12-17T00:31:55.504Z",
+    "verified": true,
     "data": {
-      "verified": false,
+      "verified": true,
       "category": "컨텐츠 업데이트",
-      "short": "운명의 시간선 신규 에피소드·신규 쿠키/스킨 등 대형 업데이트 영향 추정",
-      "summary": "최신 한국어 기사에서 이번 53계단 상승의 직접 원인을 확인하지 못했습니다. 검색된 기사들은 2021년 출시 초기, 2023년 중국 출시, 2025년 4주년 등 과거 사례만 다룹니다. 스토어 업데이트 내역에 따르면 운명의 시간선 에피소드 15·16, 왕성 정책 시스템, 신규 쿠키 및 스킨, 신규 보물 등이 추가되어 컨텐츠 업데이트가 매출 순위 상승의 유력한 배경으로 추정됩니다. 다만 이는 업데이트 내역에 근거한 추정이므로 확정 원인으로 보기는 어렵습니다.",
-      "articles": [],
+      "short": "12/16 운명의 시간선 EP17·신규 쿠키 업데이트가 순위 상승 계기",
+      "summary": "데브시스터즈는 12월 16일 월드 탐험 '운명의 시간선'의 아홉 번째 테마 '새벽을 기다리는 성'과 에피소드 17 '꿈꾸는 성의 아이들'을 공개했다. 이번 업데이트에는 레전더리 슈가파우더 쿠키와 에픽 크림스튜맛 쿠키가 합류했고, 호감도 시스템을 '와플폰'으로 개편하며 '세팅 맞추기' 기능을 도입했다. 기사에서는 순위 변동 원인을 직접 수치로 설명하지 않았으므로, 48계단 상승은 이 대규모 콘텐츠 업데이트의 영향으로 해석할 수 있다.",
+      "articles": [
+        {
+          "title": "[영상] 쿠키런: 킹덤, EP17 '꿈꾸는 성의 아이들' 공개",
+          "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63257"
+        },
+        {
+          "title": "쿠키와 호감도 쌓고 여행까지···'쿠키런: 킹덤' 업데이트",
+          "url": "https://m.news.nate.com/view/20261216n22622"
+        }
+      ],
       "icon": "https://play-lh.googleusercontent.com/J1zzZf_Clyg51sikuBbfTMD_sGVK64Ki5vyVtn3MmkUUzQ-AxKWq2-WuVDnpkrpai6Icun3wXspttadNAxy4djI=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/wXv7cGstVu2cdNc47o-Q_UrZy9SPg3ICh-w4JvZ0yT4mp7MxiqHXTg0XztuXzAk9sxJPIhNhRjx5udUZRY2X=w400",
@@ -1042,38 +1056,51 @@
       "video": "https://www.youtube.com/embed/OwbEBrA63JM?vq=large&rel=0&autohide=1&showinfo=0",
       "videoImage": "https://play-lh.googleusercontent.com/T3cxBmlGa9h5DJNM8gT6MVLwFYgFiG9TC9NK7gmyugrS2KMahATSXMgZGwVShNdWVUaUMGgRAZTxzLQEBETJ2Es=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.devsisters.ck&hl=ko&gl=kr",
-      "recentChanges": "- 운명의 시간선 에피소드 15, 16이 추가됩니다.<br>- 왕성 정책 시스템이 추가됩니다.<br>- 꿈꾸는 별무리섬, 명계의 시련이 개선됩니다.<br>- 신규 쿠키 부쉐엘 쿠키(Legendary), 트래픽캔디맛 쿠키(Epic)가 추가됩니다.<br>- 신규 스킨 세인트릴리 쿠키(Legendary), 요정왕 쿠키(Legendary), 슈가플라이맛 쿠키(Epic)가 추가됩니다.<br>- 신규 수은기사 쿠키 마법사탕이 추가됩니다.<br>- 신규 보물 1종이 추가됩니다.<br>- 신규 성/분수 스킨이 추가됩니다. (부쉐엘 테마)"
+      "recentChanges": "- 운명의 시간선 에피소드 17, 18이 추가됩니다.<br>- 신규 쿠키 슈가파우더 쿠키(Legendary), 크림스튜맛 쿠키(Epic)가 추가됩니다.<br>- 신규 쿠키 스킨 3종이 추가됩니다.<br>- 신규 크렘브륄레맛 쿠키 마법사탕이 추가됩니다.<br>- 신규 전경 스킨이 추가됩니다. (슈가파우더 테마)<br>- 신규 별무리섬 레시피 2종이 추가됩니다.<br>- 쿠키톡 시스템이 개편됩니다.<br>- 전투 세팅 편의성이 개선됩니다.<br>- 강력! 현상수배가 추가됩니다.<br>- 결전의 초코 케이크 타워 챌린지 모드가 추가됩니다."
+    }
+  },
+  "1510097347": {
+    "researchedAt": "2026-12-17T00:31:42.416Z",
+    "verified": false,
+    "data": {
+      "verified": false,
+      "category": "컨텐츠 업데이트",
+      "short": "신규 스토리·크로스 나이트 이벤트·UI 개편 추정, 기사 미확인",
+      "summary": "검색된 기사는 2025년 12월 보도로, 대형 업데이트 '비스트 스파이커'가 DAU 100만 돌파를 이끌었다는 내용이라 이번 App Store 매출 24위 신규 진입과 직접 연결되지 않습니다. 따라서 현재 순위 상승 원인은 확인되지 않았습니다. 스토어 업데이트 내역상 신규 스토리 「우리가 별이었던 밤」, 신규 이벤트 「크로스 나이트」, 메인 UI 개편, 발리볼 레이드 개편이 함께 적용된 점을 근거로 컨텐츠 업데이트가 원인일 가능성이 있으나, 이는 추정이며 검증되지 않았습니다.",
+      "articles": [],
+      "icon": "https://play-lh.googleusercontent.com/-UpWtpXqM7_e9QOjDbiEENhCpF6YUn1J1DiKizDReSX87PmdtOLF2fPQn7Z9yzMvRXS4eELH4tJX5bK-HGg5l1Y=w128",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/PsBH4diGMURaEGjOGLc4ZIVwIxI5Y3Io5Azp4IC4Va6vsNf43N2gz5dEvlrd43AMha_JNwd6J5W9sXpz7aUW7w=w400",
+        "https://play-lh.googleusercontent.com/RrBaxZRIUqZgR_2d3bISY5g2bVWeAD25Er1SIzMzSU5sP5Aj46zDxZnAvSkSS782hQx7q9NtvUI1l_LUxZ55Pw=w400",
+        "https://play-lh.googleusercontent.com/aDgbZpXmcWPgoBSXhUgdxVy_7cLiNGobnUYsRfVq23etpOF6Fu7ZXvtBoamhwcRTuAm-jq17XArdjB_nha0cFQ=w400",
+        "https://play-lh.googleusercontent.com/5pt2SEcSghFRSyduNOB2JSET6dV8Z0sX5rDzy6e1QFPtd09k3czkP_AW4nxn5F7DygESf4l57vFs0YoAYSrmWQ=w400"
+      ],
+      "video": "https://www.youtube.com/embed/ATIWqpn82-4?vq=large&rel=0&autohide=1&showinfo=0",
+      "videoImage": "https://play-lh.googleusercontent.com/eZdQleLeDkSSvjirU5ILSUMtXQPntMvDoHTN9pGnwMyy9U6DKLhduAQZcIdTlwKPyjfAjb3s2c3fyBArpmEsQg=w480",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.daerisoft.thespikerm&hl=ko&gl=kr",
+      "recentChanges": "・신규 스토리 「우리가 별이었던 밤」 추가<br>・메인 화면 UI 개편<br>・신규 이벤트 「크로스 나이트」 추가<br>・발리볼 레이드 콘텐츠 개편<br>・버그 수정 및 최적화"
     }
   },
   "1517783697": {
-    "researchedAt": "2026-11-04T20:57:44.833Z",
-    "verified": true,
+    "researchedAt": "2026-12-17T00:31:27.470Z",
+    "verified": false,
     "data": {
-      "verified": true,
+      "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "7.2 버전 '종말의 서막' 업데이트(11/4)로 신규 진입",
-      "summary": "호요버스가 11월 4일 7.2 버전 '종말의 서막'을 출시했으며, 일곱 국가가 티바트의 재앙에 맞서 모이는 신규 마신 임무와 스네즈나야 신규 지역이 핵심 콘텐츠다. 신규 픽업 캐릭터 발레리와 미탸, 한정 무기 별빛 계시 등이 함께 추가되어 복귀 및 신규 이용자 유입을 유도한 것으로 보인다. 다만 확인된 기사들은 업데이트 내용을 보도할 뿐 매출 순위 상승을 직접 분석하지 않으므로, 순위 변화와의 인과관계는 업데이트 시점과의 시간적 일치에 근거한 해석이다.",
-      "articles": [
-        {
-          "title": "티바트 덮친 '땅 신성화'…'원신', 7.2 버전 '종말의 서막' 11월 4일 업데이트 : 네이트 뉴스",
-          "url": "https://m.news.nate.com/view/20261026n37522"
-        },
-        {
-          "title": "원신 7.2 버전 「종말의 서막」 업데이트 안내 - 콘솔 정보 게시판",
-          "url": "https://bbs.ruliweb.com/news/board/1001/read/2365667"
-        }
-      ],
+      "short": "7.3 버전 신규 캐릭터·스토리·이벤트 업데이트가 진입 추정 원인",
+      "summary": "검색한 최신 한국어 기사 중 7.3 버전 「그녀가 사랑한 세상」 업데이트 직후 순위 변화를 직접 다룬 기사는 찾지 못했다. 기사에 나온 원신 순위 상승 사례는 과거 버전 업데이트 시점의 내용이라 이번 신규 진입 근거로 쓸 수 없다. 스토어 업데이트 내역상 신규 캐릭터(아나스타샤, 다니카), 신규 스토리, 신규 이벤트, 신규 성유물·무기·몬스터가 함께 추가되었으므로 이 대규모 컨텐츠 업데이트가 신규 진입의 가능성이 높은 원인으로 추정된다. 다만 매출 데이터와 업데이트의 직접적 인과는 확인되지 않았다.",
+      "articles": [],
       "icon": "https://play-lh.googleusercontent.com/YQqyKaXX-63krqsfIzUEJWUWLINxcb5tbS6QVySdxbS7eZV7YB2dUjUvX27xA0TIGtfxQ5v-tQjwlT5tTB-O=w128",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/I0Z2FnIYXmO9t0gZu7EaDTcAUmQ4K3IOK4x6LYeO6Q7SJYkx527Eh-nMLRJk5vB8oekU8XjEL3-B8Tc9rp7A2g=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphacay57fczJ7bEaVm-dv9iqnGoVuOT1ezKyvcteg0raKOT6MS0EPTqGanNXoZoiY3Fxlq2-bGUAX1ty5EJKkTwIR6zUkxk=w400",
         "https://play-lh.googleusercontent.com/jaOLiMjCC_YWo-7Pv2K6V3BO496uiINh0cgGgypMt1yPeXwtg-5COBXgsUAhMqoYrr9hGUwSgU9oIs0AYlh6=w400",
         "https://play-lh.googleusercontent.com/XzumMlNUnGEug9k63jEfFIkDhwHg3cMY7AEy7tZHyAE8bSawC0fnkOeovxs5ZkdfHfhFn83gsNnoF1NMmFODbw=w400",
         "https://play-lh.googleusercontent.com/lPjVj1ZV_8vDUI-nbwwU1zGUQjJOV48PEaD01P1M_30-of9vbnuliICLPXpoDGu-k_pXtZ05Wfk4P8Zyn7JDJqg=w400"
       ],
-      "video": "https://www.youtube.com/embed/gPFkDw6grZQ?vq=large&rel=0&autohide=1&showinfo=0",
+      "video": "https://www.youtube.com/embed/G9HbfIEsgtI?vq=large&rel=0&autohide=1&showinfo=0",
       "videoImage": "https://play-lh.googleusercontent.com/tshulrH3GhDi5kI-Ysq8XqvvugolD2ThbQJBRUko9vwa00PIuur5BJGukMRFIs9p4DXudQvTBLphawoTu6niGw=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact&hl=ko&gl=kr",
-      "recentChanges": "7.2 버전 「종말의 서막」 오픈!<br>[신규 캐릭터] 미탸, 발레리<br>[신규 지역] 신 키테시성, 날개 마루<br>[신규 스토리] 마신 임무 업데이트<br>[신규 이벤트] 버전 테마 이벤트 「티바트 방어전·하늘의 심판」, 단계성 이벤트 「쾅쾅 블록 격파」, 「투지 포착」<br>[신규 무기] 별빛 계시<br>[신규 몬스터] 고래 닻잡이<br>[별바다 세계 업데이트] 신규 별인형 코스튬 및 로비 추가<br>[일곱 성인의 소환 업데이트] 신규 캐릭터 카드 및 행동 카드 추가"
+      "recentChanges": "7.3 버전 「그녀가 사랑한 세상」 오픈!<br>[신규 캐릭터] 아나스타샤, 다니카<br>[신규 스토리] 마신 임무 업데이트<br>[신규 이벤트] 버전 테마 이벤트 「바람의 노래와 꽃의 이름」, 단계성 이벤트 「모의전·전략 대결」, 「이미지 비교 식별 연구」<br>[신규 성유물 세트] 창세의 유물, 옥빛 하늘 노래<br>[신규 무기] 은빛 백야, 봄의 파도<br>[신규 몬스터] 불가사리 키메라<br>[별바다 세계 업데이트] 신규 별인형 코스튬 및 로비 추가<br>[일곱 성인의 소환 업데이트] 신규 캐릭터 카드 및 행동 카드 추가"
     }
   },
   "1520354659": {
@@ -2946,61 +2973,37 @@
     }
   },
   "6745164499": {
-    "researchedAt": "2026-11-26T03:13:24.835Z",
+    "researchedAt": "2026-12-17T00:31:35.451Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "신규 오픈",
-      "short": "9월 10일 출시 후 5일 만에 iOS·구글 매출 1위 동시 달성",
-      "summary": "엔픽셀이 개발하고 스마일게이트가 퍼블리싱한 신작 MMORPG로, 9월 10일 출시 직후 애플 앱스토어 매출 1위에 올랐고 출시 닷새째인 9월 15일 구글 플레이 매출 1위도 차지했다. 성소에서 시간에 따라 소환권과 성장 재화를 얻는 구조와 접속하지 않아도 캐릭터가 성장하는 AI 모드가 이용자 선택을 끌어낸 것으로 보인다. 회사는 양대 마켓 1위를 기념해 10월 14일까지 골드와 성장 재화를 지급하는 보상 이벤트를 진행했고, 출시 직후 24개 서버가 모두 마감되는 등 이용자 몰림도 있었다.",
+      "short": "9/10 출시 후 5일 만에 양대 마켓 매출 1위, 현재 20위로 하락",
+      "summary": "스마일게이트 서비스, 엔픽셀 개발의 MMORPG '이클립스: 더 어웨이크닝'은 9월 10일 출시 직후 애플 앱스토어 매출 1위에 올랐고, 출시 5일 만인 9월 15일 구글 플레이 매출 1위까지 차지했다. 사전등록 100만 명 돌파, 출시 당일 24개 서버 전체의 캐릭터 생성 마감과 접속 대기열 등 높은 초반 관심이 상승 배경으로 보도됐다. 성소에서 시간에 따라 소환권과 성장 재화를 주는 구조와 자동 성장 AI 모드로 신규 유입을 노린 점도 언급됐다. 다만 이는 9월 중순 기준 1위 보도이며, 현재 20위로의 하락 원인은 이번 기사에서 확인되지 않았다.",
       "articles": [
         {
           "title": "'이클립스: 더 어웨이크닝', 구글·애플 매출 1위 달성",
           "url": "https://www.inven.co.kr/webzine/news/?news=320901"
         },
         {
-          "title": "‘이클립스’ 초반 흥행 질주…애플 이어 구글서도 매출 1위",
-          "url": "https://www.sportsworldi.com/newsView/20260915508159?OutUrl=google"
-        },
-        {
-          "title": "신작 MMORPG '이클립스', 양대 마켓 매출 1위",
-          "url": "https://www.inven.co.kr/webzine/news/?news=321124"
-        },
-        {
           "title": "스마일게이트 '이클립스', 매출 1위 휩쓴 비결 두 가지",
           "url": "https://www.gameple.co.kr/news/articleView.html?idxno=216482"
         },
         {
-          "title": "양대 마켓 1위 올라선 '이클립스', 빠른 라이브 소통·서버 증설로 흥행 가속",
-          "url": "https://www.playforum.net/news/articleView.html?idxno=635356"
+          "title": "양대 마켓 매출 1위 '이클립스'... 낮은 평점은 '숙제'",
+          "url": "http://www.gamey.kr/news/articleView.html?idxno=3018706"
         },
         {
-          "title": "스마일게이트 ‘이클립스’, 출시 5일 만에 양대 마켓 매출 정상",
-          "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=254627"
-        },
-        {
-          "title": "스마일게이트 ‘이클립스’, 초반 흥행 성공…출시 5일만에 양대 마켓 매출 1위",
+          "title": "스마일게이트 '이클립스', 초반 흥행 성공…출시 5일만에 양대 마켓 매출 1위",
           "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=89255"
-        },
-        {
-          "title": "스마일게이트 '이클립스', 구글-애플 양대 앱 마켓 매출 1위 달성",
-          "url": "https://thetracker.co.kr/View.aspx?No=4227918"
-        },
-        {
-          "title": "[투데이e코노믹] 스마일게이트 ‘이클립스’, 구글·애플 양대 마켓 매출 1위",
-          "url": "https://www.todayeconomic.com/news/article.html?no=32132"
-        },
-        {
-          "title": "이클립스, 구글·애플 매출 동시 1위…스마일게이트 이용자 보상 나선다",
-          "url": "https://www.news33.net/news/articleView.html?idxno=118002"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/JhepoyYDmabwj5ffSFC3cyfAdllyeIdHzSW5a3i_nlzsahXojL7S57JR1_RlYYkRh02OXzZM6K1s9KWnd-1Mpw=w128",
       "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYmCUZwJXW7zdPP-FcqjEwnpT5gPjyKFLw4gPkG-347HfdoTwqRNiQhPvejXpecRM_EVq4jSYBwllZknzMCYXdarSC1Wg=w400",
         "https://play-lh.googleusercontent.com/rLIO81TwTexfZ9oRuKRQv-cqlMbTKktb_547juZzjuaN0hvmYteIv1eXLvAt3x0G1KgUG81Vh7AfrRB0uJ447JE=w400",
-        "https://play-lh.googleusercontent.com/cWWjWct-Cv7cZwUQ1wYHpBcxiE1lzSLxsVA8dm_Ph3rCfRbpu1K0oCaUFt9OOVYOAwZKJ8T72bMfzkA7WWDFSds=w400",
         "https://play-lh.googleusercontent.com/NA4acXdDt4pcrD9guMBfWz2WyzFFLISm1Bvs70S323IGLC3PWI1AlyTDRQInZ5EZSDcR0jUbotBd8XnDmNA5=w400",
-        "https://play-lh.googleusercontent.com/5EnLSAVNAme1qxQY_hCLVU9jdiih2hb1XgHiC7JPVjs02r45rt0BPH3axKSoQ1IsoY2_f4iKn_lZlLFW2arL=w400"
+        "https://play-lh.googleusercontent.com/x2otcvf8KSU3iQEMtfjI-4AqhCChQqBG6Y0BvXHaewaTortFOkg3Fhcim-PbrQXOw05o9N2pQHHQCRpQK5-18lk=w400"
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.smilegate.eclipse.stove.google&hl=ko&gl=kr",
@@ -3042,20 +3045,20 @@
     }
   },
   "6504389641": {
-    "researchedAt": "2026-12-10T00:32:13.637Z",
+    "researchedAt": "2026-12-17T00:32:20.323Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "컨텐츠 업데이트",
-      "short": "100일 페스타·신규 길드 콘텐츠 등 업데이트 효과로 상승",
-      "summary": "서비스 100일을 앞두고 시작된 '100일 페스타'와 신규 콘텐츠·출석 미션 이벤트가 상승을 이끈 것으로 보도되었습니다. 이 기사는 구글 플레이 매출 2위(11월 14일 이후) 기준이며, 앱스토어 13계단 상승과 9위라는 수치는 직접 확인되지 않았습니다. 스토어 업데이트 내역의 공성전 개편, 항아리 상인, 오디세이아 기능 추가 등도 같은 흐름의 근거로 볼 수 있습니다.",
+      "short": "연말 크리스마스 던전·시즌 이벤트 추가로 매출 순위 상승",
+      "summary": "컴투스는 16일 '제우스: 오만의 신'에 크리스마스 특별 던전 '얼어붙은 성탄의 정원'을 추가하고 시즌 이벤트를 진행한다고 발표했다. 기사에 따르면 게임은 8월 출시 직후 18시간 만에 국내 구글 플레이와 앱스토어 매출 1위에 올랐고, 이번 연말 업데이트는 초기 흥행을 장기 흥행으로 잇기 위한 콘텐츠 확충의 일환이다. 스토어 업데이트 내역에 있는 크리스마스 특별 의상 스킨, '무한의 탑'·'시련의 전당' 확장, 점령전 룰 개편 등도 같은 흐름으로 볼 수 있다. 다만 이 기사는 순위 변동 수치를 직접 다루지 않으므로, 13계단 상승의 정확한 원인은 연말 콘텐츠 추가가 주된 요인일 가능성이 높다는 수준으로 해석해야 한다.",
       "articles": [
         {
-          "title": "구글 플레이 스토어 매출 2위 제우스 오만의 신 100일 페스타 흥행",
-          "url": "https://www.sano.co.kr/%EA%B5%AC%EA%B8%80-%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%8A%A4%ED%86%A0%EC%96%B4-%EB%A7%A4%EC%B6%9C-2%EC%9C%84-%EC%A0%9C%EC%9A%B0%EC%8A%A4-%EC%98%A4%EB%A7%8C%EC%9D%98-%EC%8B%A0-100%EC%9D%BC-%ED%8E%98"
+          "title": "크리스마스에도 신들의 전쟁 계속···컴투스 '제우스: 오만의 신' 연말 업데이트",
+          "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262436"
         }
       ],
-      "icon": "https://play-lh.googleusercontent.com/Cn3mFHKMLbpjEBSZGiCKysZpRKXYNm5CH4vGFBLUMpWtZ7gk_2ONDoqAfJ6OIh_V-Lm3d8uZOmzKoAFdQxW4=w128",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaBThz2Y9BLZ2pX-XA4W2wY3UHruxTu5a6tW3Va47Rp7vlqbCskfa1AjBkRtXwMLX9qfDv7CPgKsS69S4jl2EmrPqEQN6J2=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/4p7o8ypOMMsxlVT7JlKapxVC3F7KVyLpgXf-AL3FYZvcF6GDNPEYXReAYZqFqCtkTTsK2UsDDd8B_rwtTdp1aA=w400",
         "https://play-lh.googleusercontent.com/TWBVQGor988tWjH0G-_pNHJmPLSo06RP4vFFuA1gs4JaXZmOvRV9EPN6Fc8zH8fFnwLZ3AppCvhKEKyMFxI3=w400",
@@ -3065,29 +3068,33 @@
       "video": "https://www.youtube.com/embed/7CChdbzWqyk?vq=large&rel=0&autohide=1&showinfo=0",
       "videoImage": "https://play-lh.googleusercontent.com/ao3XuPoyYHucR0I2z38AieWX6CDhjtz5jzET1UbPTnob_9WGgqN7IKCGqaEns0F9xYAlXboKMrOgLtjpyAMp=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.com2us.es.android.google.kr.normal&hl=ko&gl=kr",
-      "recentChanges": "[신규 콘텐츠]<br>- 신규 아티팩트 및 장착 슬롯 추가<br>- 영웅 &#39;축성&#39; 추가<br><br>[콘텐츠 확장 및 개선]<br>- &#39;공성전&#39; 길드 맞대결 방식 및 입찰 기준 개편<br>- &#39;항아리 상인&#39; 상시 배치 및 보스 소환 항아리 추가<br>- &#39;아카디아 제전&#39; 난이도 조절 기능 추가<br>- &#39;오디세이아&#39; 이전 기록 및 보상 확인 기능 추가<br>- 아티산 제작 품목 추가<br><br>[편의성 및 기능 개선]<br>- 성장 현황 &#39;성장도 비교&#39; 기능 추가<br>- &#39;서사시&#39; 편의 기능 개선<br>- &#39;길드 레이드&#39; 정보 안내 추가<br>- AI 모드 자동 분해 기준 개선<br><br>[버그 수정 및 개선]<br>- 일부 상황에서 게임이 종료되던 현상 수정<br>- 기타 확인된 오류 및 UI 표기 수정<br><br>여러분의 많은 관심과 기대 부탁드립니다."
+      "recentChanges": "[신규 콘텐츠]<br>- 크리스마스 이벤트 던전 &#39;얼어붙은 성탄의 정원&#39; 오픈<br>- 의상 스킨 시스템 및 &#39;크리스마스 특별 의상 스킨&#39; 추가<br><br>[콘텐츠 확장 및 개선]<br>- &#39;무한의 탑&#39; 콘텐츠 확장<br>- &#39;시련의 전당&#39; 신규 시즌 오픈<br>- &#39;점령전&#39; 중 적대 판정 룰 개편<br><br>[편의성 및 기능 개선]<br>- 의상 액세서리 표시 및 숨기기 기능 추가<br>- 콘텐츠 현황판 길드 콘텐츠 일정 추가<br>- 서브 퀘스트 진행 현황 표시 추가<br><br>[버그 수정 및 개선]<br>- 일부 상황에서 게임이 종료되던 현상 수정<br>- 기타 확인된 오류 및 UI 표기 수정<br><br>여러분의 많은 관심과 기대 부탁드립니다."
     }
   },
   "6758975161": {
-    "researchedAt": "2026-12-10T00:32:36.220Z",
-    "verified": false,
+    "researchedAt": "2026-12-17T00:32:14.215Z",
+    "verified": true,
     "data": {
-      "verified": false,
+      "verified": true,
       "category": "컨텐츠 업데이트",
-      "short": "12월 겨울 타바로 업데이트·이세 서버 오픈 (추정)",
-      "summary": "12월 2일 신규 서버 '이세'가 열리고 겨울 테마의 '타바로 마을', 신규 생활형 콘텐츠 '타바로 온천', 전래동화 콘텐츠 '의좋은 형제'가 추가되었다. 이에 맞춰 커피베이 제휴 이벤트와 온천 연계 경품 이벤트도 진행되었다. 다만 찾은 기사들은 업데이트 내용만 다루고 있고, 이 업데이트가 8계단 상승의 직접 원인이라고 명시한 기사는 없어 순위 상승 원인은 스토어 업데이트 내역에 근거한 추정이다.",
+      "short": "18일 도술 시스템 개선 업데이트 후 양대 마켓 매출 1위",
+      "summary": "카카오게임즈에 따르면 11월 18일 진행된 도술 시스템 개선 업데이트가 순위 상승의 주된 계기로 꼽힌다. 도술 강화 초기화와 돌파 교체 기능이 추가되고 장비·가호·도술 돌파에 천장 시스템이 도입되어 성장 부담을 줄였다. 이 업데이트 이후 애플 앱스토어에서 1위에 올랐고, 구글 플레이에서도 매출 1위를 기록했다. 다만 제공된 스토어 업데이트 내역의 연단술, 환영비무, 눈싸움 콘텐츠는 검색된 기사에서 확인되지 않았다.",
       "articles": [
         {
-          "title": "도깨비의세계, 2일 신규 서버 이세 오픈",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324056"
+          "title": "도술 개편 효과, 도깨비의세계 구글·애플 매출 1위 달성",
+          "url": "https://www.gamemeca.com/view.php?gid=1783853"
         },
         {
-          "title": "온천 버프에 곤장대까지, '도깨비의세계' 겨울 업데이트",
-          "url": "https://www.thisisgame.com/articles/433722"
+          "title": "도깨비의세계, 도술 시스템 개선 당일 앱스토어도 1위…출시 한 달 만에 양대 마켓 정상",
+          "url": "https://www.wikitree.co.kr/articles/1176115"
         },
         {
-          "title": "카카오게임즈 '도깨비의세계', 신규 서버 '이세' 추가",
-          "url": "https://zdnet.co.kr/view/?no=20261202133229"
+          "title": "카카오게임즈 '도깨비의세계', 양대 앱마켓 매출 1위…게임대상 우수상까지",
+          "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=305386"
+        },
+        {
+          "title": "도깨비의세계, 양대 마켓 매출 순위 1위 기록",
+          "url": "https://www.inven.co.kr/webzine/news/?news=323563"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/PJFxzucCQHWQZBZnyvLp3IDp4G70W2o_AlXxVIRSn_pB66f-STd4yFDJNGJ5clJDKi9DK8jcn-D9Tq0L5pRz=w128",
@@ -3099,7 +3106,7 @@
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.kakaogames.dokkaebi&hl=ko&gl=kr",
-      "recentChanges": "겨울 타바로 업데이트, 전래동화 &#39;의좋은 형제&#39; 오픈"
+      "recentChanges": "연단술 시스템, 환영비무 및 눈싸움 콘텐츠 추가"
     }
   },
   "6793854765": {
@@ -3133,33 +3140,37 @@
     }
   },
   "com.smilegate.eclipse.stove.google": {
-    "researchedAt": "2026-10-28T19:55:37.825Z",
+    "researchedAt": "2026-12-17T00:32:01.178Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "신규 오픈",
-      "short": "출시 5일차 구글 매출 1위, 가벼운 MMO 설계와 기념 이벤트",
-      "summary": "엔픽셀이 개발하고 스마일게이트가 서비스하는 이 MMORPG는 9월 10일 출시 직후 애플 앱스토어 매출 1위에 올랐고, 출시 5일째인 9월 15일 구글 플레이 매출 1위까지 차지했다. 접속과 경쟁 부담을 낮춘 'MMO라이트' 전략이 초기 유입과 매출로 이어졌다는 분석이 나온다. 스마일게이트는 10월 14일까지 접속 보상(천만 골드와 성장 재화)을 제공했고, 9월 16일에는 신규 월드 '벨제라'를 열었다. 9월 14일 개발자 라이브 방송에서 근거리 클래스 전투 조정과 월드 보스 난이도 완화 등 개선 방향도 공개됐다.",
+      "short": "9/10 출시 후 앱스토어·구글 매출 1위, 기념 보상 진행",
+      "summary": "이 게임은 9월 10일 출시 직후 애플 앱스토어 매출 1위에 올랐고, 출시 5일 만인 9월 15일 구글 플레이 매출 1위도 차지했다. 개발은 엔픽셀이 맡고 스마일게이트가 서비스하며, 회사는 양대 마켓 1위를 기념해 9월 14일까지 성장 재화와 골드를 지급했다. 핵심 콘텐츠인 '성소'가 시간에 따라 소환권과 성장 재화를 주고, 접속하지 않아도 성장하는 'AI 모드'가 이용자 호응을 얻은 것으로 보인다. 신규 월드 '벨제라'도 9월 16일 열렸다.",
       "articles": [
         {
-          "title": "신작 MMORPG '이클립스', 양대 마켓 매출 1위",
-          "url": "https://www.inven.co.kr/webzine/news/?news=321124"
+          "title": "'이클립스: 더 어웨이크닝', 구글·애플 매출 1위 달성",
+          "url": "https://www.inven.co.kr/webzine/news/?news=320901"
         },
         {
-          "title": "출시 5일 만에 양대 마켓 정상…스마일게이트 '이클립스' 구글 매출 1위",
-          "url": "https://m.news.nate.com/view/20260915n18341"
+          "title": "‘이클립스: 더 어웨이크닝’, 국내 양대 앱 마켓 매출 1위 달성",
+          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=308408"
         },
         {
-          "title": "'MMO라이트' 통했다…스마일게이트 '이클립스', 출시 5일 만에 양대 마켓 1위",
-          "url": "https://m.news.nate.com/view/20260915n31235"
+          "title": "스마일게이트 '이클립스', 출시 5일 만에 양대 앱마켓 매출 1위",
+          "url": "https://m.news.nate.com/view/20260915n20393"
+        },
+        {
+          "title": "[주간 핫 게임] 이클립스·제우스, 모바일 매출 1~2위 싹쓸이",
+          "url": "http://www.gamey.kr/news/articleView.html?idxno=3018736"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/JhepoyYDmabwj5ffSFC3cyfAdllyeIdHzSW5a3i_nlzsahXojL7S57JR1_RlYYkRh02OXzZM6K1s9KWnd-1Mpw=w128",
       "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYmCUZwJXW7zdPP-FcqjEwnpT5gPjyKFLw4gPkG-347HfdoTwqRNiQhPvejXpecRM_EVq4jSYBwllZknzMCYXdarSC1Wg=w400",
         "https://play-lh.googleusercontent.com/rLIO81TwTexfZ9oRuKRQv-cqlMbTKktb_547juZzjuaN0hvmYteIv1eXLvAt3x0G1KgUG81Vh7AfrRB0uJ447JE=w400",
-        "https://play-lh.googleusercontent.com/cWWjWct-Cv7cZwUQ1wYHpBcxiE1lzSLxsVA8dm_Ph3rCfRbpu1K0oCaUFt9OOVYOAwZKJ8T72bMfzkA7WWDFSds=w400",
         "https://play-lh.googleusercontent.com/NA4acXdDt4pcrD9guMBfWz2WyzFFLISm1Bvs70S323IGLC3PWI1AlyTDRQInZ5EZSDcR0jUbotBd8XnDmNA5=w400",
-        "https://play-lh.googleusercontent.com/5EnLSAVNAme1qxQY_hCLVU9jdiih2hb1XgHiC7JPVjs02r45rt0BPH3axKSoQ1IsoY2_f4iKn_lZlLFW2arL=w400"
+        "https://play-lh.googleusercontent.com/x2otcvf8KSU3iQEMtfjI-4AqhCChQqBG6Y0BvXHaewaTortFOkg3Fhcim-PbrQXOw05o9N2pQHHQCRpQK5-18lk=w400"
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.smilegate.eclipse.stove.google&hl=ko&gl=kr",
@@ -3220,13 +3231,13 @@
     }
   },
   "6479970832": {
-    "researchedAt": "2026-10-30T19:44:27.084Z",
+    "researchedAt": "2026-12-17T00:31:48.601Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "최신 원인 미확인; 스토어 업데이트는 오류 수정뿐",
-      "summary": "검색된 한국어 기사는 모두 2024년 출시 직후의 다운로드·매출 성과를 다뤘고, 현재 App Store 매출 29위 신규 진입의 원인을 설명하는 최신 기사는 찾지 못했습니다. 스토어 최근 업데이트 내역도 '일부 오류 수정'뿐이라 신규 진입을 뒷받침할 콘텐츠나 이벤트 정보가 확인되지 않습니다. 따라서 원인은 확정할 수 없으며, 이벤트 공지나 확장팩 출시 여부를 추가로 확인해야 합니다.",
+      "short": "원인 미확인: 최근 업데이트는 '일부 오류 수정'뿐, 기사 근거 없음",
+      "summary": "검색된 한국어 기사는 2024년 출시 직후 흥행, 2025년 12월 홀리데이 이벤트, 2026년 5월 확장팩 '진격 패러독스' 관련 상승 보도였고, 현재 App Store 신규 진입 36위의 원인을 직접 설명하는 기사는 찾지 못했다. 스토어 최근 업데이트 내역도 '일부 오류 수정'뿐이라 신규 진입의 구체적 계기를 확정할 근거가 없다. 따라서 원인은 미확인으로 두며, 추가 확인을 위해 최근 이벤트나 프로모션 공지를 살펴볼 필요가 있다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/p_05nasYCOpKzbj4n-j6qFrWRu5mb4oBFiulf9kc-SdLssRKbIqIt8u-XkI2R07vfHh0KE_Vr4L8R0l7c3JTWw=w128",
       "screenshots": [
@@ -3413,38 +3424,30 @@
     }
   },
   "com.kakaogames.odin": {
-    "researchedAt": "2026-11-26T03:13:55.899Z",
+    "researchedAt": "2026-12-17T00:32:28.499Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "컨텐츠 업데이트",
-      "short": "11/25 무한의 탑 전면 개편·블랙프라이데이 이벤트 영향 추정",
-      "summary": "카카오게임즈는 11월 25일 '무한의 탑'을 전면 개편해 모든 층을 보스전으로 바꾸고 최고 층수를 확장했으며, 최대 4인 협력 도전을 도입했다. 같은 시점에 블랙프라이데이 7일 출석 이벤트(12월 23일까지)와 특별 미션·핫타임(12월 9일까지)을 열어 소환권과 펫 쿠폰 등을 지급했다. 기사에서 구글 매출 순위 상승과의 직접적 인과는 확인되지 않았으므로, 업데이트와 이벤트 시기를 근거로 한 추정이다.",
+      "short": "듀얼 슈터 신규 클래스 업데이트 기대로 구글 매출 반등",
+      "summary": "더게임스데일리 보도에 따르면 이 게임은 지난달 구글 매출 27위에서 이달 2일 10위로 올라섰고, 이후 밀리기도 했으나 10일부터 다시 상승세를 보여 톱10 진입을 노리고 있다. 기사는 신규 클래스 듀얼 슈터 업데이트가 예정되어 있다는 점을 언급하며, 새 클래스가 도입될 때마다 이 게임의 순위가 뚜렷하게 반등해 왔다고 설명한다. 다만 이는 기사 시점의 전망이며, 현재 12위라는 수치를 직접 확인한 자료는 찾지 못했다.",
       "articles": [
         {
-          "title": "더 높은 곳으로, 오딘: 발할라 라이징 무한의 탑 전면 개편",
-          "url": "https://www.gamemeca.com/view.php?gid=1784163"
-        },
-        {
-          "title": "오딘 발할라 라이징, 무한의 탑 전면 개편",
-          "url": "https://www.inven.co.kr/webzine/news/?news=323827"
-        },
-        {
-          "title": "'오딘: 발할라 라이징', '무한의 탑' 전 층 보스전 개편…최종 보스 영겁의 오딘 등장",
-          "url": "https://m.news.nate.com/view/20261125n38845"
+          "title": "카카오게임즈 모바일 주요작들 잇따라 순위 반등",
+          "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408598"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/65JquVIM391Il8M5oXrUzwTOFvFn72Yef4EJGWLBp190MflgritBJqiMuSjoK_ZeA2jF53OV9rRNgAXRm8_scQ=w128",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/407nGpW-m-cP-DrLhfADkFveWiVitELylkVFbjKzUjQYy7dhaMAB5o7_iNd_biomnGkujj5ktBNNlgNyjm6Mqw=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZlSx1dv-dIV0Jh5nCgfr-DwXcljQ1idyUyT6bT7lko5h5Voro5F8tNoJuXgRn47FMKfS0eQH5K2f7FtOS64hehGif77-2S=w400",
         "https://play-lh.googleusercontent.com/za7D-AXxneD1pjLB_8_gQ8bx5TfjSMQilcK7ootEb9F4ixCDj65CKcpDdUmsvLyXBUxiXR_U2xYuNwfZjymzfg=w400",
         "https://play-lh.googleusercontent.com/7rKrjWCI3jaL8kwpQgRiB1lnKkgOE_yNUrCZJ9SerM8caM-nCwN3dwyyg_7PceptOp9OR8EiwYeGKjBa_EyrXQ=w400",
         "https://play-lh.googleusercontent.com/5VFf5rmfCYUV2kbLf0QXhX2fPR6Yg6kO1nf334gGwgd7nI6TAiHvNj-xikIFbs0dJrz5RHg3p3Ny4uXWMnN6dFc=w400"
       ],
-      "video": "https://www.youtube.com/embed/MRghUoLn8X0?vq=large&rel=0&autohide=1&showinfo=0",
-      "videoImage": "https://play-lh.googleusercontent.com/8kVZOwAUe4a6vFgzEo0yLtLrbQKQlD_G_Ph6NVKToE2UI3qd7zCKLII3DLtcgoUvZfle2GqoHEorJL_fUzDXRw=w480",
+      "video": "https://www.youtube.com/embed/QbTTz4E9-qg?vq=large&rel=0&autohide=1&showinfo=0",
+      "videoImage": "https://play-lh.googleusercontent.com/pcsb/AEecphYGZ-mhLHRTd-XvXM-joIm-6Qs1KQEQctsZiTvHfm9_sR0x2QViwhDPZXb1yIqxYhTdjbA8hWyF-2F9MuYci6tQgX2pew=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.kakaogames.odin&hl=ko&gl=kr",
-      "recentChanges": "오류 수정 및 서비스 안정화"
+      "recentChanges": "- 신규 전직 클래스 &#39;듀얼 슈터&#39; 업데이트<br>- 크리스마스 던전, 외형 아바타, 외형 탈 것 업데이트<br>- 편의성 기능 추가<br>- 오류사항 수정 및 시스템 개선"
     }
   },
   "6499562253": {
@@ -5149,13 +5152,13 @@
     }
   },
   "com.hollywood.merge": {
-    "researchedAt": "2026-12-08T00:32:06.943Z",
+    "researchedAt": "2026-12-17T00:32:47.393Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "에피소드 79 오픈·크리스마스 패스 등 콘텐츠 공개가 매출 상승 추정",
-      "summary": "검색에서 이 게임의 순위 상승 원인을 직접 다룬 최신 한국어 기사는 찾지 못했다. 스토어 업데이트 내역상 에피소드 79 오픈, 12월 4일 크리스마스 패스 오픈, 12월 8일 스티커 이벤트, 12월 10일 펫 카페 오픈이 이어지고 있어 신규 콘텐츠와 이벤트 공개가 매출 상승의 배경일 가능성이 있다. 다만 이는 업데이트 일정에 근거한 추정이며 매출 데이터로 확인된 인과관계는 아니다.",
+      "short": "에피소드 79·펫 카페 등 콘텐츠 추가로 6계단 상승 추정",
+      "summary": "검색에서는 이 게임의 순위 상승을 직접 다룬 한국어 기사를 찾지 못했다. 스토어 업데이트 내역 기준으로 에피소드 79 오픈과 스튜디오 오픈 임박 소식, 12월 4일 크리스마스 패스, 12월 8일 스티커 이벤트, 12월 10일 펫 카페 오픈이 확인된다. 따라서 신규 콘텐츠와 이벤트가 연달아 공개된 점이 매출 순위 상승의 주된 추정 원인이다. 다만 이는 업데이트 일정에 근거한 추정이며 실제 매출 집계 원인은 확인되지 않았다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/5mzN7_uKeXNnloF-zlXGxiwKuepToEdRwbFUK_aQqk7ORLUGPsMwQK__J9IL9DBMWty-zuLvZ4FYHikK2xCttIw=w128",
       "screenshots": [
@@ -5302,33 +5305,33 @@
     }
   },
   "6673894896": {
-    "researchedAt": "2026-12-10T00:31:55.072Z",
+    "researchedAt": "2026-12-17T00:32:08.406Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "신규 오픈",
-      "short": "11/26 정식 출시 후 구글 매출 3일 만에 1위, 신작 흥행",
-      "summary": "넥슨 퍼블리싱, 그레이게임즈 개발의 MMORPG '템빨: 오버기어드'가 11월 26일 한국·대만·홍콩·마카오에서 정식 출시된 뒤 국내 구글플레이 매출 순위가 첫날 20위권, 이튿날 5위, 28일 3위로 오르다 출시 3일 만인 29일 1위에 올랐다. 카카오페이지 웹소설·웹툰 합산 14억 조회수의 원작 인지도가 초기 이용자 유입을 도왔고, 장비 제작·무기 개조·갓 핸드 전투 등 장비 중심 성장 구조가 매출로 이어진 것으로 분석된다. 다만 출시 초기 패키지와 소환 상품 구매가 집중된 영향이 있어 몇 주 뒤 이용자 유지 여부는 지켜봐야 한다는 평가도 있다.",
+      "short": "11/26 정식 출시 후 3일 만에 구글 매출 1위, 신작 흥행",
+      "summary": "넥슨이 11월 26일 한국·대만·홍콩·마카오에 출시한 MMORPG 신작으로, 출시 사흘 만인 29일 구글플레이 매출 1위에 올랐습니다. 원작 IP의 인지도와 장비 중심 성장 구조가 초기 유입과 결제로 이어졌다는 분석이 나오며, 신작 MMORPG 특유의 초기 패키지·소환 상품 구매 집중이 순위 급등을 이끈 것으로 보입니다. 다만 기사들이 주로 구글플레이 기준이고, 앱스토어 순위 46위는 출시 첫날 기록으로 언급되어 현재 앱스토어 20계단 상승 자체를 직접 설명하는 자료는 확인되지 않았습니다. 개발사는 기사에 따라 그레이게임즈이며 넥슨은 서비스·퍼블리싱을 맡은 것으로 보도되었습니다.",
       "articles": [
-        {
-          "title": "출시 3일 만에 구글 매출 1위…'템빨: 오버기어드' 이름처럼 장비에 힘줬다",
-          "url": "https://www.playforum.net/news/articleView.html?idxno=635976"
-        },
-        {
-          "title": "넥슨 '템빨: 오버기어드', 출시 3일 만에 구글플레이 매출 1위",
-          "url": "https://www.playforum.net/news/articleView.html?idxno=635967"
-        },
         {
           "title": "[템빨 오버기어드] 이 정도 인기에 1등 못 하면 섭하지",
           "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=113522"
         },
         {
-          "title": "넥슨 '템빨: 오버기어드' 흥행 질주...신흥 MMORPG 삼국지 개막",
-          "url": "https://www.techm.kr/news/articleView.html?idxno=157885"
+          "title": "넥슨 ‘템빨: 오버 기어드’ 구글 매출 1위 등극",
+          "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408290"
         },
         {
-          "title": "웹툰 14억 뷰가 게임으로…넥슨 '템빨: 오버기어드', 출시 사흘 만에 매출 1위",
-          "url": "https://www.dailyt.co.kr/newsView/dlt202612080010"
+          "title": "[주말 단신] 템빨: 오버기어드, 출시 3일 만에 구글 매출 1위 달성",
+          "url": "https://www.gameinsight.co.kr/news/articleView.html?idxno=37026"
+        },
+        {
+          "title": "출시 3일 만에 구글 매출 1위…‘템빨: 오버기어드’ 이름처럼 장비에 힘줬다",
+          "url": "https://www.playforum.net/news/articleView.html?idxno=635976"
+        },
+        {
+          "title": "넥슨 '템빨: 오버기어드' 흥행 질주...신흥 MMORPG 삼국지 개막",
+          "url": "https://www.techm.kr/news/articleView.html?idxno=157885"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/jNivD4knkGvjNEsD8m_FINuY6vc8rdEPSTIpfdJ0xBtkTXvO1-Xo2LBgfnnL83Aa54RHuiL6OiylXkCAh1Navw=w128",
@@ -5340,7 +5343,7 @@
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.nexon.overgeared&hl=ko&gl=kr",
-      "recentChanges": "버그 및 오류 개선<br>신규 던전 추가"
+      "recentChanges": "버그 및 오류 수정<br>편의성 개선"
     }
   },
   "com.ncsoft.aion2": {
@@ -5850,24 +5853,28 @@
     }
   },
   "com.netmarble.thered": {
-    "researchedAt": "2026-12-13T00:31:10.393Z",
+    "researchedAt": "2026-12-17T00:32:53.858Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "출시 초반 매출 1위 기사 확인, 현재 12계단 상승 원인은 미확인",
-      "summary": "검색된 기사는 2025년 8~9월 출시 직후의 매출 1위(구글·애플 양대 마켓, 국내 모바일 매출 1위) 보도와 출시 기념 보상, 과도한 광고 집행을 다룹니다. 현재 기준 12계단 상승의 직접적 원인(업데이트, 이벤트, 콜라보 등)을 설명하는 최신 기사는 찾지 못했습니다. 따라서 이번 상승 원인은 확인되지 않았으며, 스토어 업데이트 내역(recentChanges)을 확보해 검증할 필요가 있습니다.",
+      "short": "최신 5계단 상승 원인 기사 미확인, 출시 초기 흥행 기사만 확인",
+      "summary": "검색된 기사는 뱀피르가 2025년 8월 26일 출시 직후 구글·애플 매출 1위를 기록하고 국내 매출 1위에 오른 흥행 배경을 다룬다. 다만 이 기사들은 출시 초기 기간을 다루며, 현재 Google 매출 44위로 5계단 오른 이유를 설명하지 않는다. 따라서 이번 상승의 직접 원인은 확인되지 않았고, 제공된 recentChanges 등 스토어 업데이트 내역으로 별도 검증이 필요하다.",
       "articles": [
         {
-          "title": "넷마블 '뱀피르', 구글과 애플 매출 순위 동시 1위 달성 - 게임뷰",
+          "title": "넷마블 '뱀피르', 구글과 애플 매출 순위 동시 1위 달성",
           "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=51461"
         },
         {
-          "title": "\"광고 3배 쏟아부은 '뱀피르', 8년 장수 '리니지M' 꺾고 1위 등 - 게임와이(GameY)",
-          "url": "http://www.gamey.kr/news/articleView.html?idxno=3014567"
+          "title": "'뱀파이어 열풍'...넷마블 '뱀피르', 출시 9일 만에 양대마켓 매출 1위 석권",
+          "url": "https://news.nate.com/view/20250904n38536"
         },
         {
-          "title": "넷마블 '뱀피르', 매출 1위-하반기 우수게임 수상 '겹경사' - Daily e-sports",
+          "title": "'뱀피르' 흥행세 힘입어 MMO 매출 선두 탈환",
+          "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=400082"
+        },
+        {
+          "title": "넷마블 '뱀피르', 매출 1위-하반기 우수게임 수상 '겹경사'",
           "url": "https://www.dailygame.co.kr/view.php?ud=20251014121628716021ad998911_26"
         }
       ],
