@@ -12449,8 +12449,135 @@
   "6835616314": {
     "released": "2026.11.18",
     "developer": "Roman Shkredov",
-    "country": null,
+    "country": "RU",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/d9/46/d9d9464d-f025-8008-a103-6528fe6cfac6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
     "source": "apple"
+  },
+  "com.myxznskr.gp": {
+    "released": "2026.12.04",
+    "developer": "Miaowu Culture",
+    "country": "CN",
+    "icon": "https://play-lh.googleusercontent.com/NFutI0LIEjbSnZE3c492-e4E83LVPofzG4eiW--Ci0Wfrm2X89qOrfYxuRk8h3MKxyItDrn9Tx6sDA6zThA1LQ=w48",
+    "source": "google"
+  },
+  "one:mlb9이닝스27": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/26/IF142158856020090629182843/0000780131/ko/img/original/0000780131_20261126110233.png",
+    "released": "2025.01.23",
+    "developer": "(주)컴투스",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "MLB 9이닝스 27"
+  },
+  "one:퍼니싱그레이레이븐": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202512/23/SE202408011919593810064466/0000754709/ko/img/original/0000754709_20251223072918.jpg",
+    "released": "2021.07.07",
+    "developer": "KURO TECHNOLOGY (HONG KONG) CO., L'''",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "퍼니싱:그레이 레이븐"
+  },
+  "one:은밀한0교시": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/06/SE202511171343201270067615/0001007177/ko/img/original/0001007177_20261106191415.png",
+    "released": "2026.12.17",
+    "developer": "K&GAMES",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "은밀한 0교시"
+  },
+  "one:갓용사키우기": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/16/SE202610141131175710070974/0001012557/ko/img/original/0001012557_20261116165721.png",
+    "released": "2026.12.17",
+    "developer": "SKYROCKET CO., LIMITED",
+    "country": "HK",
+    "source": "kr-onestore",
+    "title": "갓용사 키우기"
+  },
+  "one:도깨비소환첫눈의서약": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202612/01/SE202611251308523420072391/0001013533/ko/img/original/0001013533_20261201181303.jpg",
+    "released": "2026.12.17",
+    "developer": "Sany Game Limited",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "도깨비 소환: 첫눈의 서약"
+  },
+  "one:삼국지신마전": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202608/31/SE202506271147171890066796/0001008664/ko/img/original/0001008664_20260831155038.jpg",
+    "released": "2026.12.17",
+    "developer": "ASCENDANT TECHNOLOGY HOLDINGS C",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "삼국지 신마전"
+  },
+  "one:ji": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202605/21/SE202605200836184270069040/0001006016/ko/img/original/0001006016_20260521202342.png",
+    "released": "2026.05.20",
+    "developer": "",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "Jー』ニ---」ーーーー~う~エーIチー"
+  },
+  "one:섹스타닷넷더무비이제는08영상의": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/05/SE202307251506337130062051/0001006409/ko/img/original/0001006409_20260605204405.png",
+    "released": "2026.08.28",
+    "developer": "adultfactory19",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "섹스타닷넷 더 무비: 이제는 08영상의"
+  },
+  "one:이세계팬티스타킹": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/07/SE201605041439053790009663/0001014162/ko/img/original/0001014162_20261207202238.png",
+    "released": "2026.12.16",
+    "developer": "주식회사 스노우파이프",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "이세계 팬티스타킹"
+  },
+  "gal:에이펙스걸스": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202506/27/SE202204180947080170058747/0000778737/ko/img/original/0000778737_20250627154124.png",
+    "released": "2025.01.08",
+    "developer": "네오리진",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "에이펙스 걸스"
+  },
+  "gal:로드모바일듄의생존": {
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZdMglo9pZFiedRs9ni55lv39-FC-pnpwNAxGXkuHDSpnkUWIykVoAgV4p3zOz5MqjeCxeA7Y-BghUHlWWC6nPf3aGafW4=w48",
+    "developer": "IGG.COM",
+    "country": "CN",
+    "released": "2016.05.09",
+    "url": "https://play.google.com/store/apps/details?id=com.igg.android.lordsmobile&hl=ko&gl=kr",
+    "appId": "com.igg.android.lordsmobile",
+    "source": "kr-google-match",
+    "title": "로드모바일: 듄의 생존"
+  },
+  "gal:타임프린세스winxclub": {
+    "icon": "https://play-lh.googleusercontent.com/HAwk_PokmGrEyOMRhAjbp8Xw3CsDjeS4rJKT31M9xp2Hxx2Bt3Njuitnil8_yZmPFNRq8P3xb80Pz_28RkL1dA=w48",
+    "developer": "IGG.COM",
+    "country": "CN",
+    "released": "2021.07.11",
+    "url": "https://play.google.com/store/apps/details?id=com.igg.android.dressuptimeprincess&hl=ko&gl=kr",
+    "appId": "com.igg.android.dressuptimeprincess",
+    "source": "kr-google-match",
+    "title": "타임 프린세스: Winx Club"
+  },
+  "gal:catwalkbattledressup": {
+    "icon": "https://play-lh.googleusercontent.com/SO8xSdhHiWrkCzMf_8KQ9ZAh8kFMlbbd5imBJuMLOYw1DQdppAwZ52TzQO4niV0U04_g4NlsVFOiYQV5V7pRag=w48",
+    "developer": "ToTee Global",
+    "country": null,
+    "released": "2026.01.13",
+    "url": "https://play.google.com/store/apps/details?id=com.an.catwalkshow.battledoll&hl=ko&gl=kr",
+    "appId": "com.an.catwalkshow.battledoll",
+    "source": "kr-google-match",
+    "title": "Catwalk Show: Dress Up Battle"
+  },
+  "one:muiinieiiua": {
+    "icon": "https://play-lh.googleusercontent.com/fGSvjRaUFjRXySHXTMeVr39la5yyeVn-V9Eo_1y2RtfZ7SnIr3NKYYbZ0UTyZQ0Fymso8FYlLsJkq5Lvbpn4qQ=w48",
+    "developer": "muilab, Inc.",
+    "country": null,
+    "released": "2021.11.09",
+    "url": "https://play.google.com/store/apps/details?id=com.jp.muilab.mui&hl=ko&gl=kr",
+    "appId": "com.jp.muilab.mui",
+    "source": "kr-google-match",
+    "title": "mui"
   }
 }
