@@ -12197,7 +12197,7 @@
   "6742903746": {
     "released": "2026.04.06",
     "developer": "Fanatee",
-    "country": null,
+    "country": "US",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/c7/cc/1bc7cca7-6db3-3b52-c6fd-ca1d901d4bd3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -12417,5 +12417,40 @@
     "appId": "com.hyperkani.trialbike",
     "source": "kr-google-match",
     "title": "Stunt Bike Extreme"
+  },
+  "com.story.plot.joygame": {
+    "released": "2026.07.30",
+    "developer": "JoyGame Studio",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/LkOtM6B6_oY5Wwh78gk1xKi4_DJ8x_3iE55mWt83VLjlshPwvEFxhxrZoa0Agp5JbAgHNXKdeGNi5jwY4lw_bQ=w48",
+    "source": "google"
+  },
+  "com.spcomes.hellotown": {
+    "released": "2024.12.17",
+    "developer": "Springcomes",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/J29VE4dkPJui3w_8dNhBvUmins7rOZPpQtmaYlbyNQZGrIRkfmi9S2CuTiayp6YsCS799naRNFBy7fJWRl0Vdw=w48",
+    "source": "google"
+  },
+  "com.sushi.gate.suge.aos": {
+    "released": "2026.11.10",
+    "developer": "SUPERUP Inc.",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/Ay9ma5BgEcGsEap9CwWFvGxSUQ4C-L2SqwryaMY8BViDi-EIYOuES-YlLXFxfX8PTO4ljFqa8xWf_8hlakbBLg=w48",
+    "source": "google"
+  },
+  "com.innersloth.spacemafia": {
+    "released": "2018.06.15",
+    "developer": "Innersloth LLC",
+    "country": "US",
+    "icon": "https://play-lh.googleusercontent.com/pfGArJJx-vtMRVu2-ziedzAhTLsHgks6N3mNyyOC0oxRdsXINGwdd9h4ZutdTG7MfgiqlDXBXnk-kNo-Fns70Q=w48",
+    "source": "google"
+  },
+  "6835616314": {
+    "released": "2026.11.18",
+    "developer": "Roman Shkredov",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/d9/46/d9d9464d-f025-8008-a103-6528fe6cfac6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+    "source": "apple"
   }
 }

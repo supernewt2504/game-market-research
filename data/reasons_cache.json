@@ -333,13 +333,13 @@
     }
   },
   "1117270703": {
-    "researchedAt": "2026-12-15T00:31:35.097Z",
+    "researchedAt": "2026-12-18T00:31:51.262Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "커뮤니티 기능·퍼스트 피치 모드 추가로 순위 상승 추정",
-      "summary": "스토어 업데이트 내역에 따르면 유저 간 교류를 위한 '커뮤니티' 기능과 세계 각국 국가대표와 대전하는 '퍼스트 피치' 모드가 추가되었고, 중계 언어와 축구 라이선스 등 데이터도 갱신되었습니다. 검색으로는 한국어 기사를 찾지 못했으며, 일본어 매체에서 6.2.0 업데이트의 커뮤니티 기능이 상위권 유지 요인으로 언급된 자료만 확인되어 순위 상승 원인은 확정하지 못했습니다. 따라서 27계단 상승의 직접 원인은 추정이며, 해당 기간의 한국 앱스토어 매출 기사로 재검증이 필요합니다.",
+      "short": "스토어 데이터 업데이트 추정, 기사 미확인",
+      "summary": "60계단 상승의 직접 원인을 다룬 한국어 기사를 찾지 못했습니다. 스토어 업데이트 내역은 '게임 내 각종 데이터 업데이트'와 오류 수정뿐이라 구체적 콘텐츠는 확인되지 않습니다. 공식 공지상 12월 17일 패치(6.2.1)에서 엠블럼·연출·유니폼 등 데이터가 추가됐으나, 이것이 14위 상승과 연결된다는 근거는 없어 추정에 그칩니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/jn-jaGEFUPiu0dBP9O6PjiRk-BCwFFLm0RdeOjLH-qLYjhHJlzNBMgl3Sah24htajj67_fdve-DzGsqmMUx1tqQ=w128",
       "screenshots": [
@@ -351,7 +351,7 @@
       "video": "https://www.youtube.com/embed/Zq_kk5ycl2Q?vq=large&rel=0&autohide=1&showinfo=0",
       "videoImage": "https://play-lh.googleusercontent.com/icYdbHP_gF_rgr9UjrpXy5faLDH1Apqozq-EuTbBp7MRRloCw_9Gg7mz--0vWBjYJNGr1xP6PIxFfc8m8_cx7QI=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=jp.konami.pesam&hl=ko&gl=kr",
-      "recentChanges": "■사양/기능 추가 및 변경<br>・ 유저끼리 다양한 방식으로 교류할 수 있는 새로운 기능 &#39;커뮤니티&#39;를 추가했습니다.<br>・세계 각국의 국가대표 팀과 대전하여 보상을 획득할 수 있는 새로운 모드 &#39;퍼스트 피치&#39;를 추가했습니다.<br>・ 커스텀 대회의 규정 설정에 &#39;선수 카드 타입&#39;을 추가했습니다.<br>・커스텀 대회에서 대회 이름을 설정할 수 있게 되었습니다.<br>・ 플레이 설정에 &#39;컨트롤러 조작&#39;을 추가하여 컨트롤러 사용 시 커맨드 설정을 변경할 수 있게 되었습니다.<br>・ 경기장 안내 방송에 영어 외 일부 언어를 추가했습니다.<br>・ 표시 언어에 힌디어와 말레이어를 추가했습니다.<br><br>■데이터 업데이트<br>・중계 언어에 태국어를 추가했습니다.<br>・축구 라이선스를 업데이트했습니다.<br>・게임 내 각종 데이터를 업데이트했습니다.<br><br>그 외의 각종 오류를 수정했습니다.<br>상세 정보는 게임의 뉴스에서 확인하십시오."
+      "recentChanges": "■데이터 업데이트<br>・게임 내 각종 데이터를 업데이트했습니다.<br><br>그 외의 각종 오류를 수정했습니다.<br>상세 정보는 게임의 뉴스에서 확인하십시오."
     }
   },
   "1128255542": {
@@ -539,13 +539,13 @@
     }
   },
   "1273957743": {
-    "researchedAt": "2026-12-11T00:33:08.147Z",
+    "researchedAt": "2026-12-18T00:32:08.729Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "신규 클래스 출시 추정, 기사 미확인으로 원인 단정 불가",
-      "summary": "검색으로 찾은 FC온라인M 순위 상승 기사는 2024년 아이콘 매치 클래스, 2025년 밸런타인 프로모션과 24UCL 클래스, 2026년 2월 손흥민-메시 경기 관련 보도뿐이며, 이번 29위(+10계단) 상승과 직접 연결되는 기사는 찾지 못했습니다. 스토어 업데이트 내역에 신규 클래스 출시가 있어 컨텐츠 업데이트가 상승 원인일 가능성이 있으나, 이는 기사로 확인된 사실이 아닌 추정입니다. 따라서 verified는 false로 두었고, 정확한 원인은 해당 기간의 매출 이벤트나 신규 클래스 관련 보도를 추가로 확인해야 합니다.",
+      "short": "신규 클래스 출시 후 App Store 매출 16계단 상승 추정",
+      "summary": "현재 순위 변동(16계단 상승, 29위)을 직접 다룬 최신 한국어 기사를 찾지 못했다. 검색된 기사들은 2024~2025년 시기의 주간 매출 순위로, 신규 클래스 출시나 아이콘 매치 같은 콘텐츠 업데이트가 순위를 끌어올렸다는 내용이 주를 이뤘다. 스토어 최근 업데이트 내역에 신규 클래스 출시가 포함되어 있어 이를 상승의 유력한 원인으로 볼 수 있으나, 이는 기사로 확인된 사실이 아닌 추정이다. 버그 수정은 순위 상승과 직접적인 연관이 확인되지 않는다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/7Qd9rIuWR2S_X6sUQ9MXMUahaxcI0q0J_EyxBpodBgYLedWqyXZnDihA_J5HV928vo-DaQtNJHD2MmyYdPEd=w128",
       "screenshots": [
@@ -908,25 +908,24 @@
     }
   },
   "1478371252": {
-    "researchedAt": "2026-12-11T00:33:02.150Z",
+    "researchedAt": "2026-12-18T00:32:14.559Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "게임 플랜·베르나베우 오픈 등 대규모 업데이트로 매출 순위 상승(추정)",
-      "summary": "이번 순위 상승은 스토어 업데이트 내역을 근거로 한 추정이며, 현재 기간의 앱스토어 매출 상승을 직접 다룬 기사는 찾지 못했다. 업데이트 내역에는 게임 플랜 정식 출시, 산티아고 베르나베우 스타디움 오픈, 자유 계약 신규 오픈, 발롱도르26 및 신규 ICON/HERO 추가, 신규·복귀 감독 보상 개편이 포함되어 있다. 여러 콘텐츠가 한꺼번에 공개되면서 신규 및 복귀 이용자 유입과 과금 증가가 이어졌을 가능성이 있으나, 이는 검증되지 않은 판단이다. 참고로 검색된 'FC 모바일' 관련 기사는 2026년 2월 구글 플레이 기준 신규 클래스 업데이트 사례로, 이번 앱스토어 순위와 직접 연결되지 않는다.",
+      "short": "겨울 신규 클래스·이벤트 업데이트 영향으로 추정(미검증)",
+      "summary": "한국어 기사에서는 이번 15계단 상승을 직접 다룬 보도를 찾지 못했다. 스토어 업데이트 내역상 Shapeshifter 클래스 출시, Winter Wonders 클래스 출시, 스페셜 언박싱 및 겨울 이벤트가 포함된 신규 버전이 이 시기 매출 상승의 유력한 배경으로 보인다. 다만 이는 업데이트 내역에 근거한 추정이며, 상승 폭과 업데이트의 직접적 인과관계는 확인되지 않았다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/KA53EHURuZ6mRxunhTk0HOpyk8Ez4krNTWc2IICfeurEVmsd3VL1tijLiFTlEG_oqWdXrv0--YCMrNBYZfchm18=w128",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/uKGrm3PJWgQJmRdaVYgZqMcHwcxxbTexfPoNd_CCvk9pkI3PfQ0p0kwkcozhvrCAfA8emJmD9a2T2LeO3tSxuQ=w400",
-        "https://play-lh.googleusercontent.com/R8aA9jPwYAJcsfiSvSeLew7i-VFjZQXm1h6-pI1nqSbA1_SxGYrbC4RvBfbwmAx17vQwoObJvbqb2Ticq8MkSbE=w400",
-        "https://play-lh.googleusercontent.com/w6xo-uOmQmcJyJRSaA77OA-P_a4AD7tIQXC_zl4zI032KX_1VKp2MpZm287UL-DMqn3zMp6AgYn3wEFr1AiF=w400",
-        "https://play-lh.googleusercontent.com/L6H2inQphfzXMtNScyriWW4sUmCD01PnsczdtBn7Gb_xEmXY449ayFjpjZuFEW3FE9TmjRt0io9ACx9w06St=w400"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYZFxsMqCWpIN0M-CPUi-m6hWy6TcF43mIudUC_SUIZKg1eLgWWAJQYvbjPU2BRPxv1uL7t82Nv8-EyMk4zyPHsoh_UOA=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ07xPEAqB29k7c-YBu8Sq1Q_fKXv8tXukYAlsPA0lgwnkJEEkOUt4fYauL01dIu0zID-LcSM_8A8M6_84gh_JIxmzKLO8=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY32UZWBb-8yXSklI7htWxzlfsuFjG8gVBmgf6y-KzG_zaYTaiseFblgweLsqNmO-GqWqdBt3ufL9qkyhf20aWurUtX1mA=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphayVC7upWCD9UMgRQs9P6iwgDuPk7Z8_lWf9NQAiKO6Ss6Vf1iv97U4neG_zN17FuPvckiIm0gb9ApuKlCM-IGXfNsgvq0A=w400"
       ],
-      "video": "https://www.youtube.com/embed/-athhiunjMU?vq=large&rel=0&autohide=1&showinfo=0",
-      "videoImage": "https://play-lh.googleusercontent.com/YrCSpgKcMCm5OQhB6kVxOPk17hACI6C7uqjz2BjjLHpTLISIhoekiaTnH66LjOtrGWpxLpNzoRzd2Tq91YRYQA=w480",
+      "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.nexon.fmk&hl=ko&gl=kr",
-      "recentChanges": "[MAKE YOUR GAME : 내가 완성하는 축구]<br>- 흐름을 읽고, 판을 바꿔라! &gt; 게임 플랜 정식 출시<br>- 더 정교하게, 더 다채롭게! &gt; 게임플레이 밸런스 개선<br>- 같은 선수, 다른 역할! &gt; 신규 플레이 스타일 추가<br>- 꿈의 무대에 서다! &gt; 산티아고 베르나베우 스타디움 오픈<br>- 정리는 빠르게, 보상은 확실하게! &gt; 자유 계약 신규 오픈<br>- 새로운 전설의 합류! &gt; 발롱도르26 &amp; 신규 ICON / HERO 출격<br>- 처음이어도, 오랜만이어도! &gt; 신규 &amp; 복귀 감독님 보상 개편"
+      "recentChanges": "[STEP FORWARD : 감독님과 함께 나아가는 축구]<br>- 더 높이, 더 과감하게! &gt; 랭크 매치 강등 방지 확대<br>- 더 편리하고 쾌적하게! &gt; 진화 &amp; 선수 관리 편의성 개선<br>- 경기에만 집중하라! &gt; 경기 화면 개선<br>- 익숙한 선수, 낯선 자리! &gt; Shapeshifter 클래스 출시<br>- 이번 겨울의 주인공! &gt; Winter Wonders 클래스 출시<br>- 열수록 커지는 선물! &gt; 스페셜 언박싱 &amp; 겨울 이벤트 진행<br>- 더 편하게, 더 안정적으로! &gt; 멀티 윈도우 지원 &amp; 안정성 개선"
     }
   },
   "1480616748": {
@@ -1459,6 +1458,28 @@
       "recentChanges": "매주 금요일에 스토리가 업데이트됩니다!<br>- 스토리 업데이트: 매주 금요일 업데이트. 퀸과 함께 브림웨이브의 비밀을 파헤쳐 보세요!<br>- 스토리 업데이트: 호두까기 인형의 밤에 참여해 포인트를 모으고, 이벤트를 완료해 눈 내리는 밤의 파드되를 비롯한 장식을 해제하세요!"
     }
   },
+  "1635712706": {
+    "researchedAt": "2026-12-18T00:31:22.316Z",
+    "verified": false,
+    "data": {
+      "verified": false,
+      "category": "컨텐츠 업데이트",
+      "short": "크리스마스 이벤트·카르마·낚시·지역 추가로 신규 진입(추정)",
+      "summary": "슬레이어 키우기의 순위 상승 원인을 다룬 최신 한국어 기사는 검색되지 않았습니다. 스토어 업데이트 내역에 따르면 크리스마스 이벤트, 카르마 추가, 광장 낚시 추가, 크림슨나이트 훈련복 외형 추가, 지역(~1980) 추가가 있었고, 이 중 콘텐츠 추가가 이용자 유입을 늘렸을 가능성이 있습니다. 다만 이는 업데이트 내역에 근거한 추정이며, 매출 증가의 직접 원인으로 확인된 것은 아닙니다.",
+      "articles": [],
+      "icon": "https://play-lh.googleusercontent.com/W7AjO_X2h6nvrCznxQQflkcWLP3r5CecxPPd_3Bgs_RaJxVLUK9F1-1AAfGhBWC2Ujoq-AYmcfnbelBZ37j9iBw=w128",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/YD0vjD8T-nHZTrLhlMq-I34MrXIDZKplpxRYKWtk6vamH9qtn7deaTU-YBDKxvrgcZaM6_5oXZOTy_kAW0Zm=w400",
+        "https://play-lh.googleusercontent.com/7etlAjEytZWJN4AxgXSV0qyH6D1JLeOnyo8e6ifBlLy-IxosR-j0ZOKSf8Cj0yd1jvc5NUSIpk9S56oJH0eB=w400",
+        "https://play-lh.googleusercontent.com/QBPOoTEQ9pCzLayXt8Sl0DL9QoB8tFKD_hDdu2OLqeE17o5yZZ8mu9n_N-FWJIS1x3kZvse5xwR3hq55I8XchA=w400",
+        "https://play-lh.googleusercontent.com/CrbfjVF6Xq_8-lrWjTW4g4QA_I6RJXnonl_PnONLSjcz5KbWDMScI-RerW2RaSa-kihek-n989T1YGc19j5N6Q=w400"
+      ],
+      "video": "https://www.youtube.com/embed/W6rb3o8rvE4?vq=large&rel=0&autohide=1&showinfo=0",
+      "videoImage": "https://play-lh.googleusercontent.com/v7NH_iYcN8L5cYHm1lI84DcoS9bTOVxhHZ_KzAdHtlyIgNYsprodmBzV3QfXW3u-8if6mwRWw3E71lsRBxXk=w480",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.gear2.growslayer&hl=ko&gl=kr",
+      "recentChanges": "<br>[이벤트] 크리스마스 이벤트가 시작됩니다.<br>[신규] 카르마가 추가됩니다.<br>[광장] 광장에 낚시가 추가됩니다.<br>[외형] 크림슨나이트 훈련복 전투가 추가됩니다.<br>[스테이지] 지역이 추가됩니다.(~1980)<br><br><br>"
+    }
+  },
   "1640203623": {
     "researchedAt": "2026-11-18T14:46:28.159Z",
     "verified": false,
@@ -1595,30 +1616,24 @@
     }
   },
   "com.nexon.ma": {
-    "researchedAt": "2026-11-27T03:20:06.483Z",
-    "verified": true,
+    "researchedAt": "2026-12-18T00:32:23.683Z",
+    "verified": false,
     "data": {
-      "verified": true,
+      "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "신규 레전드리 유물 3종·유물 발굴 이벤트로 매출 반등",
-      "summary": "업데이트 이후 신규 레전드리 유물 3종과 한정 픽업 유물상자가 주요 전투 콘텐츠 수요를 끌어올렸다고 보도되었다. 성장이 정체된 상위 이용자에게 목표를 제시한 '유물 발굴 대작전' 단계별 보상 이벤트가 참여를 크게 늘렸고, 파티 퀘스트 보상 상향과 자동 매칭이 초중반 이용자 유입을 도왔다. 다만 이 기사에서는 구글 플레이 1위 복귀가 다뤄져 있어, 현재 4위라는 수치와는 시점 차이가 있을 수 있다.",
-      "articles": [
-        {
-          "title": "'신규 유물+파퀘 버닝' 쌍끌이…'메이플 키우기', 양대 마켓 매출 1위 복귀",
-          "url": "https://m.news.nate.com/view/20260819n30265"
-        }
-      ],
-      "icon": "https://play-lh.googleusercontent.com/EO2u_JvGn1YuXioUaHYVWjrSJCaJ6JlZNZElDnVM9rAeciG6FRoOos1QSKMsO1BbyBUdeoV7yHkARDfO7VHjPg=w128",
+      "short": "신규 레이드 '아카이럼'·핑크빈 카오스 추가로 순위 상승 추정",
+      "summary": "스토어 업데이트 내역에 따르면 신규 보스 레이드 '아카이럼'과 '핑크빈' 카오스 난이도가 추가되어 상위 콘텐츠를 즐기는 이용자의 과금 유인이 커진 것으로 보입니다. 함께 추가된 크리스마스 이벤트와 편의성 개선이 신규·복귀 이용자 유입을 도왔을 가능성이 있습니다. 다만 검색된 기사들은 '여정의 보물' 업데이트(2026년 8월)나 2025년 크리스마스 이벤트를 다룬 것이라 이번 변동 건과 직접 일치하지 않아 검증되지 않았습니다. 따라서 이 판단은 스토어 업데이트 내역에 근거한 추정입니다.",
+      "articles": [],
+      "icon": "https://play-lh.googleusercontent.com/iqpY1xJzA5iIQdnHxk-IOfQFESViwUyTQ1AIwF1_i3kd8sQTTQDrkMLys26QqSb9tG35M5FTw2VjQuCcoe3MJA=w128",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/PUC6rDC6-JbPCUjxcRsLpdgXTqazoUKQoD-YucrG1Kid4kPGFcdftNY7Zj_HHZnsxZ79wGxqDMq_yf3-znayMKw=w400",
         "https://play-lh.googleusercontent.com/qe_F3ls6BqRZCTnSD4GansDVWWQQaBFxT2qeAPzQ9QqWzpQegVax202jMrX6dfVRtj_RzOwbzQeQbJ-krs1dxg=w400",
         "https://play-lh.googleusercontent.com/I6ESYxAo_QQbQpJpc9LAzxjoHHSOMQTjPVCCpYb6SAXam7f4ejoHvX_uWhyKhDGr52UYhDmZYAYBGEBtnByMHg=w400",
-        "https://play-lh.googleusercontent.com/VZwg0rP4PegO7QOp0NCkZUApbj0kKMegaazHzeb2YFyRu6JIKy5jdoIWSpMjxzK-_QVpYzNyz88fVr9joN_Sy8U=w400"
+        "https://play-lh.googleusercontent.com/VZwg0rP4PegO7QOp0NCkZUApbj0kKMegaazHzeb2YFyRu6JIKy5jdoIWSpMjxzK-_QVpYzNyz88fVr9joN_Sy8U=w400",
+        "https://play-lh.googleusercontent.com/JiQYQBTu4_TG95pXvU5EiZO_pUsIXDReTqfdEyV6u5_v-njuVrszOnj0dAN45bk_zNfmiBpdSx1eCJWGh3z-4w=w400"
       ],
-      "video": "https://www.youtube.com/embed/anHHH1IWwVo?vq=large&rel=0&autohide=1&showinfo=0",
-      "videoImage": "https://play-lh.googleusercontent.com/VDgurWgGqbrY5PDaRVAb2aZ9IOIdPztcfPQV81iZAktqspfoe8-k5AWK7Uw2kQRiOrBRkF5aD641QfGvHgp4ag=w480",
+      "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.nexon.ma&hl=ko&gl=kr",
-      "recentChanges": "▶ 신규 유물 3종 추가<br>▶ 신규 마을 &#39;인내의 숲&#39; 추가<br>▶ 신규 이벤트 추가<br>▶ 편의성 개선"
+      "recentChanges": "▶ 신규 보스 레이드 &#39;아카이럼&#39; 추가<br>▶ 크리스마스 이벤트 추가<br>▶ 보스 레이드 &#39;핑크빈&#39; 카오스 난이도 추가<br>▶ 편의성 개선"
     }
   },
   "com.pubg.krmobile": {
@@ -3319,15 +3334,24 @@
     }
   },
   "6764201639": {
-    "researchedAt": "2026-11-16T14:46:37.050Z",
-    "verified": false,
+    "researchedAt": "2026-12-18T00:31:58.242Z",
+    "verified": true,
     "data": {
-      "verified": false,
+      "verified": true,
       "category": "컨텐츠 업데이트",
-      "short": "생선 Y·YY·YYY 및 다이버 스킨 추가로 18계단 상승 추정",
-      "summary": "최신 한국어 기사에서 App Store 매출 순위 상승 원인을 직접 다룬 보도는 찾지 못했다. 검색된 기사는 위챗 미니게임 공급 소식과 방치형 RPG 순위 목록이었고, 매출 차트 변동과의 연결은 확인되지 않았다. 따라서 제공된 스토어 업데이트 내역(Y·YY·YYY 생선 추가, 다이버 스킨 추가)을 근거로 컨텐츠 업데이트에 따른 상승으로 추정하며, 기사로 검증되지는 않았다.",
-      "articles": [],
-      "icon": "https://play-lh.googleusercontent.com/DP5-B3_N_pnc3SvmC2jXR61qDewhniXTQrIzhLKdVLkmLDcx8FtIi7Eh16KM59HhAHA3bTb0tDk0YP7WMFpUTWc=w128",
+      "short": "Y·YY·YYY 무기·크리스마스 이벤트 추가로 상승 추정",
+      "summary": "검색된 기사는 매출과 다운로드 성과를 중심으로 다뤄, 49계단 상승의 직접 원인을 설명하지는 않습니다. 넵튠 퍼블리싱 이후 후반 콘텐츠 보완과 신규 수익모델이 매출 성장을 이끌었다는 내용이 있어, 신규 무기 추가가 같은 흐름의 콘텐츠 보강으로 볼 수 있습니다. 순위 상승의 직접 원인은 스토어 업데이트 내역의 Y·YY·YYY 무기 추가와 크리스마스 이벤트로 판단되나, 기사 근거로는 확정하기 어렵습니다.",
+      "articles": [
+        {
+          "title": "넵튠, 방치형 게임 ‘총잡이 고양이’ 글로벌 흥행 돌풍 - 녹색경제신문",
+          "url": "https://www.greened.kr/news/articleView.html?idxno=357842"
+        },
+        {
+          "title": "넵튠 모바일게임 '총잡이 고양이' 5개월 만에 300억 매출",
+          "url": "https://www.gamemeca.com/view.php?gid=1783686"
+        }
+      ],
+      "icon": "https://play-lh.googleusercontent.com/sxOnufdFfsUnOyQplMhcNIQMfTkMtHYrYvc3wAthcMRKgibcjFj-sDwNoWoSnbSAlkFMqFv_PO4jRGXsPd1MmqU=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/LDP744xW6cG3H19mP-LwheLAL8auUHMRSOnyMW_UEO5b0Si4c_hDiO3SjFXG9fFderaSs8NRSPBLCeEzQp8gDA=w400",
         "https://play-lh.googleusercontent.com/E0H9QcGeuoQtuNJDc2-wQYOOuQUX7BVUXeBuWznntoE3ckfddjuKFtQQ08K0CHT-trCnTaIebWNsyApySK92Qg=w400",
@@ -3337,7 +3361,7 @@
       "video": "https://www.youtube.com/watch?v=om7pvunb_1I",
       "videoImage": "https://play-lh.googleusercontent.com/Jp7W0r2Zm_QeWNuiig3v6YFM8ZM7tU_ztZf149IDMyLaH597Ra4yH35Pdvb-9K6ovZp3PkCmipt5RXz5juZ1itE=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.Chodun.CatGunner&hl=ko&gl=kr",
-      "recentChanges": "- Y, YY, YYY 생선 추가<br>- 다이버 스킨 추가"
+      "recentChanges": "- Y, YY, YYY 무기 추가<br>- 크리스마스 이벤트 추가<br>- 버그 수정"
     }
   },
   "6740838442": {
@@ -4248,25 +4272,25 @@
     }
   },
   "6749251466": {
-    "researchedAt": "2026-11-20T14:48:00.245Z",
+    "researchedAt": "2026-12-18T00:31:42.657Z",
     "verified": true,
     "data": {
       "verified": true,
-      "category": "컨텐츠 업데이트",
-      "short": "업데이트 후 앱스토어 매출 3위 재진입(기사 기준)",
-      "summary": "출시 한 달 만에 누적 매출 200억 원과 이용자 250만 명을 넘긴 뒤, 27일 업데이트(신규 쿠키와 길드 토벌전 추가, 메인 스테이지 확장) 이후 국내 앱스토어 매출 순위가 2위로 올랐다는 보도가 있다. 이후 기사에서는 매출 3위로 재진입했다고 전해진다. 다만 기사에 나온 업데이트 내용은 제공된 스토어 내역(달빛술사·바다요정 쿠키, 부스러기 쟁탈전, 용병단 훈련)과 달라서 동일 업데이트인지는 확인되지 않았고, 현재 12위 순위와 기사 시점의 순위도 직접 대조하지 못했다.",
+      "category": "신규 오픈",
+      "short": "7/30 글로벌 출시 직후 앱스토어 매출 3위까지 상승한 신작 효과",
+      "summary": "쿠키런: 크럼블은 2026년 7월 30일 글로벌 출시된 쿠키런 IP 최초의 모바일 방치형 RPG입니다. 출시 당일 국내 애플 앱스토어 무료 게임 1위, 매출 3위를 기록했고, 출시 당일 전체 매출의 절반가량이 해외에서 발생했습니다. 다만 기사들은 출시 초반 성적을 다루며, 현재 21위 수준의 하락 흐름이나 67계단 상승의 정확한 산정 기준은 명시하지 않습니다. 대천사이보그 쿠키 등 신규 쿠키 추가와 크리스마스 던전은 스토어 업데이트 내역에만 근거하며, 기사 확인은 되지 않았습니다.",
       "articles": [
         {
-          "title": "데브시스터즈, 쿠키런: 크럼블 흥행에 3분기 흑자 전환",
-          "url": "https://www.dailian.co.kr/news/view/1713048/%EB%8D%B0%EB%B8%8C%EC%8B%9C%EC%8A%A4%ED%84%B0%EC%A6%88-%EC%BF%A0%ED%82%A4%EB%9F%B0-%ED%81%AC%EB%9F%BC%EB%B8%94-%ED%9D%A5%ED%96%89-3%EB%B6%84-2026"
+          "title": "데브시스터즈 '쿠키런: 크럼블', 출시 당일 앱스토어 인기 1위·매출 상위권 안착 - ZDNet korea",
+          "url": "https://zdnet.co.kr/view/?no=20260731133557"
         },
         {
-          "title": "데브시스터즈, 쿠키런 신작 힘입어 흑자 전환",
-          "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=112961"
+          "title": "IP 첫 방치형 '쿠키런: 크럼블', 앱스토어 인기 1위-매출 3위 올라",
+          "url": "https://www.inven.co.kr/webzine/news/?news=319065&site=indie"
         },
         {
-          "title": "데브시스터즈 쿠키런: 크럼블, 누적 매출 200억 원 돌파",
-          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=307820"
+          "title": "인기 1위 휩쓴 ‘쿠키런: 크럼블’…쿠키런 IP 파워 “살아있네”",
+          "url": "https://www.ekn.kr/web/view.php?key=20260804027189037"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/J2vWNQT3sCqTzkmkSMVcq8y-X3V4LXv7Z_mL95REkMSiLMkzteR3TRzF2j3CyV1fENiJ3CTy-AcAjN5lA1Tlpg=w128",
@@ -4278,7 +4302,7 @@
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.devsisters.cc&hl=ko&gl=kr",
-      "recentChanges": "- 달빛술사 쿠키, 바다요정 쿠키 외 신규 쿠키 3종이 추가되었습니다.<br>- 부스러기 쟁탈전이 추가되었습니다.<br>- 용병단 훈련이 추가되었습니다."
+      "recentChanges": "- 대천사이보그 쿠키 외 신규 쿠키 2종이 추가되었습니다.<br>- 크리스마스 이벤트 던전이 추가되었습니다.<br>- 장비 등급, 메인 스테이지가 확장되었습니다."
     }
   },
   "com.supercell.brawlstars": {
@@ -4304,42 +4328,25 @@
     }
   },
   "com.nexon.devcat.mm": {
-    "researchedAt": "2026-11-06T14:46:59.047Z",
-    "verified": true,
+    "researchedAt": "2026-12-18T00:32:03.745Z",
+    "verified": false,
     "data": {
-      "verified": true,
-      "category": "콜라보",
-      "short": "주술회전 콜라보 업데이트 출시로 변신 콘텐츠·이벤트 유입 증가",
-      "summary": "넥슨은 11월 5일 자회사 데브캣이 개발한 마비노기 모바일에 주술회전 협업 업데이트를 적용했고, 5종의 원작 캐릭터로 변신해 액티브 스킬로 싸우는 기능이 이 게임에서 처음 도입됐다. 주간 미션으로 변신 상자를 매주 받을 수 있고, 던바튼 광장이 콜라보 테마로 꾸며지며 2026년 12월 3일까지 이벤트와 패키지 판매가 이어진다. 기사에서는 순위 상승의 직접 원인으로 수치를 제시하지 않았으므로, 신규 유입과 매출 증가는 이 협업 이벤트 출시 시점과 맞물린 것으로 판단된다.",
-      "articles": [
-        {
-          "title": "넥슨, '마비노기 모바일'에 주술회전 콜라보 업데이트 실시",
-          "url": "https://www.newspim.com/news/view/20261105001418"
-        },
-        {
-          "title": "'마비노기 모바일' 인기 애니메이션 '주술회전'과 콜라보",
-          "url": "https://www.ilovepcbang.com/news/articleView.html?idxno=203103"
-        },
-        {
-          "title": "던바튼에서 무량공처를...넥슨 마비노기 모바일, 주술회전과 콜라보",
-          "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=258188"
-        },
-        {
-          "title": "마비노기 모바일, 주술회전 컬래버레이션 업데이트",
-          "url": "https://www.betanews.net/article/view/beta202611050136"
-        }
-      ],
-      "icon": "https://play-lh.googleusercontent.com/P3WHOnn8e7WAO3OMmG7IdEbVFSU2_fVHE4cBvXJX_XM2-6Aw46Pi3_OQIE2VCKo-9k8HVNiC7UzYngouKrKi=w128",
+      "verified": false,
+      "category": "컨텐츠 업데이트",
+      "short": "여신강림 6장 신규 지역·던전·레이드·겨울 이벤트로 순위 반등 추정",
+      "summary": "검색된 기사들은 2025년 출시 직후의 구글 매출 22위 진입, 3장 '팔라딘' 시즌 업데이트 이후 매출 1위 기록, 산리오 컬래버 이후 상위권 유지 등을 다뤘고, 이번 집계(22위, 46계단 상승)와 직접 연결되는 여신강림 6장 관련 기사는 찾지 못했습니다. 따라서 상승 원인은 제공된 스토어 업데이트 내역을 근거로 한 추정입니다. 내역상 여신강림 6장의 신규 마을·사냥터·던전, 창백한 산 매우 어려움 난이도, 신규 룬과 시즌 스킬 확장, 적염의 군주 크라테야 레이드, 겨울 축제 및 신규·복귀 모험가 성장 지원 이벤트가 동시에 들어가 신규 유입과 복귀 유저를 끌어들였을 가능성이 높습니다.",
+      "articles": [],
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpharz9Kv5SNysOs1fBRrvXgemPSuCbODaFlfZOwQF4Azf0oomVaLIFrlADu0cux5WVt-HM09F9Ykec4NL9TFXyfk8oXfSpQ=w128",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/5MjxCkkA7R5SOKbWGaSIaCjQF95h11QaT2WQ0LD8xGv6htHGHWPDfcRX95e_jbW6J2zIq6vPSVZinalqf6Ub=w400",
-        "https://play-lh.googleusercontent.com/7jTVhKhEw5yUBgz2iNkjjVm4A3ntQ3C1A-Zr1n_Y2yI3be6GtHvNzys8ec-nlOP7E0aG6KptCipz3jrzi-q1rkE=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYxaoHXrtl-5ihbm2V_ScTu_c2OiSCit04QWq4R8_gYIzOsjaojBwyHe68tBPw0f3L0-JnYrl9FlIFu_R4tWZmiQAMd4g=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ0ukozXRIiyikugT3BcJQTFOALaWsyP-UOqRGOHCnbVofvBCxTPcpxbTjW4gTjjFb_CKoVd9Y_vkHWuLo94gzRoxjDVYrY=w400",
         "https://play-lh.googleusercontent.com/sew4rZ_TIrwMbLTlaTwSNEnlfJ0qFkTA5ZqzEBS5kDs7hHcvH-LGp_BOwjjgjgyE06MaVs2wgg1UJW63utxb=w400",
         "https://play-lh.googleusercontent.com/Qhzemprj1dnZzW9P5-mx4v6A-4-TxBs4Jy_m1KfuIFC3eDgjH5u3PSBzjOopiQGGq7kVYc-OLLul_1t3760kdb8=w400"
       ],
       "video": "https://www.youtube.com/embed/3XbfWEWFE3o?vq=large&rel=0&autohide=1&showinfo=0",
       "videoImage": "https://play-lh.googleusercontent.com/sfKUkvanEhx91xP_kbDuRL80VIB_KH6s8Tw3YRFLOjFcJukIZRbxxYQlb2fDIr6pGeykGw6_3k_h_GAt0wcXXA=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.nexon.devcat.mm&hl=ko&gl=kr",
-      "recentChanges": "주술회전 X 마비노기 모바일 콜라보레이션<br>- [주술회전] 콜라보레이션 캐릭터 변신 <br>- [주술회전] 콜라보레이션 한정 이벤트<br>- [주술회전] 패션 장비 &amp; 펫<br>- [주술회전] 커스터마이징 아이템<br>- [주술회전] 마이홈 데코 아이템<br>- [주술회전] 던바튼 맵 꾸밈<br>- [주술회전] 포토부스 <br>신규 콘텐츠<br>- [레이드] 스카스<br>- [콘텐츠] 메모리얼 사가1: 망령의 탑 (Beta)<br>- [콘텐츠] 언약식"
+      "recentChanges": "여신강림 6장: 엇갈린 맹세<br>- [지역] 신규 마을 글란<br>- [지역] 신규 사냥터 거인의 무덤 &amp; 필드 보스 아에라칸<br>- [지역] 신규 던전 서리 계곡 &amp; 페론 고분 심층<br>- [지역] 창백한 산 매우 어려움 난이도 추가<br>- [콘텐츠] 신규 룬 추가 (고대 룬 · 원형 룬 · 장신구 룬)<br>- [시스템] 시즌 스킬 확장<br>- [콘텐츠] 룬다 어비스 신규 구역<br>- [레이드] 적염의 군주: 크라테야<br>- [이벤트] 겨울 축제 이벤트<br>- [이벤트] 신규 &amp; 복귀 모험가 성장 지원 이벤트"
     }
   },
   "6741567125": {
@@ -4945,15 +4952,15 @@
     }
   },
   "6754373623": {
-    "researchedAt": "2026-11-19T14:46:58.076Z",
+    "researchedAt": "2026-12-18T00:31:27.173Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "컨텐츠 업데이트",
-      "short": "인챈트·Nightmare 난이도·신규 영웅 추가 등 콘텐츠 확장으로 신규 진입 추정",
-      "summary": "이 게임에 대해 검색된 최신 한국어 기사는 찾지 못했다. 검색 결과에 나온 기사는 컴투스홀딩스의 '소울 스트라이크'와 관련된 것으로, 이 게임(Ryong Game의 소울 헌터 키우기)과는 다른 작품이라 근거로 쓰지 않았다. 따라서 제공된 스토어 업데이트 내역을 근거로 판단했으며, 인챈트 콘텐츠, 보스전 Nightmare 난이도, 심연 침공 및 봉인석 강화 콘텐츠, 신규 스킬·영웅 3종 추가가 최근 신규 진입의 유력한 원인으로 보인다. 다만 매출 이벤트나 프로모션 여부는 확인되지 않아 추측에 머문다.",
+      "category": "신규 오픈",
+      "short": "신규 서버 출시 및 룬 마법석·크리스마스 이벤트 추가로 신규 진입 추정",
+      "summary": "검색에서는 '소울 헌터 키우기 : 신규 서버 출시' 순위 상승을 직접 다룬 최신 한국어 기사를 찾지 못했다. 검색 결과의 소울 스트라이크, 헌터 키우기, 소울이터 키우기 등은 다른 게임에 관한 기사라 근거로 쓰지 않았다. 스토어 업데이트 내역(recentChanges)에 신규 서버 출시 성격의 콘텐츠 확장, 룬 마법석 콘텐츠, 크리스마스 이벤트, 1주년 이벤트 2차, 신규 영웅 1종과 신규 스킬 3종 추가가 포함되어 있어, 신규 서버 오픈과 이벤트 공개가 39위 신규 진입의 원인일 가능성이 있다. 다만 이는 추정이며 매출 데이터나 공식 발표로 확인되지 않았다.",
       "articles": [],
-      "icon": "https://play-lh.googleusercontent.com/PTFRuu4EyoYWZ5PNkJD3Z_SUxnByiFYYwFky5xxUzchwfuUfDs7hBveh7ru10kzhZrEGsebUvpGzSB1F5s2T1Xc=w128",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY8clrSn3vFJ8i2JNC1sU7nube1-YUhn-Xars8fidwLPfPlwEzKPEHajm4t-p5fhk451chQvOk62WqqigfVAN9Pg9Tjjh0z=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/1JK019XsGE5YyvKa79iL2168qVT_3gNTxgeIiY7AORN8-rjo6Ic4Z0XJ7LJ9wPGAcpINlbX9yZGFx_DeVwGF_y0=w400",
         "https://play-lh.googleusercontent.com/Mv5roHhWwjAm2l4JoYohyiMeAlPpAIiUFSI6Lq8Jpypg9pNCjKLh9YaRmWRPo-h9V4Y0tCgFomjC_yg0iASbrg=w400",
@@ -4962,7 +4969,7 @@
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.ryonggame.soulhunteridle&hl=ko&gl=kr",
-      "recentChanges": "오류 수정<br>1.인챈트 컨텐츠 추가 <br>2.보스전 Nightmare 난이도 추가 <br>3.심연 침공 및 봉인석 강화 컨텐츠 추가 <br>4.신규 이벤트 추가 <br>5.신규 스킬 및 영웅 3종 추가 <br>6.컨텐츠 확장"
+      "recentChanges": "강타 오류 수정<br>1.룬 마법석 컨텐츠 추가<br>2.크리스마스 이벤트 추가<br>3.1주년 이벤트 2차 추가<br>4.신규 영웅 1종, 신규 스킬 3종 추가<br>5.컨텐츠 확장"
     }
   },
   "com.mrtgd2kr.google": {
@@ -5381,29 +5388,33 @@
     }
   },
   "6754899430": {
-    "researchedAt": "2026-11-27T03:18:33.806Z",
+    "researchedAt": "2026-12-18T00:31:36.111Z",
     "verified": true,
     "data": {
       "verified": true,
-      "category": "신규 오픈",
-      "short": "11/26 국내 정식 출시, 사전 다운로드 때 앱스토어 1위",
-      "summary": "넥슨이 만쥬게임즈의 판타지 월드 RPG를 11월 26일 PC와 모바일로 국내에 정식 출시했고, 모바일은 구글 플레이, 앱스토어, 갤럭시 스토어에서 내려받을 수 있다. 출시 전 24일부터 시작된 사전 다운로드 기간에 앱스토어와 갤럭시 스토어 인기 순위 1위에 올랐으며, 글로벌 사전등록자는 3,000만 명을 넘었다. 출시를 기념해 도산소옥·미나모토 치요 픽업과 반올림피자 컬래버(12월 13일까지), AGF 2026 부스 운영 등 이벤트가 이어지고 있어 신규 진입 순위의 배경으로 볼 수 있다.",
+      "category": "컨텐츠 업데이트",
+      "short": "12/17 신규 5성 미나모토 치요 업데이트·픽업 이벤트 영향 추정",
+      "summary": "넥슨은 12월 17일 신규 5성 캐릭터 미나모토 치요를 추가하고, 2027년 1월 5일까지 두 번째 특별 픽업 '월하가인'과 테마 육성 이벤트 '칼날의 울림! 사냥의 성전!'을 운영한다고 밝혔다. 업데이트에는 신규 인연 퀘스트, 전용 숙소 '달맞이관', 코스튬이 함께 포함됐다. 다만 검색된 기사들은 업데이트와 갤럭시 스토어 매출 1위를 다루며, 앱스토어 매출 76계단 상승을 이 업데이트가 직접 원인이라고 명시하지는 않으므로 순위 상승과의 연결은 추정이다.",
       "articles": [
         {
-          "title": "넥슨, 아주르 프로밀리아 PC·모바일 국내 출시",
-          "url": "https://www.inven.co.kr/webzine/news/?news=323878"
+          "title": "아주르 프로밀리아, 신규 5성 캐릭터 미나모토 치요 추가",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324698"
         },
         {
-          "title": "넥슨, '아주르 프로밀리아' 출시…서브컬처 공략 속도 - 파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202611261538496447"
+          "title": "넥슨 '아주르 프로밀리아', 신규 5성 캐릭터 '미나모토 치요' 추가",
+          "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307341"
         },
         {
-          "title": "넥슨 신작 '아주르 프로밀리아', 국내 정식 출시 - 신아일보",
-          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088442"
+          "title": "아주르 프로밀리아, 12/17(목) 업데이트 서버 점검 안내",
+          "url": "https://bbs.ruliweb.com/mobile/board/320108/read/2298523"
         },
         {
-          "title": "넥슨, 신작 RPG '아주르 프로밀리아' 국내 정식 출시 - 디지털투데이",
-          "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718405"
+          "title": "아주르 프로밀리아, 갤럭시 스토어 인기 및 매출 1위 달성",
+          "url": "https://www.inven.co.kr/webzine/news/?news=323964"
+        },
+        {
+          "title": "[11월 4주차 HA랭킹] 템빨 제대로 받았다! 미르2 독주 끝낸 넥슨, 아주르 프로밀리아까지 상위권 진입",
+          "url": "https://m.hungryapp.co.kr/news/news_view.php?pid=143829&catecode=011&rtype=B&bcode=news"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/3RQcMLdaNzl3OpgQPr3cnwwbFeVyZq_iE3bmh7cs9f9YUZnl07MtWxCcKAsfRhrt47DFFAl1IQvyp2CRYIyN1cY=w128",
@@ -5475,29 +5486,33 @@
     }
   },
   "com.nexon.azurpromilia": {
-    "researchedAt": "2026-11-28T14:47:04.929Z",
+    "researchedAt": "2026-12-18T00:31:09.947Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "신규 오픈",
-      "short": "11/26 정식 출시 후 사전등록 3,000만 명 흥행으로 매출 순위 상승",
-      "summary": "아주르 프로밀리아는 11월 26일 PC·모바일로 정식 출시됐고, 출시 전 사전등록 3,000만 명을 넘기며 사전 다운로드 단계에서 앱스토어와 갤럭시 스토어 인기 1위에 올랐습니다. 출시 2일 만에 누적 매출 1억 위안(약 200억 원)을 돌파했다는 개발사 발표가 보도됐으며, 출시 첫날 매출은 PC가 65%를 넘었습니다. 출시 기념 출석 이벤트, 도산소옥·페페 성장 이벤트, 반올림피자 등 브랜드 컬래버가 함께 진행되면서 매출 상위권 진입을 뒷받침한 것으로 보입니다.",
+      "short": "출시 직후 갤럭시 매출 1위, 구글 매출은 신규 진입 수준",
+      "summary": "정식 출시 3일 만에 삼성 갤럭시 스토어 매출 1위에 올랐다는 보도가 여러 매체에서 확인됩니다. 이 성과는 삼성과의 협업 프로모션(꽝 없는 뽑기 등), 서울 옥외광고, 오프라인 행사가 겹친 시기에 나왔다고 분석됩니다. 같은 시점 구글 플레이 매출은 35위였다는 보도가 있어 43위 진입은 주로 갤럭시 스토어 중심의 흥행과 초반 인게임 이벤트(1.0 버전 한정 뽑기)가 받쳤다고 볼 수 있습니다. 다만 43위 자체의 직접적 원인을 다룬 기사는 찾지 못했습니다.",
       "articles": [
         {
-          "title": "[아주르 프로밀리아] 출시 2일 만에 200억 원 벌었다",
-          "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=113502"
+          "title": "아주르 프로밀리아, 갤럭시 스토어 인기 및 매출 1위 달성",
+          "url": "https://www.inven.co.kr/webzine/news/?news=323964"
         },
         {
-          "title": "넥슨 퍼블리싱 2연타 홈런, 템빨과 아주르 성공적 출격",
-          "url": "https://www.gamemeca.com/view.php?gid=1784342"
+          "title": "아주르 프로밀리아, 삼성과의 협업으로 갤럭시 최고 매출 1위",
+          "url": "https://www.thisisgame.com/articles/433516"
         },
         {
-          "title": "템빨 구글 매출 3위...넥슨 신작 2종 흥행 돌풍",
-          "url": "http://www.gamey.kr/news/articleView.html?idxno=3020017"
+          "title": "인기 순위에 이어 매출까지…‘아주르 프로밀리아’, 갤럭시 스토어 매출 1위 달성",
+          "url": "http://www.gamey.kr/news/articleView.html?idxno=3020065"
         },
         {
-          "title": "'아주르 프로밀리아' 26일 출시, 피자·치킨 컬래버까지 예고",
-          "url": "https://www.thisisgame.com/articles/433166"
+          "title": "콘텐츠로 사로잡고 오프라인 이벤트로 유혹… 장기흥행 노리는 넥슨 ‘아주르 프로밀리아’",
+          "url": "https://www.dt.co.kr/article/12098248"
+        },
+        {
+          "title": "삼성 손잡고 ‘꽝 없는 뽑기’·서울 옥외광고…아주르 프로밀리아, 갤럭시 스토어 정상",
+          "url": "https://www.wikitree.co.kr/articles/1179157"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/3RQcMLdaNzl3OpgQPr3cnwwbFeVyZq_iE3bmh7cs9f9YUZnl07MtWxCcKAsfRhrt47DFFAl1IQvyp2CRYIyN1cY=w128",
@@ -6124,6 +6139,37 @@
       "videoImage": "https://play-lh.googleusercontent.com/A1HnUntaAwlO9BjuDyidxc5WDSzYQQsD6A_lLZi59TqSL-oAHFmZViGtoC8anTE6y6o57RF5vceEGahshNQJ=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.king.candycrushsaga&hl=ko&gl=kr",
       "recentChanges": "캔디크러쉬사가에서 즐거운 시간 보내고 계신가요? 게임이 매주 새롭게 업데이트되니, 잊지 말고 최신 버전을 다운로드해서 새로운 기능과 레벨을 만나보세요!<br><br>게임이 처음이라면 수줍어하지 말고 즐기세요! <br><br>쉬다 돌아왔나요? 잘 왔어요! <br><br>함께 즐겨봐요!"
+    }
+  },
+  "6449023119": {
+    "researchedAt": "2026-12-18T00:31:17.755Z",
+    "verified": true,
+    "data": {
+      "verified": true,
+      "category": "컨텐츠 업데이트",
+      "short": "4.0 '가방 속 순례' 축제 업데이트로 신규 6성 캐릭터·챕터 추가 (12/17)",
+      "summary": "하오플레이가 12월 17일 4.0 버전 '가방 속 순례' 축제 업데이트를 진행하며 신규 메인 챕터와 순례 한정 6성 마도학자 릴리아, 6성 드레이크, 4성 글린두르를 추가했다. 로그인과 출석으로 6성 캐릭터와 의상을 무료로 받을 수 있는 이벤트도 함께 열렸다. 기사에서는 매출 순위 변동을 직접 다루지 않아, 신규 진입은 이 업데이트 효과로 보는 것이 합리적이나 순위 수치 자체는 확인되지 않았다.",
+      "articles": [
+        {
+          "title": "리버스: 1999, 17일 4.0 축제 업데이트",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324484"
+        },
+        {
+          "title": "HAOPLAY '리버스: 1999' 4.0 버전 '가방 속 순례' 업데이트 17일 실시",
+          "url": "https://gamefocus.co.kr/detail.php?number=181217"
+        }
+      ],
+      "icon": "https://play-lh.googleusercontent.com/EVu4ax1GxxSB2Adpbj9Lhu2D2Mnhwkt1hFlCHh0drUzaK-ChepMedhKEGxkokM9V3TmJXPnEGYLGzkzKgb_n=w128",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ1V8WPGn7OQ9kyD8iZqt0xL76K8uQzXlb46NLBKoIeo_uTwlvOJet7U6p9iXzZxV7U31-Iy42_CaOlE9SEk-2ZOmouSL9X=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYDzt4z682NiMDQ181Lhnk_LhB5WOZJBVN6kd5l5zIkTQJhysreXllmb7pMS3zFV0g9W9uLkZ-8yC7YnzOxMkAOuLAtEoM=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZYdVTTfBYZG_zBZWq0ucuZYo89XEqV_YiFLxFJd3fv-1MsiTSmvt3Dwhe27f78LywNSsPxpqOywfpT8Uc-ke-lNe4LrQ=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbQHTmxC0OJfGsFrxUte_CpPPCA4uB2a5hGdORVXUwvyc92QiGu-rd93jOJKc5zX2wHeDWCxUDXpTzNanmniWziFZRemBE=w400"
+      ],
+      "video": "https://www.youtube.com/embed/DGVlAjN0xrg?vq=large&rel=0&autohide=1&showinfo=0",
+      "videoImage": "https://play-lh.googleusercontent.com/pcsb/AEecphYK6oOwzUiPHEGI-MBJ_Mzex0_Ol7aa86GVzlKS66ZpAL8YYOegSomjPgiWUTUaMg_8mJHh5gvMB1XevP1WIsFF6Okm28E=w480",
+      "storeUrl": "https://play.google.com/store/apps/details?id=kr.haoplay.game.and.reverse&hl=ko&gl=kr",
+      "recentChanges": "4.0 버전 가방 속 순례 오픈!<br><br>[순례 이벤트]<br>접속 시 최대 2명 6성 캐릭터 무료 획득<br>레굴루스 테마 의상 증정<br>로그인만해도 40회 뽑기 수령 가능<br>다양한 대박 혜택<br><br>신규 메인 스토리 챕터14 [문지기는 누구인가?] 업데이트!<br>이벤트에 참여하여 풍성한 보상을 획득할 수 있습니다. <br>유후 주크박스·클래식 마스터 디스크, 축제 이벤트·연주의 밤, 신규 스토리 확장 시스템 [틈새의 이세계], 신규 시스템 [과거의 모습], 이색 콘텐츠 [크리터 프라이데이] 및 [크리터 크래시·모르판크 유람], 신규 캐릭터 스토리 등 이벤트도 만나볼 수 있습니다.<br><br>[신규 캐릭터]<br>6성 캐릭터: 사냥 서약의 마녀 릴리아(천체), 드레이크(야수)<br>4성 캐릭터: 글린두르(야수)<br><br>[신규 의상]<br>베릴 - [선율로 풀어낸 운명]<br>보이저 - [우주가 물결칠 때]<br>사냥 서약의 마녀 릴리아 - [무지갯빛 왕관]<br>레굴루스 - [위대한 화음]<br>키페리나 - [별치기 소녀]<br>로렐라이 - [백골 산호초의 노래]"
     }
   }
 }
