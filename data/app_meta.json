@@ -12472,7 +12472,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202512/23/SE202408011919593810064466/0000754709/ko/img/original/0000754709_20251223072918.jpg",
     "released": "2021.07.07",
     "developer": "KURO TECHNOLOGY (HONG KONG) CO., L'''",
-    "country": null,
+    "country": "HK",
     "source": "kr-onestore",
     "title": "퍼니싱:그레이 레이븐"
   },
@@ -12579,5 +12579,76 @@
     "appId": "com.jp.muilab.mui",
     "source": "kr-google-match",
     "title": "mui"
+  },
+  "6742404452": {
+    "released": "2026.12.17",
+    "developer": "HABBY",
+    "country": "CN",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/30/7f/9f307f0b-89be-10d3-77f4-ecf71347ef59/xgw_icon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:totalfootballmobilesoccer20": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202605/20/SE202109241516523740056882/0000776041/ko/img/original/0000776041_20260520171214.png",
+    "released": "2024.07.08",
+    "developer": "GALA SPORTS TECHNOLOGY LIMITED",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "Total Football: Mobile Soccer 20<"
+  },
+  "one:왕이되는자서민에서왕까지세상을지": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202601/09/SE201811231110238560033887/0000740545/ko/img/original/0000740545_20260109172958.png",
+    "released": "2019.06.25",
+    "developer": "chuangcool",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "왕이되는자- 서민에서 왕까지, 세상을 지"
+  },
+  "one:정복자칸": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202401/08/SE201808061818198450029204/0000759993/ko/img/original/0000759993_DP000101_20240108175611.png",
+    "released": "2022.01.21",
+    "developer": "clicktouchgame",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "정복자: 칸"
+  },
+  "one:라스트세이프존": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202611/13/SE202611021515259630071499/0001012251/ko/img/original/0001012251_20261113184058.jpg",
+    "released": "2026.12.18",
+    "developer": "Rakudou Game (HK) Limited",
+    "country": "HK",
+    "source": "kr-onestore",
+    "title": "라스트 세이프 존"
+  },
+  "one:섹스타닷넷더무비이제는685": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/05/SE202307251506337130062051/0001006409/ko/img/original/0001006409_20260605204405.png",
+    "released": "2026.08.28",
+    "developer": "adultfactory19",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "섹스타닷넷 더 무비 : 이제는 685"
+  },
+  "one:노루즈드릴러이야기": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/11/SE202612111628014020072941/0001014856/ko/img/original/0001014856_20261211195831.png",
+    "released": "2026.12.17",
+    "developer": "NOLOSE",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "노루즈 : 드릴러 이야기"
+  },
+  "one:머지뱅가드": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/25/SE202309181104291750062402/0001013099/ko/img/original/0001013099_20261125180757.png",
+    "released": "2026.12.15",
+    "developer": "hornSpirit Inc",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "머지뱅가드"
+  },
+  "gal:은밀한0교시": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/06/SE202511171343201270067615/0001007177/ko/img/original/0001007177_20261106191415.png",
+    "released": "2026.12.17",
+    "developer": "K8GAMES Co.,Ltd",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "은밀한 0교시"
   }
 }
