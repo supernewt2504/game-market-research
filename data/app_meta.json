@@ -97,6 +97,13 @@
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/b9/74/27b974b7-0d3f-5e37-24f7-78db8580f209/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
+  "896112560": {
+    "released": "2014.12.10",
+    "developer": "Kabam Games, Inc.",
+    "country": "US",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/ed/2f/93ed2f86-cbcd-b4f2-7e4e-23d273c33d4e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
   "898986747": {
     "released": "2014.07.30",
     "developer": "AWESOMEPIECE",
@@ -571,6 +578,13 @@
     "developer": "Metacore Games Oy",
     "country": "FI",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/c7/19/c0c71938-1180-c800-73c2-1a596168368f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "1486214495": {
+    "released": "2019.11.12",
+    "developer": "UNICO STUDIO",
+    "country": "TR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/95/b9/2995b9ca-ef7a-ec10-ac8a-8799771a8aef/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
   "1492005122": {
@@ -9902,7 +9916,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202212/15/SE201706152125396990015829/0000766700/ko/img/original/0000766700_DP000101_20221215205322.png",
     "released": "2022.12.16",
     "developer": "Yang Wang",
-    "country": null,
+    "country": "CN",
     "source": "kr-onestore",
     "title": "Dress Up Girl Life Game - Fashion Princess Makeover Games"
   },
@@ -12650,5 +12664,104 @@
     "country": "KR",
     "source": "kr-onestore",
     "title": "은밀한 0교시"
+  },
+  "com.lasertag.lightwars": {
+    "released": "2024.07.12",
+    "developer": "Sunbird Creative Labs LLC",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/ACB2sm6Q0sGNGbNoW5ese-uYP1xPFENUlxpyB5mLttzSDF_-Qx3aBDjM7nD5eKzoR_-SXwFJm7Nre12Hy7g=w48",
+    "source": "google"
+  },
+  "com.openew.monster": {
+    "released": "2026.12.17",
+    "developer": "Habby",
+    "country": "CN",
+    "icon": "https://play-lh.googleusercontent.com/QS19YCYB5Z9QXQb45NIGQBgf763GbhQh3DS5nc9G6oPXMP-6_RFvOU2q3ipF9og3nAYLK4vZSRBGdAeRVM36VA=w48",
+    "source": "google"
+  },
+  "com.nep.tr.hybrid.cg.rock": {
+    "released": "2026.09.17",
+    "developer": "Neptune Corp.",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/o5WuQ4qcFt0kO-S3Mmi2HbvXAVDXW8FiJDvLO0IJ3T72GzwOIj53VSCvPrZ2faVIkxueN8undzUOMBUGBlkSzq0=w48",
+    "source": "google"
+  },
+  "com.pixel.art.coloring.color.number": {
+    "released": "2018.01.24",
+    "developer": "X-FLOW",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/SrSr_L4l99jgmGMy79N0_mEhpdn-fBqpg1hxobrs_daqRyZU-IUaiz3_07Bx-c5fB8JtHE0R5HpB2S8V3XAfJTs=w48",
+    "source": "google"
+  },
+  "com.fc.p.cp.idol.livestreamer.cliker.idle": {
+    "released": "2026.11.25",
+    "developer": "Think Different FC.",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYLmBh3OmPYRULqgFn9eune36jSMgOizKhHp2pDFfuVqtg-InnKCKd_CQJ7_XKBdJ4iRFWj1paoEQcRYWGc8d7tBRLNXx0=w48",
+    "source": "google"
+  },
+  "6844051130": {
+    "released": "2026.12.18",
+    "developer": "GUNWOO KIM",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/87/2c/b7872c77-c857-c22f-040f-953127c4016c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6797715356": {
+    "released": "2026.09.07",
+    "developer": "Voodoo",
+    "country": "FR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/d3/5d/dfd35d26-c6f5-01c4-6f27-38adefef3e72/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:메이크드라마man": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/03/SE201507012152584090006503/0001005003/ko/img/original/0001005003_20261203100345.png",
+    "released": "2026.06.03",
+    "developer": "",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "메이크 드라마: MAN"
+  },
+  "one:라스트어사일럭페스트": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202603/16/SE202401161347052530063207/0001004747/ko/img/original/0001004747_20260316213353.jpg",
+    "released": "2026.03.24",
+    "developer": "",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "라스트 어사일럭: 페스트"
+  },
+  "one:블랙쉐도우키우기": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202510/15/SE202508120559279500067035/0001002112/ko/img/original/0001002112_20251015060331.png",
+    "released": "2025.10.15",
+    "developer": "Superclay Inc",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "블랙 쉐도우 키우기"
+  },
+  "one:luduspvp머지배틀게임": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/15/SE201602140238062270008713/0001014131/ko/img/original/0001014131_20261215032728.png",
+    "released": "2026.12.18",
+    "developer": "TOP APP GAMES LTD",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "LUDUS• PvP 머지 배틀 게임"
+  },
+  "gal:뉴어스서바이버": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/23/SE202604090946205270068680/0001011288/ko/img/original/0001011288_20261123172621.png",
+    "released": "2026.12.14",
+    "developer": "Indie Code, Inc",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "뉴어스 : 서바이버"
+  },
+  "gal:페이트워": {
+    "icon": "https://play-lh.googleusercontent.com/I1qb25KAlr4qjvrSTrXAFIIEhpNLqcC5AmM9aXFj8htg2RhfomV6q2TpFEFbUKBY7u7kcZ1NoidLM72dRwyiLg=w48",
+    "developer": "IGG.COM",
+    "country": "CN",
+    "released": "2025.08.04",
+    "url": "https://play.google.com/store/apps/details?id=com.igg.android.fatewar&hl=ko&gl=kr",
+    "appId": "com.igg.android.fatewar",
+    "source": "kr-google-match",
+    "title": "페이트 워"
   }
 }
