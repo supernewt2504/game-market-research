@@ -1,1 +1,1 @@
-2026-12-20:apple,google,kr_stores
+2026-12-21:apple,google,kr_stores
