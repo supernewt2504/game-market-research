@@ -12249,7 +12249,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/30/SE202303281638006420061378/0001013863/ko/img/original/0001013863_20261130120718.png",
     "released": "2026.12.15",
     "developer": "YNH Games co.,Itd",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "팬덤시티 클래식"
   },
@@ -12321,7 +12321,7 @@
   "6508168951": {
     "released": "2024.07.14",
     "developer": "Sunbird Creative Labs LLC",
-    "country": null,
+    "country": "US",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/ad/2f/d1ad2fbc-861b-279b-aec2-188d08b622b5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -12668,7 +12668,7 @@
   "com.lasertag.lightwars": {
     "released": "2024.07.12",
     "developer": "Sunbird Creative Labs LLC",
-    "country": null,
+    "country": "US",
     "icon": "https://play-lh.googleusercontent.com/ACB2sm6Q0sGNGbNoW5ese-uYP1xPFENUlxpyB5mLttzSDF_-Qx3aBDjM7nD5eKzoR_-SXwFJm7Nre12Hy7g=w48",
     "source": "google"
   },
@@ -12763,5 +12763,52 @@
     "appId": "com.igg.android.fatewar",
     "source": "kr-google-match",
     "title": "페이트 워"
+  },
+  "com.animal.makeover.asmr.cleaning.pet": {
+    "released": "2026.11.25",
+    "developer": "CAT Studio",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYG4Ua9vCdTh9yAj_veqHlevTaEsjTOMX7dCeVfKCciEXRt0lmt2AsrhAJvL3RtUaNwLXXn1HsjaCui6yAskHSoL884iA=w48",
+    "source": "google"
+  },
+  "com.puffer.basedemolish": {
+    "released": "2026.08.05",
+    "developer": "VOODOO",
+    "country": "FR",
+    "icon": "https://play-lh.googleusercontent.com/ZkGi0oQI2RqGK-MgjX7exGoX-uTqCMExZ4aPcAZg7KVSq4XZSPEJZOrQyflhfRFMWY4tenqNYluoWlXwDcXr=w48",
+    "source": "google"
+  },
+  "6791946629": {
+    "released": "2026.08.05",
+    "developer": "Nova Games Technology Limited",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/62/d5/8a62d5ed-7a02-46b3-f1ef-48ef7d85f85f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:혼돈의기록한국편한국설화덱빌딩": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/15/SE202609141034486300070435/0001015105/ko/img/original/0001015105_20261215173912.png",
+    "released": "2026.12.18",
+    "developer": "SixStonegames",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "혼돈의 기록: 한국편 - 한국설화 덱빌딩"
+  },
+  "one:네크로마치": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/16/SE202612142330308200073025/0001015163/ko/img/original/0001015163_20261216144645262.png",
+    "released": "2026.12.18",
+    "developer": "Bomori",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "네크로마치"
+  },
+  "gal:wwechampions무료퍼즐rpg게임": {
+    "icon": "https://play-lh.googleusercontent.com/-IuWDhU_uL3goXM9U2c16BeVf4kF9oHra0xxGrCp8Iq-6Izdpkft5Gcc1nLITYoRvoenz6pCxe08ALAY4ULbOA=w48",
+    "developer": "Scopely",
+    "country": "US",
+    "released": "2017.01.25",
+    "url": "https://play.google.com/store/apps/details?id=com.scopely.whiplash&hl=ko&gl=kr",
+    "appId": "com.scopely.whiplash",
+    "source": "kr-google-match",
+    "title": "WWE Champions"
   }
 }
