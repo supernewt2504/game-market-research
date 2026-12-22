@@ -440,6 +440,13 @@
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/80/79/8a807920-69b6-61be-79a8-9a88a9564c97/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
+  "1454534898": {
+    "released": "2019.11.06",
+    "developer": "Holy Cow Productions India Private Limited",
+    "country": "IN",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/34/3f/a7343fd5-52f3-17f6-8600-cc630950c910/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
   "1455441206": {
     "released": "2019.03.10",
     "developer": "Seeplay Inc.",
@@ -12257,7 +12264,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/23/SE202604090946205270068680/0001011288/ko/img/original/0001011288_20261123172621.png",
     "released": "2026.12.14",
     "developer": "IndieCode",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "뉴어스 : 서바이버"
   },
@@ -12810,5 +12817,105 @@
     "appId": "com.scopely.whiplash",
     "source": "kr-google-match",
     "title": "WWE Champions"
+  },
+  "com.u1.relax.minigame3": {
+    "released": "2026.01.22",
+    "developer": "UltraPub",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaSLzFYZK_fEYps4kyhFyqObbfUjTfkIejtzdhXddNzqC2xz2Umj8mFfz26Yo36E_1XPvcB2dx55IVR3CTxBoK9lDffYUG2=w48",
+    "source": "google"
+  },
+  "com.easybrain.arrow.puzzle3d": {
+    "released": "2026.06.05",
+    "developer": "Easybrain",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/oTGrtX3Fv0KxMANyIStfmXh0QQj8MMiHHJoLNfsSts7xCu7e5OdX4T8p1nKD7vGXqThSiY6Mx_r4F1Bt85Xf=w48",
+    "source": "google"
+  },
+  "6836227270": {
+    "released": "2026.12.20",
+    "developer": "Standegg",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/01/a3/4201a3cd-5bb0-5e91-cce1-d947ac81a723/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6758662578": {
+    "released": "2026.02.10",
+    "developer": "Agave Games",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/ae/bf/35aebf79-f5bd-b951-c267-ae43cf2730e0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6756782953": {
+    "released": "2025.12.23",
+    "developer": "NoMail",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/99/eb/6f99eb0e-7d86-fbeb-2ba4-a0ca1b907e2f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6476336847": {
+    "released": "2024.12.04",
+    "developer": "NEOWIZ",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/67/ff/f467ff6a-7930-d44b-f1c0-9c498d2ea38e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:컴투스프로야구for매니저2027": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/22/IF142158856020090629182843/0000648374/ko/img/original/0000648374_20260922100203.png",
+    "released": "2013.12.06",
+    "developer": "(주)컴투스",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "컴투스프로야구 for 매니저 2027"
+  },
+  "one:우와모험단": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202603/13/SE202305191649311540061664/0001002649/ko/img/original/0001002649_20260313185657.png",
+    "released": "2026.03.19",
+    "developer": "joynetgames",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "우와 모험단"
+  },
+  "one:도토리원정대": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/30/SE202611300033554040072559/0001013881/ko/img/original/0001013881_20261130155924.png",
+    "released": "2026.12.21",
+    "developer": "WORKUNIVERSE",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "도토리 원정대"
+  },
+  "one:던전표류기도트디펜스rpg": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/19/SE202610132002316810070958/0001015369/ko/img/original/0001015369_20261219134522.png",
+    "released": "2026.12.20",
+    "developer": "STARRY",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "던전표류기 - 도트 디펜스 RPG"
+  },
+  "one:애니팡포커": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202404/29/SE201701121232506850013866/0000706315/ko/img/original/0000706315_DP000101_20240429181816.png",
+    "released": "2016.10.20",
+    "developer": "",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "애니팡 포커"
+  },
+  "gal:꿈의여행자별빛여정": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/08/SE202603241814405070068554/0001006319/ko/img/original/0001006319_20260608155724.png",
+    "released": "2026.07.08",
+    "developer": "Hong Kong Xingyou Limited",
+    "country": "HK",
+    "source": "kr-onestore",
+    "title": "꿈의 여행자: 별빛 여정"
+  },
+  "gal:명조워더링웨이브영원을밝힐불씨": {
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYrSwn38iri-J1qBPPQdecEfoKHddPpgx8uHuVBEaZEoF03CA566xtzvTCFXVD5UOY2icGRNKNxRBq7BgvOba3R9NsGbR_D=w48",
+    "developer": "HK KURO GAMES LIMITED",
+    "country": "CN",
+    "released": "2024.05.17",
+    "url": "https://play.google.com/store/apps/details?id=com.kurogame.wutheringwaves.global&hl=ko&gl=kr",
+    "appId": "com.kurogame.wutheringwaves.global",
+    "source": "kr-google-match",
+    "title": "명조:워더링 웨이브 · 영원을 밝힐 불씨"
   }
 }

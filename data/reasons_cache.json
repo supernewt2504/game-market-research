@@ -335,23 +335,14 @@
     }
   },
   "1117270703": {
-    "researchedAt": "2026-12-18T02:26:43.721Z",
+    "researchedAt": "2026-12-22T00:32:52.167Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "매출 이벤트",
-      "short": "월드컵 연동 대형 이벤트로 매출 순위 상승 추정(한국 기사 미확인)",
-      "summary": "한국 App Store 기사는 찾지 못했다. 일본 Sensor Tower 집계 기사에 따르면 6월 11일 시작된 월드컵 연동 대규모 이벤트 이후 eFootball의 매출이 크게 늘었고, 8월까지 이어진 시리즈 31주년 캠페인도 상승세를 유지시킨 것으로 보인다. 다만 이 기사들은 일본 시장 기준이며, 한국 차트의 60계단 상승 원인을 직접 확인한 자료는 아니다. 스토어 업데이트 내역은 일반적인 데이터 업데이트 문구뿐이라 원인 판단의 근거가 되지 못한다.",
-      "articles": [
-        {
-          "title": "W杯連動で盛り上がった『eFootball』が7月アプリストア売上ランキング首位 3カ月連続で 期待作『ホロドリ』は集計1週間ながら4位に登場",
-          "url": "https://gamebiz.jp/news/430932"
-        },
-        {
-          "title": "26年6月アプリストア売上ランキング、W杯との連携イベントの『eFootball』が2カ月連続の首位 新作『イナイレクロス』もTOP30入り",
-          "url": "https://gamebiz.jp/news/429315"
-        }
-      ],
+      "category": "기타",
+      "short": "한국어 기사 미확인, 데이터 업데이트 외 원인 불명확",
+      "summary": "한국어 기사에서 이번 28계단 상승의 직접 원인을 확인하지 못했다. 스토어 최근 업데이트 내역은 '게임 내 각종 데이터 업데이트'와 오류 수정뿐이라 순위 급등을 설명하기 어렵다. 검색된 자료는 일본어 기사와 2026년 월간 집계로, 6월 월드컵 연동 대규모 이벤트, 7월 페스티벌 이벤트, 4월 10억 다운로드 기념 캠페인 등이 매출 상승과 연관된 것으로 보도됐지만 이번 상승 시점과의 직접 연결은 확인되지 않았다.",
+      "articles": [],
       "icon": "https://play-lh.googleusercontent.com/jn-jaGEFUPiu0dBP9O6PjiRk-BCwFFLm0RdeOjLH-qLYjhHJlzNBMgl3Sah24htajj67_fdve-DzGsqmMUx1tqQ=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/CfFU4pqBrg8fQRMF6uXwiHY_xSFkT3O-BKkiOITrEQ6XxOe0RDg3O9o3H4d9RT7z4ZEU2C3mv3GUU6wTMGNVB_0=w400",
@@ -837,13 +828,13 @@
     }
   },
   "1471486284": {
-    "researchedAt": "2026-12-19T00:32:00.417Z",
+    "researchedAt": "2026-12-22T00:32:58.362Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "패스 개편·랭킹 업무·신규 슬롯 추가 업데이트 영향 추정",
-      "summary": "최근 기사에서는 이 게임의 11계단 상승 원인을 직접 설명한 내용을 찾지 못했습니다. 검색된 2026년 12월 기사는 같은 NHN의 '한게임 로얄홀덤' 대회(HPT) 관련이라 이 게임과 다릅니다. 스토어 업데이트 내역상 패스 보너스 개편, 랭킹 업무 추가, 신규 슬롯 Paws Cash 잭팟 도입이 확인되므로, 이들 콘텐츠 업데이트가 매출 상승의 원인일 가능성이 있으나 추정입니다.",
+      "short": "겨울 이벤트·랭킹 미션·패스 개편 등 업데이트 효과로 추정(근거 기사 미확인)",
+      "summary": "검색으로 찾은 기사들은 2025년 PC방 순위, 2024년 웹보드 규제 완화, 과거 포커 대회 관련 보도였고, 이번 App Store 매출 14계단 상승을 직접 설명하는 최신 기사는 없었습니다. 따라서 제공된 스토어 업데이트 내역을 근거로 판단하며, 겨울 한정 이벤트(붕어빵 장수 레온), 패스 보너스 개편, 랭킹 업무 추가, 신규 슬롯 잭팟 등 콘텐츠 업데이트가 복합적으로 작용한 것으로 추정됩니다. 다만 매출 증가의 구체적 원인은 기사로 확인되지 않아 추정 단계입니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/Imi0dOs8mMcOxNvc4MGXbfdG1QNKgE70v1DYU4GTIXPlbCy5RGoC-XjBRdEwvb-jDGXAXFj9j43c7flORYphv7I=w128",
       "screenshots": [
@@ -1038,13 +1029,13 @@
     }
   },
   "1507872328": {
-    "researchedAt": "2026-12-21T00:32:18.040Z",
+    "researchedAt": "2026-12-22T00:33:14.150Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "버그 수정 위주 업데이트, 상승 원인 기사 미확인",
-      "summary": "스토어 업데이트 내역에는 버그 수정과 UI/UX 최적화만 있어 6계단 상승을 설명하기 어렵다. 검색된 자료는 순위 차트 페이지뿐이었고, 상승 원인을 이벤트나 콜라보, 신규 콘텐츠와 연결한 기사는 찾지 못했다. 차트 데이터상 이 게임은 2026년 11~12월 카지노 매출 1위를 유지하고 있어 특정 단발성 요인보다 꾸준한 매출 흐름이 반영된 것으로 보이나, 이는 추정이다.",
+      "short": "버그 수정 업데이트 외 상승 원인 기사 미확인",
+      "summary": "검색으로는 WPL의 6계단 상승 원인을 직접 설명하는 최신 한국어 기사를 찾지 못했다. 제공된 스토어 업데이트 내역은 기타 버그 수정과 UI/UX 최적화뿐이라 신규 기능이나 이벤트 근거가 되지 않는다. 다만 검색된 자료에 따르면 매일 17시 무료 프리롤과 12월 20일부터 시작된 제10회 WPL 메인 대회 일정이 있어, 이 대회 일정이 매출 순위에 영향을 주었을 가능성은 추정으로만 남긴다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/QQVS3cmt_fMF91ecz8fHExUP_VJUty-9dCmA7sOZQR3086-4nD-2ANOA2cOkFeiHt5eFW55CZJGpiaO_BahNZA=w128",
       "screenshots": [
@@ -2298,22 +2289,23 @@
     }
   },
   "6475757306": {
-    "researchedAt": "2026-12-14T01:26:40.024Z",
+    "researchedAt": "2026-12-22T00:33:31.435Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "새 레벨·디즈니 캐릭터·신기능 업데이트 반영, 기사 미확인",
-      "summary": "최신 한국어 기사에서 이 게임의 8계단 상승 원인을 다룬 내용은 찾지 못했습니다. 검색된 기사는 2025년 신작 매출 순위(디즈니 솔리테어 7위, 개발사 슈퍼플레이)를 다룬 것이라 이번 상승 원인을 설명하지 않습니다. 스토어 업데이트 내역에 새 레벨, 새 디즈니 캐릭터 잠금 해제, 새 디즈니 기능, 성능 개선이 포함되어 있어 이 콘텐츠 업데이트가 상승에 영향을 준 것으로 추정되지만, 이는 기사로 확인되지 않은 추정입니다.",
+      "short": "신규 레벨·디즈니 캐릭터·신기능 업데이트 추정(미검증)",
+      "summary": "이번 순위 상승은 스토어 최근 업데이트 내역에 나온 신규 레벨 추가, 신규 디즈니 캐릭터 잠금 해제, 신규 디즈니 기능 도입, 성능 개선 등 콘텐츠 업데이트가 계기였을 가능성이 있습니다. 다만 이번 상승을 직접 다룬 최신 한국어 기사는 찾지 못했고, 검색된 자료는 2025년 출시 후 매출 순위 기사 등 간접 정보에 그쳐 원인은 추정입니다. 상승 시점과 업데이트 배포일을 대조해 확인이 필요합니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbNV5_ZF9nailam7SYYvy6MLRv7YMhWGnDcTlAWaO9bBcwx1qylw7toEt7mUhpQrNKuYjcaNp3uyU7WUOiCSZYJdgHyjHvh=w128",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/zvo2xE-bjdYutKX0cAkArT6UXO4xNvzcizmNUIpDepyL_jgwaHV-qGJdPbGOEWxrQaxkPKsC6SBJFBxdDutbsA=w400",
-        "https://play-lh.googleusercontent.com/RdFD_PbH68K-3_Unb9nHWe4B3zsmSpOPOay5STYVhCCVnYK7JiO8xNrJwcSQ__2qubHylHkGn-N4yIEP2Ge2Dvs=w400",
-        "https://play-lh.googleusercontent.com/BWKGf0_Rw-IGMsWx5SWTDy54jgF1Io7dlTB7tQZ6m6FrjWMlNH4KlPDAJ6xcDlg1wV7ZVUuqO8WGp1m3cdMfWQ=w400",
-        "https://play-lh.googleusercontent.com/Bw195zICTBPS3StSN7nxFT48BvHft2JhO4FNIMu4xkwJpsAl7agmDslrz5WVC71lwkcQ6CSRQYg12VU-Ho52C1U=w400"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZPL-RvdDoWwfHBbvEj99Qm_e0xULTZ-k63RspHXeXvff1wGEkxkogGPSOeeXYGT00offE1pqFLX2oOrLEWEG2EQ9Hoig=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha5S6SgqyH6KCqowiC_NwoFDvO4Vht7CfbliIAzoHARSTZGzN3TGcjpmfHIzKA5w531hXizDY0dvDwXVzUUoPTuoUEwjG_b=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaMvL66l3qEAmIQTSd8gMEUiENuUq048SFYmv1wsSrEWUGn6T0f48W0HGTLtRrhNPQFkCTElOLLik7_HORXbpRPDBZSkIM=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYXw8m3RJdlnoCv3ni8872bZU46ys_vMn4eZ8aqJsU0bLZr4nnDymmM-lwm4lJSxCOBhRRovA7RmYgCvELu7aF51cqJpQ=w400"
       ],
-      "video": null,
+      "video": "https://www.youtube.com/embed/rOU0rk9LV80?vq=large&rel=0&autohide=1&showinfo=0",
+      "videoImage": "https://play-lh.googleusercontent.com/pcsb/AEecphaDSlK66nU2SQYKFP0iOy1P4Lc1oMkeWpMs6nfb0XbLjIwYGjBZgARmdUdzmgS2Mh_qYr-7ZhdqNDZlNmeHOcK-IM7FoQ=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.superplaystudios.disneysolitairedreams&hl=ko&gl=kr",
       "recentChanges": "Get ready for an amazing update!<br>* Prepare for NEW levels!<br>* Unlock NEW Disney characters!<br>* Join the magic with NEW DISNEY FEATURES!<br>* Enjoy performance improvements for a smoother gaming experience!<br>Play Disney Solitaire!"
     }
@@ -2382,13 +2374,13 @@
     }
   },
   "6761893238": {
-    "researchedAt": "2026-12-15T00:31:57.108Z",
+    "researchedAt": "2026-12-22T00:32:44.772Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "시즌·패스",
-      "short": "S1 방사능 위기 시즌 추가 등 업데이트로 순위 상승 추정",
-      "summary": "검색으로는 이 순위 상승을 직접 다룬 최신 한국어 기사를 찾지 못했습니다. 공식 사이트에는 2026년 12월 11일자 'Top Force - S1 Radiation Crisis' 이벤트 공지가 올라와 있어, 신규 시즌 모드 [S1: 방사능 위기] 추가가 매출 순위 상승의 가장 유력한 계기로 보입니다. 다만 이는 스토어 업데이트 내역(recentChanges)에 근거한 추정이며, 아랍어 추가와 같은 다른 업데이트의 기여도는 확인되지 않았습니다.",
+      "category": "컨텐츠 업데이트",
+      "short": "대통령 칭송 즉시보상·채팅 번역 개선 등 업데이트 반영(추정)",
+      "summary": "검색으로는 Top Force(탑 포스)의 순위 상승을 직접 다룬 최신 한국어 기사를 찾지 못했다. 따라서 스토어 업데이트 내역을 근거로 판단하며, 이는 추정이다. 최근 업데이트에는 '대통령 칭송' 즉시 보상 기능, 부통령 관직 신청 자동 승인 설정, 언어별 채팅 알림 설정이 신규로 포함됐다. 또한 다국어 채팅 번역 개선과 월드맵에서의 용병 검색 개선도 이루어져, 연맹·다국어 플레이어와 용병 공격 이벤트 참여자의 편의성이 높아진 점이 상승과 관련이 있을 가능성이 있다. 다만 36계단 상승의 정확한 원인은 매출 이벤트나 프로모션 등 업데이트 외 요인일 수도 있어 확인이 필요하다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYU1gGvfPoycCo5Jvo3DgiLp30iW1RnlAhF9om6rOXcyq2yPiabKlSyRhdN80YujOWixmp4J1wG9vpv0vRSiJyzIUMzeQ=w128",
       "screenshots": [
@@ -2399,17 +2391,17 @@
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.project.idle.cd&hl=ko&gl=kr",
-      "recentChanges": "[신규 기능]<br>1. 신규 시즌 모드 [S1: 방사능 위기]가 추가되었습니다. 해당 시즌은 곧 시작될 예정이며, 서버가 일정 진행도에 도달하면 해제됩니다.<br>2. 신규 게임 언어로 아랍어가 추가되었습니다.<br>3. [설정] &gt; [일반 설정]에 진동을 켜거나 끌 수 있는 옵션이 추가되었습니다.<br>4. [전장 결전] 이벤트 상세 화면에 시간대 전환 버튼이 추가되었습니다.<br>5. 연맹 채팅 답글에 이미지 인용 기능이 추가되었습니다."
+      "recentChanges": "【신규】<br>1. “대통령 칭송” 기능이 추가되었습니다. 대통령을 칭송하면 순서를 기다릴 필요 없이 원하는 대통령 아이템 1개를 선택해 즉시 보상으로 받을 수 있습니다.<br>2. 이제 부통령도 관직 신청 자동 승인 기능을 켜거나 끌 수 있습니다.<br>3. 채팅 화면 오른쪽 상단의 “설정” → “읽지 않은 메시지 설정”에서 언어별 채널과 연맹 공지의 빨간 점 표시 조건을 설정할 수 있습니다.<br><br>【최적화】<br>1. 다양한 언어를 사용하는 플레이어들이 더욱 원활하게 소통할 수 있도록 게임 내 채팅 번역 기능을 개선했습니다.<br>2. “용병 공격” 이벤트의 용병 검색 기능을 개선했습니다. 이제 월드맵에서 바로 용병을 빠르게 검색할 수 있습니다."
     }
   },
   "6756989323": {
-    "researchedAt": "2026-12-08T00:31:30.459Z",
+    "researchedAt": "2026-12-22T00:32:40.011Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "Season 2 업데이트 이벤트 추정, 원인 미확인",
-      "summary": "App Store 25계단 상승의 직접적인 원인을 설명하는 기사는 찾지 못했다. 스토어 업데이트 내역상 Google Play 기준 2026년 12월 2일 업데이트와 'Season 2: Frozen Era' 이벤트(12/13 종료)가 확인되지만, 이는 Google Play 페이지 정보이며 App Store 순위 상승과의 인과는 검증되지 않았다. 과거 SNS 광고 효과로 인기 차트 1위에 올랐다는 기사는 있으나 시점이 달라 이번 상승 원인으로 단정할 수 없다.",
+      "short": "원인 미확인: 스토어 'New Update'만 확인, 기사 없음",
+      "summary": "최신 한국어 기사에서는 이 게임의 순위 상승 원인을 확인하지 못했다. 검색된 자료는 기프트 코드 안내와 공략 글이 대부분이었다. 제공된 스토어 업데이트 내역은 'New Update.'뿐이라 구체적 근거가 없다. 앱스토어 소개문에 '풍요로운 수확의 계절' 이벤트가 언급되어 있으나 상승 시점과의 연관은 확인되지 않아 원인으로 단정할 수 없다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/HOFXbIOJIZGru5_UM5hdGDmP7HIgxGJEx4dQAbPClmAtrNw3tVL9fY5NNHfa7VgIMFU-Sr3-s5FQGfaYJYhP=w128",
       "screenshots": [
@@ -2468,15 +2460,15 @@
     }
   },
   "6618142292": {
-    "researchedAt": "2026-12-15T00:32:15.187Z",
+    "researchedAt": "2026-12-22T00:33:08.615Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "신규 요리·신규 지역 추가 업데이트로 매출 순위 상승 추정",
-      "summary": "이번 순위 상승의 직접적 원인을 다룬 최신 한국어 기사는 찾지 못했습니다. 검색된 자료는 다운로드 안내, 공략, 쿠폰 등 일반 정보뿐이었습니다. 스토어 업데이트 내역에 있는 신규 요리와 신규 지역 추가, 문제 수정을 근거로 콘텐츠 업데이트가 매출 상승에 영향을 줬을 가능성이 있다고 추정하지만, 이는 검증되지 않은 추측입니다.",
+      "short": "신규 요리·신규 지역 추가 업데이트로 매출 순위 7계단 상승",
+      "summary": "순위 상승 원인을 직접 다룬 최신 한국어 기사는 찾지 못했다. 스토어 업데이트 내역에 따르면 신규 요리와 탐색·리모델링이 가능한 신규 지역이 추가됐고, 여러 문제도 수정됐다. 신규 콘텐츠 공개와 버그 수정이 함께 이뤄진 시점에 매출 순위가 오른 것으로 보이지만, 이는 업데이트 내역에 근거한 추정이다.",
       "articles": [],
-      "icon": "https://play-lh.googleusercontent.com/DxEYTS_nNDbesjgAGulDTgl8V2cV42UUmeOGPei2c95XRW7GY_XgihSsaPF7rnRua18Egkd1-siIgbkVjq73Hg=w128",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY52kYc3xgFpOoVctHqJBdIMv48w9fwNYSacyIplJ1dNU4BSo8-H0qZCGHrteTbLpx01h8Alq-AXfCbFrsNj3hc2y6I17o=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/Hre6jQuJQP_MWviZUP3CR8A5vrYjEjO3quBgJI2QARLMgRhcXrhrUAHTPD0FO_Ma7sAhwdgvgT_sjNbRiHt9vA=w400",
         "https://play-lh.googleusercontent.com/54TLYBbWevQAdO14Baj6mF_K9BwIwxc3lZdec4-ENE0e7LsaY7mpNWKXA49nxSv-ZWfEDt26opGVIQEMKfLRfw=w400",
@@ -2511,13 +2503,13 @@
     }
   },
   "6767834940": {
-    "researchedAt": "2026-12-11T00:33:20.985Z",
+    "researchedAt": "2026-12-22T00:33:03.927Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "그룹 채팅·이미지 전송 추가 후 매출 순위 상승 추정",
-      "summary": "탑 로드의 상승 원인을 다룬 최신 한국어 기사는 찾지 못했다. 모바일인덱스 순위 페이지에서는 탑 로드가 앱스토어 매출 순위 상위권에 있는 것이 확인되지만, 상승 이유는 나와 있지 않다. 스토어 업데이트 내역에 있는 사용자 지정 그룹 채팅방과 1:1 대화 이미지 전송 추가를 근거로 컨텐츠 업데이트가 상승 요인일 가능성이 있으나, 이는 추정이며 검증되지 않았다.",
+      "short": "겨울 축제 시리즈 이벤트 예고·생일 케이크 이모티콘 추가 (추정)",
+      "summary": "검색으로는 탑 로드의 8계단 상승 원인을 설명하는 기사를 찾지 못했다. 모바일인덱스 순위 페이지에서는 탑 로드의 매출 순위가 확인되지만 상승 이유는 나오지 않는다. 따라서 스토어 최근 업데이트 내역의 겨울 축제 시리즈 이벤트 예고와 생일 케이크 이모티콘 추가를 근거로 한 추정이며, 실제 원인은 검증되지 않았다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/F9Nk01jBia2OZFGndBuTP-rJ-ThbicTHpxJj3iZIk-M1-V8qFhVuVQWYAG_zCuggkiRXHrfqyU5XwZPhAJyAfA=w128",
       "screenshots": [
@@ -2528,7 +2520,7 @@
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.gamespark.topking.gp&hl=ko&gl=kr",
-      "recentChanges": "사용자 지정 그룹 채팅방 기능 추가. 여러 영주가 같은 대화방에서 채팅 가능.<br>1:1 대화 이미지 전송 기능 추가."
+      "recentChanges": "[겨울 축제] 시리즈 이벤트 곧 시작! (자세한 정보는 시스템 설명 우편 확인)<br>[생일 케이크] 이모티콘 추가."
     }
   },
   "6739554056": {
@@ -2609,13 +2601,13 @@
     }
   },
   "com.project.idle.cd": {
-    "researchedAt": "2026-12-12T00:32:07.029Z",
+    "researchedAt": "2026-12-22T00:33:18.526Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "신규 시즌 S1 '방사능 위기' 등 콘텐츠 업데이트 추정(기사 미확인)",
-      "summary": "검색에서 Top Force(탑 포스) 관련 최신 한국어 기사를 찾지 못했습니다. 따라서 스토어 업데이트 내역을 근거로 판단하면, 신규 시즌 모드 [S1: 방사능 위기]와 아랍어 언어 추가, 전장 결전 이벤트 화면 개선 등 콘텐츠 업데이트가 순위 상승의 유력한 원인으로 보입니다. 다만 실제 매출 순위 변동의 직접적 원인은 확인되지 않았으므로 추정입니다. 시즌 서버 진행도 도달 후 해제된다는 점도 함께 고려할 필요가 있습니다.",
+      "short": "대통령 칭송 보상 등 신규 기능·채팅 번역 개선",
+      "summary": "검색으로는 Top Force: 탑 포스의 이번 순위 상승을 직접 다룬 최신 한국어 기사를 찾지 못했습니다. 스토어 업데이트 내역을 근거로 보면, '대통령 칭송' 기능으로 원하는 대통령 아이템을 즉시 보상받을 수 있게 된 점과 부통령 자동 승인 설정, 채팅 번역 개선이 주요 변화입니다. 다만 이것이 매출 상승으로 이어졌다는 직접 근거는 없어 원인은 추정이며, 기사 확인 후 재검증이 필요합니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYU1gGvfPoycCo5Jvo3DgiLp30iW1RnlAhF9om6rOXcyq2yPiabKlSyRhdN80YujOWixmp4J1wG9vpv0vRSiJyzIUMzeQ=w128",
       "screenshots": [
@@ -2626,7 +2618,7 @@
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.project.idle.cd&hl=ko&gl=kr",
-      "recentChanges": "[신규 기능]<br>1. 신규 시즌 모드 [S1: 방사능 위기]가 추가되었습니다. 해당 시즌은 곧 시작될 예정이며, 서버가 일정 진행도에 도달하면 해제됩니다.<br>2. 신규 게임 언어로 아랍어가 추가되었습니다.<br>3. [설정] &gt; [일반 설정]에 진동을 켜거나 끌 수 있는 옵션이 추가되었습니다.<br>4. [전장 결전] 이벤트 상세 화면에 시간대 전환 버튼이 추가되었습니다.<br>5. 연맹 채팅 답글에 이미지 인용 기능이 추가되었습니다."
+      "recentChanges": "【신규】<br>1. “대통령 칭송” 기능이 추가되었습니다. 대통령을 칭송하면 순서를 기다릴 필요 없이 원하는 대통령 아이템 1개를 선택해 즉시 보상으로 받을 수 있습니다.<br>2. 이제 부통령도 관직 신청 자동 승인 기능을 켜거나 끌 수 있습니다.<br>3. 채팅 화면 오른쪽 상단의 “설정” → “읽지 않은 메시지 설정”에서 언어별 채널과 연맹 공지의 빨간 점 표시 조건을 설정할 수 있습니다.<br><br>【최적화】<br>1. 다양한 언어를 사용하는 플레이어들이 더욱 원활하게 소통할 수 있도록 게임 내 채팅 번역 기능을 개선했습니다.<br>2. “용병 공격” 이벤트의 용병 검색 기능을 개선했습니다. 이제 월드맵에서 바로 용병을 빠르게 검색할 수 있습니다."
     }
   },
   "com.percent.aos.luckydefense": {
@@ -3944,13 +3936,13 @@
     }
   },
   "com.neowiz.games.poker": {
-    "researchedAt": "2026-12-02T12:44:30.329Z",
+    "researchedAt": "2026-12-22T00:33:26.089Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "컨텐츠 업데이트",
-      "short": "랭킹 페스타 개편(브론즈~마스터 리그 신설) 등 업데이트로 6계단 상승 추정",
-      "summary": "최신 한국어 기사를 찾지 못해 스토어 업데이트 내역을 근거로 판단했습니다. 랭킹 페스타 개편으로 브론즈~마스터 리그가 신설되었고, 닉네임 명찰 아이템과 랭킹샵 골드 뽑기·신규 아바타가 추가되었습니다. 이러한 경쟁 콘텐츠와 상점 요소 강화가 매출 순위 상승의 원인일 가능성이 있으나, 기사로 확인되지 않은 추정입니다.",
+      "category": "기타",
+      "short": "원인 미확인: 최신 기사 없음, 안정화 업데이트만 확인",
+      "summary": "최신 한국어 기사에서 이 게임의 5계단 상승(46위) 원인을 확인하지 못했습니다. 검색된 기사들은 2020년 전후의 월초 결제 집중이나 이벤트 효과를 다룬 과거 사례라 현재 순위 변동과 직접 연결되지 않습니다. 스토어 최근 업데이트도 '서비스 안정화 업데이트'뿐이라 콘텐츠나 이벤트 근거가 부족하므로 원인은 판단 보류합니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/WlIeD6KGZhgc-F7cEcoI9EkOi7IiN_cTHXnO00wCDrOJGPWcHJ0wFhwq2egbQeR9xzhesCGVV9XHpBN9cqoKIuY=w128",
       "screenshots": [
@@ -3962,7 +3954,7 @@
       "video": "https://www.youtube.com/embed/5KXX_T_TTJA?vq=large&rel=0&autohide=1&showinfo=0",
       "videoImage": "https://play-lh.googleusercontent.com/Q10iga6VCRCyRixN49DEQRhWR0wrprdlLfGFKSKGr9s9yVkyW5hIN8_4giWhB69wIg-4CkBT6OCg9bUwFgACGII=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.neowiz.games.poker&hl=ko&gl=kr",
-      "recentChanges": "- 랭킹 페스타 개편 (브론즈~마스터 리그 신설)<br>- 닉네임 명찰 아이템 추가<br>- 랭킹샵 골드 뽑기·신규 아바타 추가<br>- 서비스 안정화 업데이트"
+      "recentChanges": "- 서비스 안정화 업데이트"
     }
   },
   "com.nhnent.pokerclassic": {
