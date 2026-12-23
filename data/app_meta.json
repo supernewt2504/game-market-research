@@ -7531,7 +7531,7 @@
   "com.papegames.lysk.kr": {
     "released": "2024.01.08",
     "developer": "InFold Games",
-    "country": null,
+    "country": "CN",
     "icon": "https://play-lh.googleusercontent.com/5x2dfdcyMkHFW5RImP8BkNoQoWENWIvKwm2W2iRL8Adln7WLeJZi-JIr8kAJ0rUalVzA4qVS6WNpK7TjQa-3=w48",
     "source": "google"
   },
@@ -8676,7 +8676,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202607/07/SE202103041556380490055161/0000775275/ko/img/original/0000775275_20260707132350.png",
     "released": "2024.06.17",
     "developer": "springcomes",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "돌격 기사단: 방치형 RPG"
   },
@@ -12295,7 +12295,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202104/19/SE202102161743204010055013/0000755014/img/original/0000755014_DP000101_20210419224656.png",
     "released": "2021.03.27",
     "developer": "SuperMae",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "합성검 던지기 : 방치형 키우기"
   },
@@ -12456,7 +12456,7 @@
   "com.spcomes.hellotown": {
     "released": "2024.12.17",
     "developer": "Springcomes",
-    "country": null,
+    "country": "KR",
     "icon": "https://play-lh.googleusercontent.com/J29VE4dkPJui3w_8dNhBvUmins7rOZPpQtmaYlbyNQZGrIRkfmi9S2CuTiayp6YsCS799naRNFBy7fJWRl0Vdw=w48",
     "source": "google"
   },
@@ -12803,7 +12803,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/15/SE202609141034486300070435/0001015105/ko/img/original/0001015105_20261215173912.png",
     "released": "2026.12.18",
     "developer": "SixStonegames",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "혼돈의 기록: 한국편 - 한국설화 덱빌딩"
   },
@@ -12977,7 +12977,7 @@
   "6839865847": {
     "released": "2026.12.19",
     "developer": "Game Duo Co.,Ltd.",
-    "country": null,
+    "country": "KR",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/9a/d7/459ad7dd-6244-29bc-7e8c-c1e28cbce8ee/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -13010,5 +13010,29 @@
     "country": null,
     "source": "kr-onestore",
     "title": "맥스 클래식"
+  },
+  "one:2026프로야구g0": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202603/30/SE201907031110020700044777/0001003809/ko/img/original/0001003809_20260330182733.png",
+    "released": "2026.03.18",
+    "developer": "HAEGIN",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "2026 프로야구G0"
+  },
+  "one:혼돈의기록한국편한국설화덱빌기": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/15/SE202609141034486300070435/0001015105/ko/img/original/0001015105_20261215173912.png",
+    "released": "2026.12.18",
+    "developer": "Sixstonegames",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "혼돈의 기록: 한국편 - 한국설화 덱빌「 기"
+  },
+  "one:프리서바이버오프라인공부할필요": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202612/14/SE202611260023519340072432/0001015019/ko/img/original/0001015019_20261214133856.jpg",
+    "released": "2026.12.21",
+    "developer": "",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "프리 서바이버- 오프라인,공부할 필요"
   }
 }
