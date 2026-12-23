@@ -212,14 +212,19 @@
     }
   },
   "947258826": {
-    "researchedAt": "2026-12-23T01:26:21.343Z",
+    "researchedAt": "2026-12-23T02:26:26.642Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "시즌·패스",
-      "short": "시즌19 개막·신규 직업 '속기사'·마피아패스 시즌19 시작",
-      "summary": "스토어 업데이트 내역에 따르면 마피아42 19번째 시즌이 시작되며 신규 직업과 스킨이 추가되고 밸런스가 조정되었다. 공식 X 계정도 시즌 19 신규 직업 '속기사' 업데이트와 함께 마피아패스 시즌 19가 시작된다고 공지했다. 다만 매출 순위 상승을 직접 다룬 한국어 기사는 찾지 못해 검증되지 않았으며, 38계단 상승의 원인은 시즌 개막에 따른 추정으로만 판단한다.",
-      "articles": [],
+      "category": "컨텐츠 업데이트",
+      "short": "시즌19 신규 직업·스킨 추가 및 밸런스 조정(기사 미확인, 추정)",
+      "summary": "스토어 업데이트 내역에 따르면 시즌 19가 시작되며 신규 직업, 스킨 추가와 밸런스 조정이 이뤄졌습니다. 공식 X 계정은 신규 직업 '속기사'와 마피아패스 시즌 19의 동시 시작을 안내했지만, 이는 소셜 게시물이라 기사로 검증되지 않았습니다. 한국어 기사(게임뷰)는 주간 통합 순위가 152위에서 65위로 상승했다고만 보도할 뿐 앱스토어 매출 38계단 상승의 원인은 설명하지 않아, 원인은 업데이트 내역에 근거한 추정입니다.",
+      "articles": [
+        {
+          "title": "카카오게임즈 ‘도깨비의세계’ 7주째 매출 왕좌…신작 ‘템빨’ 추격 시동",
+          "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=62707"
+        }
+      ],
       "icon": "https://play-lh.googleusercontent.com/WDmskcXWZg3KGLKdTd4DOAmMCfO3fuV7J3-074To22GFvVaFVE3Nyu-RJdVTrG4hqMD7AK5oKm3-0uzhj80cWzs=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphYt-PkXOtY1zzfPh4Kx9cGzanGVLlju_Ho5cti4q3aHKIUvNUiUKTofEjeqdJNYNghzYxHi9yDhM8oKSOFt5hL_Ed1-Z7A=w400",
@@ -1612,13 +1617,13 @@
     }
   },
   "com.gof.global": {
-    "researchedAt": "2026-12-23T01:26:50.041Z",
+    "researchedAt": "2026-12-23T02:27:01.085Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "확장팩 2탄·누적 로그인 보상 추가 업데이트로 매출 7계단 상승",
-      "summary": "최근 스토어 업데이트 내역에 확장팩 '불의 수정 시대' 제2탄 출시와 누적 로그인 365일 달성 시 북극곰 이벤트 및 보물상자 보상을 주는 누적 로그인 보상이 포함되어 있어, 이 콘텐츠 업데이트가 매출 상승의 주된 계기로 보인다. 다만 이번 7계단 상승을 직접 다룬 최신 기사는 확인하지 못했고, 검색된 기사들은 2023~2025년 순위 보도뿐이라 상승 원인을 검증하지 못했다. 따라서 이는 스토어 업데이트 내역에 근거한 추정이다.",
+      "short": "확장팩 2탄·누적 로그인 보상 추가 기반 추정, 기사 확인 안 됨",
+      "summary": "검색된 한국어 기사들은 WOS: 화이트아웃 서바이벌이 주간 통합 순위 3~4위권에 있었다는 사실만 보도할 뿐, 7계단 상승의 원인을 밝히지 않았습니다. 따라서 상승 원인은 스토어 업데이트 내역을 근거로 한 추정입니다. 추정 근거는 '불의 수정 시대' 확장팩 제2탄 출시와, 누적 접속일 365일 달성 시 보상을 주는 누적 로그인 보상 추가입니다. 다만 기사 기준 순위(3위 또는 4위)와 입력된 현재 순위(4위)가 시점별로 다르므로, 순위 변동 폭은 원자료로 재확인이 필요합니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/tNMaMiJ4wTQy_TeZSWHdSlP5qH0PGig9g9sDJu2QFvCHdnrbo2u17pX55W4i6KITo56v_ZyICkqLgA2svH9ycQ=w128",
       "screenshots": [
@@ -2477,13 +2482,13 @@
     }
   },
   "6448786147": {
-    "researchedAt": "2026-12-23T01:26:28.419Z",
+    "researchedAt": "2026-12-23T02:26:31.358Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "최근 업데이트는 버그 수정뿐, 상승 원인 특정 불가",
-      "summary": "이번 15계단 상승을 설명할 최신 한국어 기사를 찾지 못했다. 검색된 기사는 2024~2025년 매출 1위 기록과 업데이트 보도여서 현재(38위) 변동과 직접 연결되지 않는다. 제공된 스토어 업데이트 내역은 머피 스킬 설명 오류 수정이며 실제 효과 변경이 없다고 명시되어 있어 순위 상승의 근거가 되기 어렵다. 따라서 상승 원인은 확인되지 않았고, 프로모션이나 이벤트 여부는 추가 확인이 필요하다.",
+      "short": "원인 미확인: 최근 업데이트는 설명 수정뿐(효과 변경 없음)",
+      "summary": "이번 15계단 상승(현재 App Store 매출 38위)을 직접 다룬 최신 한국어 기사는 찾지 못했다. 검색된 기사는 2024~2025년 구글플레이·글로벌 매출 1위 보도 등 과거 자료였다. 스토어 최근 업데이트는 머피 스킬 [기지 방어]의 설명 오류 수정으로, 실제 효과 변경이 없다고 명시되어 있어 이번 순위 상승의 직접 원인으로 보기 어렵다. 따라서 상승 원인은 확인되지 않았으며, 이벤트·매출 프로모션 여부는 추가 확인이 필요하다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pugw09Lkr4dsuVQWRFVp82xe9YXD1ST5wPJRS-aj2Msr5oq297sR0KESQUHLgwR-e5IyHwnqTe_f00FAokXlGMc=w128",
       "screenshots": [
@@ -2519,13 +2524,13 @@
     }
   },
   "6739554056": {
-    "researchedAt": "2026-12-23T01:26:40.105Z",
+    "researchedAt": "2026-12-23T02:26:43.341Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "영광의 컬렉션관·인기 수치 시스템 추가 업데이트가 상승 계기로 추정",
-      "summary": "이번 상승의 직접 원인을 다루는 최신 한국어 기사는 찾지 못했다. 스토어 업데이트 내역에 따르면 Lv.15 이상 영주가 영구 스킨을 전시하고 수집 포인트로 컬렉션관 레벨과 전투 속성 버프를 얻는 '영광의 컬렉션관'이 추가되었다. 또한 다른 영주 프로필과 랭킹 등에서 '좋아요'를 보내 누적 인기 수치를 표시하는 기능이 도입되어 사회적 상호작용이 늘어난 점이 매출 상승의 배경으로 보인다. 다만 이는 업데이트 내역에 근거한 추정이며, 실제 매출 증가와의 인과관계는 검증되지 않았다.",
+      "short": "영광의 컬렉션관·인기 수치 추가로 순위 상승 추정",
+      "summary": "스토어 업데이트로 영구 스킨을 모아 보여주는 영광의 컬렉션관과 좋아요 기반 인기 수치 시스템이 추가되었습니다. 영주 간 과시와 상호작용을 자극해 접속과 결제를 늘렸을 가능성이 있으나, 이는 업데이트 내역에 근거한 추정입니다. 검색으로는 이 업데이트와 App Store 순위 상승을 직접 연결한 기사를 찾지 못했습니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbUP-i0I3W9IBFOrLTfgXjPR5PTia8UeLJVXL5NAxWiQe0Ue4ZzTPdOB9pi-_Cn6hkzycGvWUp-x4MYQxT4Yp_-m4z7rlQ=w128",
       "screenshots": [
@@ -2804,13 +2809,13 @@
     }
   },
   "com.phs.global": {
-    "researchedAt": "2026-12-23T01:27:00.360Z",
+    "researchedAt": "2026-12-23T02:27:13.217Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "기사 미확인, 스토어 'New Update' 외 근거 없음",
-      "summary": "검색에서 이 게임의 Google 매출 순위 상승을 직접 설명하는 최신 한국어 뉴스 기사는 찾지 못했습니다. 확인된 자료는 공략 블로그, 게임 정보 사이트, 나무위키 등이며 순위 변동의 원인을 다루지 않습니다. 제공된 스토어 최근 업데이트 내역도 'New Update.'라는 일반적인 문구뿐이라 구체적인 이벤트나 콘텐츠를 특정할 수 없습니다. 따라서 5계단 상승의 원인은 확정하지 못했으며, 업데이트나 이벤트 등 추정은 검증되지 않은 상태입니다.",
+      "short": "구글 매출 7계단 상승, 원인 기사 미확인(업데이트 불명)",
+      "summary": "이번 7계단 상승의 직접적 원인을 다룬 최신 한국어 기사는 찾지 못했습니다. 검색된 기사는 출시 초기의 SNS 광고 효과와 인기 차트 1위 기록, 3월 글로벌 매출 성장 순위 등 과거 자료뿐이었습니다. 제공된 스토어 업데이트 내역은 'New Update.'로만 되어 있어 구체적인 콘텐츠나 이벤트를 확인할 수 없어, 원인은 추정에 그칩니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/HOFXbIOJIZGru5_UM5hdGDmP7HIgxGJEx4dQAbPClmAtrNw3tVL9fY5NNHfa7VgIMFU-Sr3-s5FQGfaYJYhP=w128",
       "screenshots": [
@@ -3993,13 +3998,13 @@
     }
   },
   "com.kurogame.wutheringwaves.global": {
-    "researchedAt": "2026-12-23T01:26:15.782Z",
+    "researchedAt": "2026-12-23T02:26:19.062Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "4.0 업데이트·신규 5성 안나·루시엘 추가로 순위 상승 추정",
-      "summary": "검색 결과에서 이번 순위 상승(42계단, 현재 19위)을 직접 다룬 최신 기사는 찾지 못했다. 검색된 기사는 2024년 출시 직후 순위 기록이거나 3.7 버전 시기 아시아 매출 상위권 기사로, 현재 차트 변동과 연결되지 않는다. 따라서 스토어 업데이트 내역을 근거로 보면, 4.0 버전 「저물어 가는 고향, 아물지 않은 상처」 업데이트와 신규 5성 공명자 안나·루시엘 추가가 매출 상승의 원인으로 추정된다. 다만 이는 추측이므로 verified는 false로 둔다.",
+      "short": "4.0 업데이트, 신규 5성 공명자 2명 추가로 매출 상승 추정",
+      "summary": "스토어 업데이트 내역에 따르면 4.0 버전 「저물어 가는 고향, 아물지 않은 상처」에서 5성 공명자 안나와 루시엘이 새로 추가되었고, 각각 캐릭터 이벤트 튜닝으로 획득할 수 있습니다. 신규 캐릭터 추가가 구글 매출 순위 상승의 주된 계기로 보입니다. 다만 이번 4.0 시점을 직접 다룬 최신 한국어 기사는 찾지 못했고, 검색된 기사는 3.7 업데이트 이후 매출 상위권 진입을 다룬 것이라 현재 순위 상승의 근거로 쓸 수 없어 verified는 false로 둡니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYrSwn38iri-J1qBPPQdecEfoKHddPpgx8uHuVBEaZEoF03CA566xtzvTCFXVD5UOY2icGRNKNxRBq7BgvOba3R9NsGbR_D=w128",
       "screenshots": [
@@ -4831,13 +4836,13 @@
     }
   },
   "6443575749": {
-    "researchedAt": "2026-12-23T01:26:34.969Z",
+    "researchedAt": "2026-12-23T02:26:37.064Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "확장팩 제2탄·누적 로그인 보상 추가로 매출 10계단 상승 추정",
-      "summary": "스토어 업데이트 내역에는 [불의 수정 시대] 확장팩 제2탄과 누적 로그인 365일 달성 시 북극곰 이벤트 및 보물상자 보상을 주는 누적 로그인 보상이 포함되어 있다. 검색으로는 이 업데이트와 10계단 상승을 직접 연결한 최신 한국어 기사를 찾지 못했다. 따라서 순위 상승 원인은 스토어 업데이트 내역에 근거한 추정이며, 기사 검증은 되지 않았다.",
+      "short": "불의 수정 시대 확장팩 2탄과 누적 로그인 보상 추가로 상승",
+      "summary": "검색으로 찾은 최신 한국어 기사들은 이 게임이 국내외 매출 상위권을 꾸준히 유지하고 있음을 보여주지만, 이번 10계단 상승의 직접 원인을 다룬 기사는 확인되지 않았습니다. 따라서 스토어 업데이트 내역을 근거로 판단하면, 신규 '불의 수정 시대' 확장팩 2탄 공개와 누적 로그인 365일 보상 이벤트가 상승 시점의 주요 콘텐츠 변화로 보입니다. 다만 이는 업데이트 내역에 기반한 추정이므로 실제 매출 증가폭과의 인과관계는 검증되지 않았습니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/tNMaMiJ4wTQy_TeZSWHdSlP5qH0PGig9g9sDJu2QFvCHdnrbo2u17pX55W4i6KITo56v_ZyICkqLgA2svH9ycQ=w128",
       "screenshots": [
@@ -5964,29 +5969,41 @@
     }
   },
   "com.iyagames.flotshelter": {
-    "researchedAt": "2026-12-13T01:27:09.042Z",
+    "researchedAt": "2026-12-23T02:26:49.641Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "신규 오픈",
-      "short": "9월 1일 정식 출시 및 210회 무료 뽑기 등 출시 혜택",
-      "summary": "이월드게임이 9월 1일 해상 생존 시뮬레이션 게임을 정식 출시하면서 순위 상승이 시작된 것으로 보입니다. 출시 기념으로 로그인만 해도 받는 210회 무료 뽑기와 배우 박지환 전용 쿠폰이 함께 제공됐고, 사전예약 목표 달성 보상도 더해졌습니다. 공식 모델 박지환이 출연한 광고 영상과 창작 공모전 '표류자의 해상 파티'가 출시 홍보를 뒷받침했습니다. 다만 출시 직후 매출 상승을 직접 집계한 자료는 찾지 못해, 순위 변화의 원인은 출시 이벤트가 중심이라는 정황 근거에 가깝습니다.",
+      "short": "9월 1일 정식 출시, 박지환 광고와 210회 무료 뽑기 혜택",
+      "summary": "이월드게임이 2026년 9월 1일 해상 종말 생존 시뮬레이션 게임을 정식 출시하면서 매출 순위 상승의 직접적인 계기가 된 것으로 보인다. 출시를 기념해 로그인만 해도 210회 무료 뽑기를 주고, 배우 박지환 전용 쿠폰 코드를 제공했으며, 사전 예약 목표 달성 보상도 마련했다. 또한 '표류자의 해상 파티' 창작 공모전을 함께 열어 신규 유입을 유도하고 있다. 다만 기사들은 출시와 이벤트 사실만 전할 뿐 Google 매출 순위와의 인과관계를 직접 밝히지는 않았다.",
       "articles": [
+        {
+          "title": "'아쿠아랜드: 크레이지 서바이벌' 정식 서비스 시작…기념 이벤트 전개",
+          "url": "https://www.xportsnews.com/article/2190837"
+        },
         {
           "title": "'아쿠아랜드: 크레이지 서바이벌' 정식 출시",
           "url": "https://www.inven.co.kr/webzine/news/?news=320270"
         },
         {
-          "title": "'아쿠아랜드: 크레이지 서바이벌' 정식 서비스 시작…기념 이벤트 전개",
-          "url": "https://www.xportsnews.com/article/2190837"
+          "title": "'아쿠아랜드: 크레이지 서바이벌' 정식 출시",
+          "url": "https://v.daum.net/v/qTB6nHRfh4"
+        },
+        {
+          "title": "아쿠아랜드: 크레이지 서바이벌, 정식 출시 : 게임샷",
+          "url": "https://m.gameshot.net/common/con_view.php?code=GA6a96613a3c57b"
+        },
+        {
+          "title": "'아쿠아랜드: 크레이지 서바이벌' 정식 서비스 시작…기념 이벤트 전개 : 네이트 뉴스",
+          "url": "https://news.nate.com/view/20260901n39303"
         }
       ],
-      "icon": "https://play-lh.googleusercontent.com/eDxdGytER34b52oX4FB5m5AyCdQLjJEy9mzmI2lHfKs_a90-8TvK3TSKvafp1uetKZliECkGXPRTEOAeTGYDWg=w128",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZbIhFTcRR6chBcQASOWBYBcVBzFsujkeNnqGUnl6hSv9XJwXhMFpd-z7hfY5MTu-PNAPa-tKcO9-rI6QpGOcJvW5LOog=w128",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/3mFWfU5tX3KTOB9p4trHIQL-StxzRgiMxpzZ9F0p4I9jNkkTFiDNeaVutmgZkpnEDZAmRFKe5H15n9j0n1Zx_iI=w400",
-        "https://play-lh.googleusercontent.com/mtfRc9jIo3vSDuUtP7hf2hmTQhXA82LDNmK6X6IxEzbayIeMyYSpcGIPLFlSI0_oQ02A1da-Hf6RJ6VVB3B9=w400",
-        "https://play-lh.googleusercontent.com/GyygEMwFlHDyZA3xqQ0YzkjCYVKNOvcyX0P0z7YL4-HOr_926gGkr-iwKNEDrRDG2OYFPPjOZdpceciTNbUB_IA=w400",
-        "https://play-lh.googleusercontent.com/9C-aIAfB63nsG4rDEXlMF558tzE2Cq4UqFs348diwVlCXRks90PvRq55FkJ1ZnZA8Q9zVq25Zxk2CsdAJU9e=w400"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZUoS6VgQaBb_gJuwGJxG2n8m4MRhxnl0pkRjHaJ7IIGkqpA4FQItOOxGd1zy-trRuu3gIDoX8d2FiYasBdMXrlXTnvMJuC=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbO0Yfl3RYhmZ18uO0s37TSynnYSxw7k5aOuq0ssMp8CmNpm6uBoMHDTgPcP8G5lc6Qe1ojVy4sb30MdzeZk35VoBJoZA=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZhoOUpehq9xnp0jcn0qw1d4QoPb2ePx1Hg7KhyGU8LQW2Tqr4huvM5L8cBTdknR5cnoYm3Js8OzOHgUYwyqDEffMU9Mw=w400",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaciPKwpKA8dSBp8F8wPWuRrrac85mt5UW6Y4LCA0NUvifS44jOyamBGxkVhqcvWYaDY-xtmxzrv8M3yk7f5w_KaED07A=w400"
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.iyagames.flotshelter&hl=ko&gl=kr",
@@ -6239,13 +6256,13 @@
     }
   },
   "jp.co.ponos.battlecatskr": {
-    "researchedAt": "2026-12-23T01:26:45.159Z",
+    "researchedAt": "2026-12-23T02:26:54.154Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "16.0 업데이트: 친구 초대 기능·진화 형태·본능 추가로 신규 유입과 복귀 유도",
-      "summary": "이번 순위 상승은 16.0.0 대형 업데이트와 연관된 것으로 보이나, 이를 직접 다룬 한국어 기사는 찾지 못했다. 스토어 업데이트 내역 기준으로 초대 코드로 보상을 주고받는 친구 초대 기능이 새로 생겼고, 일부 캐릭터에 제4형태 진화와 본능·초본능이 추가되었다. 레전드 스토리 신규 맵, 고난이도 스테이지 해방, 유저 랭크 보수, 냥콤보도 함께 들어가 기존 이용자 복귀와 신규 유입 모두에 영향을 줬을 가능성이 있다. 다만 매출 순위와의 인과관계는 검증되지 않았으므로 추정으로만 본다.",
+      "short": "16.0.0 친구 초대·진화·본능 추가로 순위 8계단 상승 추정",
+      "summary": "검색으로 찾은 기사들은 2023년과 2024년의 순위 변동이나 10주년 행사를 다루며, 현재 8계단 상승 시점과 맞는 기사는 없었습니다. 따라서 이 판단은 스토어 업데이트 내역에 근거한 추정입니다. 최근 업데이트 16.0.0에는 친구 초대 보상, 일부 캐릭터의 제4형태 진화와 본능·초본능 추가, 레전드 스토리의 새 맵과 고난이도 해방, 냥콤보 추가가 포함되어 있어 신규 유입과 복귀 유저를 끌어들였을 가능성이 있습니다. 다만 매출 상승과의 인과관계는 기사로 확인되지 않았습니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/zWr_DqNTx3s9JnvARIkAv4_putVB35TpXp0RaTYFpUTvgrYUxgJ8wOdlDwU_zJZ4MDH0J93zbr6HPPaGId19lQ=w128",
       "screenshots": [
@@ -6261,14 +6278,19 @@
     }
   },
   "com.gamespark.topking.gp": {
-    "researchedAt": "2026-12-23T01:26:55.480Z",
+    "researchedAt": "2026-12-23T02:27:08.269Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "컨텐츠 업데이트",
-      "short": "겨울 축제 시리즈 이벤트 임박 및 생일 케이크 이모티콘 추가가 상승 요인으로 추정",
-      "summary": "검색된 한국어 기사(월요신문, 게임포커스 등)는 탑 로드의 구글 매출 순위가 톱10권에 진입했다는 사실만 전할 뿐, 7계단 상승의 원인을 설명하지 않아 기사 기반 검증은 불가능했다. 따라서 스토어 최근 업데이트 내역을 근거로 보면, 곧 시작되는 '겨울 축제' 시리즈 이벤트와 '생일 케이크' 이모티콘 추가가 상승 요인으로 추정된다. 다만 이는 추측이며 이벤트의 실제 매출 효과는 확인되지 않았다.",
-      "articles": [],
+      "category": "매출 이벤트",
+      "short": "겨울 축제 시리즈 이벤트 임박, 연말 성수기 매출 상승 추정",
+      "summary": "한국어 최신 기사에서 탑 로드가 매출 10위권에 올랐다는 내용은 확인되지만, 상승 원인을 직접 설명한 기사는 찾지 못했다. 스토어 업데이트 내역에 있는 [겨울 축제] 시리즈 이벤트 시작 예고와 [생일 케이크] 이모티콘 추가를 근거로 보면, 연말 이벤트가 매출 상승의 주된 요인일 가능성이 있다. 다만 이는 추정이며 기사로 검증되지 않았다.",
+      "articles": [
+        {
+          "title": "모바일 매출 상위권에 외산 게임 다시 '득세'",
+          "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408695"
+        }
+      ],
       "icon": "https://play-lh.googleusercontent.com/F9Nk01jBia2OZFGndBuTP-rJ-ThbicTHpxJj3iZIk-M1-V8qFhVuVQWYAG_zCuggkiRXHrfqyU5XwZPhAJyAfA=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/IqSn0gwUa3z6RbUEvFUmGzovTfGHl-blE31GHGyD68EyxZmbItv82vk4abbHVvBt-ps7iqBFUeHYIxWoE042=w400",

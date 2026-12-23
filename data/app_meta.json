@@ -12439,7 +12439,7 @@
   "gal:stuntbikemegarampgame": {
     "icon": "https://play-lh.googleusercontent.com/g0zs5r3oJWOluaLBgUni5owVS8Atc8pusxIom0EkVEOcyX6BfNvEBgqXYxGOX0bPXzWsoUJwJ8BOEBQEkont_g=w48",
     "developer": "Hyperkani",
-    "country": null,
+    "country": "FI",
     "released": "2023.12.27",
     "url": "https://play.google.com/store/apps/details?id=com.hyperkani.trialbike&hl=ko&gl=kr",
     "appId": "com.hyperkani.trialbike",
@@ -12463,7 +12463,7 @@
   "com.sushi.gate.suge.aos": {
     "released": "2026.11.10",
     "developer": "SUPERUP Inc.",
-    "country": null,
+    "country": "KR",
     "icon": "https://play-lh.googleusercontent.com/Ay9ma5BgEcGsEap9CwWFvGxSUQ4C-L2SqwryaMY8BViDi-EIYOuES-YlLXFxfX8PTO4ljFqa8xWf_8hlakbBLg=w48",
     "source": "google"
   },
@@ -12619,7 +12619,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202605/20/SE202109241516523740056882/0000776041/ko/img/original/0000776041_20260520171214.png",
     "released": "2024.07.08",
     "developer": "GALA SPORTS TECHNOLOGY LIMITED",
-    "country": null,
+    "country": "HK",
     "source": "kr-onestore",
     "title": "Total Football: Mobile Soccer 20<"
   },
