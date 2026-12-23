@@ -146,6 +146,13 @@
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/d0/51/cdd05183-3be5-a283-548e-e7356c7176ce/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
+  "999708649": {
+    "released": "2015.07.02",
+    "developer": "Highbrow",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/a6/63/9da66375-8e96-c1fa-1dde-ee247794c72e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
   "1015322991": {
     "released": "2019.04.10",
     "developer": "Kinkajoo Ltd",
@@ -12828,7 +12835,7 @@
   "com.easybrain.arrow.puzzle3d": {
     "released": "2026.06.05",
     "developer": "Easybrain",
-    "country": null,
+    "country": "CA",
     "icon": "https://play-lh.googleusercontent.com/oTGrtX3Fv0KxMANyIStfmXh0QQj8MMiHHJoLNfsSts7xCu7e5OdX4T8p1nKD7vGXqThSiY6Mx_r4F1Bt85Xf=w48",
     "source": "google"
   },
@@ -12895,7 +12902,7 @@
   "one:애니팡포커": {
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202404/29/SE201701121232506850013866/0000706315/ko/img/original/0000706315_DP000101_20240429181816.png",
     "released": "2016.10.20",
-    "developer": "",
+    "developer": "DIVING CAn",
     "country": null,
     "source": "kr-onestore",
     "title": "애니팡 포커"
@@ -12917,5 +12924,91 @@
     "appId": "com.kurogame.wutheringwaves.global",
     "source": "kr-google-match",
     "title": "명조:워더링 웨이브 · 영원을 밝힐 불씨"
+  },
+  "com.pg.slice": {
+    "released": "2026.12.07",
+    "developer": "Pickcel Games",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/VdY5DcXybU8EvaRKMOu8Gyjol4syF2hz5_g-gNJqEVOTh-KLwjHHk1KTcnr6Dz-qSaYlGdc2d2oy-ME_-ydiMA=w48",
+    "source": "google"
+  },
+  "cozy.jam.house.tidy.puzzle": {
+    "released": "2026.11.30",
+    "developer": "Shycheese",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphamAMin6v8uPr-8_n7orZhQJBugB6rucdA_V6NpaXr_e_mBEQYrnSZiZWaIn3mzGz8H675oCB7qDjdJ2qgRaQG-GgVtuTM=w48",
+    "source": "google"
+  },
+  "puzzle.sand.art.drop": {
+    "released": "2026.12.02",
+    "developer": "Brave Labs",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZuZIc5n3CKOPLYezSDONPxirLrrIxwvlLWiiEfqk4skXERZwr8n4t0__INjtDikDIDYJU2FPLPlCVbIRPKPsyypE0b-A=w48",
+    "source": "google"
+  },
+  "com.tfgco.games.sports.free.tennis.clash": {
+    "released": "2019.10.23",
+    "developer": "Wildlife Studios",
+    "country": "BR",
+    "icon": "https://play-lh.googleusercontent.com/b3yRWP2AEJEKVLUxbL7FIW-bzmI9Nnw3I0CGFehV2VMLoacEzFpRwbYzNOxsvk4gTRdMRj90GPuDZ6nEczSR=w48",
+    "source": "google"
+  },
+  "6806967283": {
+    "released": "2026.12.21",
+    "developer": "Playworks. Corporation",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/60/90/8d6090b2-f6df-0ac7-ade8-85fe2df1f0cd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6848654139": {
+    "released": "2026.12.19",
+    "developer": "Turbine Apps",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/cf/3f/63cf3ff4-b492-6068-8299-0aff9fa5e630/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6849102977": {
+    "released": "2026.12.20",
+    "developer": "MagicLabSolutions",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6839865847": {
+    "released": "2026.12.19",
+    "developer": "Game Duo Co.,Ltd.",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/9a/d7/459ad7dd-6244-29bc-7e8c-c1e28cbce8ee/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6822174534": {
+    "released": "2026.12.03",
+    "developer": "ONIGIRI GAMES",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/2a/61/3e2a612c-8e2b-509e-a855-1a05dc05ecfc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6835926109": {
+    "released": "2026.11.19",
+    "developer": "UNICO STUDIO",
+    "country": "TR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/ab/ee/34abee43-c26c-ba24-6386-840e398f66d1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:infiniteborders인피니트보더스": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202210/12/SE201812131608139870035108/0000760600/ko/img/original/0000760600_DP000101_20221012105109.png",
+    "released": "2022.04.11",
+    "developer": "HK NETEASE INTERACTIVE ENT LIMITED",
+    "country": "CN",
+    "source": "kr-onestore",
+    "title": "INFINITE BORDERS - 인피니트 보더스"
+  },
+  "one:맥스클래식": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/02/SE202511171343201270067615/0001007868/ko/img/original/0001007868_20261102161618.png",
+    "released": "2026.12.22",
+    "developer": "K&GAMES",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "맥스 클래식"
   }
 }
