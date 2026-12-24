@@ -115,13 +115,13 @@
     }
   },
   "848091833": {
-    "researchedAt": "2026-12-24T00:32:02.038Z",
+    "researchedAt": "2026-12-24T01:26:44.897Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "16.0 업데이트(친구 초대·진화·본능 추가)가 상승 원인으로 추정",
-      "summary": "최신 한국어 기사를 찾지 못해 스토어 업데이트 내역을 근거로 판단했습니다. 16.0.0 업데이트에서 친구 초대 기능과 초대 보상, 일부 캐릭터의 제4형태 진화와 본능·초본능, 레전드 스토리 신규 맵과 고난이도 스테이지 해방, 유저 랭크 보상과 냥콤보가 추가되었습니다. 이 콘텐츠 추가가 매출 순위 11계단 상승의 원인으로 보이나, 기사로 확인된 사실은 아닙니다.",
+      "short": "16.0 업데이트: 친구 초대 기능·진화/본능 추가, 레전드 스토리 확장",
+      "summary": "16.0.0 업데이트로 친구 초대 기능이 생겼고, 초대한 친구가 전용 미션을 클리어하면 양쪽이 보상을 받는다. 일부 캐릭터에 제4형태 진화와 본능·초본능이 추가됐고, 레전드 스토리에 새 맵과 고난이도 스테이지 해방이 더해졌다. 다만 순위 상승의 직접 원인을 다룬 한국어 기사는 찾지 못해 스토어 업데이트 내역을 근거로 판단했다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/zWr_DqNTx3s9JnvARIkAv4_putVB35TpXp0RaTYFpUTvgrYUxgJ8wOdlDwU_zJZ4MDH0J93zbr6HPPaGId19lQ=w128",
       "screenshots": [
@@ -287,19 +287,14 @@
     }
   },
   "1094591345": {
-    "researchedAt": "2026-12-17T00:32:36.810Z",
-    "verified": true,
+    "researchedAt": "2026-12-24T01:26:51.276Z",
+    "verified": false,
     "data": {
-      "verified": true,
-      "category": "매출 이벤트",
-      "short": "10주년 대형 이벤트와 7월 패스 효과로 앱 매출 상승",
-      "summary": "출시 10주년 기념 온·오프라인 이벤트가 열리면서 국내 양대 앱마켓 매출 최상위권에 올랐다. 7월 7일부터 적용된 '7월 패스'의 무료 레이드패스 지급과 알 부화 거리 단축 등 혜택이 이벤트 효과를 키웠다. 메가에너지를 얻으려는 레이드 참여가 늘며 프리미엄 레이드패스 구매도 증가해 주말 매출을 끌어올린 것으로 분석된다. 다만 참고 기사는 2026년 7월 기준이라 현재 43위 시점의 직접적 원인은 확인되지 않았다.",
-      "articles": [
-        {
-          "title": "포켓몬GO, 10주년 온-오프라인 축제 힘입어 차트 역주행",
-          "url": "https://news.nate.com/view/20260713n31743"
-        }
-      ],
+      "verified": false,
+      "category": "기타",
+      "short": "최근 스토어 업데이트는 버그 수정·성능 개선뿐, 상승 원인 미확인",
+      "summary": "검색으로 이번 11계단 상승(현재 42위)과 직접 연결되는 최신 한국어 기사는 찾지 못했다. 확인된 기사들은 2025년 6월 '포켓몬고 페스트 2025'나 2024년 2월 '신오로의 길' 등 과거 이벤트를 다뤘으므로 근거로 쓸 수 없다. 제공된 스토어 업데이트 내역에는 '기타 버그 수정 및 성능 개선'만 적혀 있어 특정 이벤트나 콘텐츠가 확인되지 않는다. 따라서 상승 원인은 확정하지 못했으며, 이벤트 달력이나 공식 공지를 추가로 확인해야 한다.",
+      "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha52voW5L6gOvpBj6Ab_CAa_Z7rmRJ7deony0livs4LBmWbOInhTwkj69Mbsq0puv5lYWnwE-RqBuEQ3XaxSwZArJqE0kc=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/6iwdVNFpFk2Q0KAmh-6TKX1vHjgj2fRzMVyhemqdMA8NT8SNnVPH5EQdVmx8LAA6EtGpnsW9ltobdkcooR6J=w400",
@@ -820,13 +815,13 @@
     }
   },
   "1470173983": {
-    "researchedAt": "2026-12-24T00:31:13.686Z",
+    "researchedAt": "2026-12-24T01:26:19.714Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "12/23 신규 초월·원정·악몽 업데이트, 앱스토어 43위 진입(미검증)",
-      "summary": "현재 앱스토어 43위 신규 진입의 직접 원인을 다룬 최신 한국어 기사는 찾지 못했습니다. 검색된 기사는 2025년 11월 출시 및 시즌2 시기의 매출 순위 보도뿐이라 이번 진입의 근거로 쓰지 않았습니다. 스토어 업데이트 내역상 12/23 신규 초월(서리바람 협곡), 신규 원정(공허의 아르카니스), 신규 악몽 콘텐츠 추가가 확인되며, 이 콘텐츠 업데이트가 순위 진입의 유력한 원인으로 보이나 기사로 확인되지 않은 추정입니다.",
+      "short": "12/23 신규 초월·원정·악몽 업데이트 추정, 기사 미확인",
+      "summary": "검색된 한국어 기사들은 2025년 11월 출시 직후와 2026년 1월 2번째 시즌 업데이트 시기의 매출 반등을 다루며, 12/23 업데이트(서리바람 협곡, 공허의 아르카니스, 신규 악몽)를 직접 언급한 기사는 찾지 못했습니다. 따라서 이번 신규 진입의 원인은 스토어 업데이트 내역에 근거한 추정이며, 신규 초월·원정·악몽 콘텐츠 추가가 유저 유입을 늘렸을 가능성이 있으나 검증되지 않았습니다. 기사로 확인되기 전까지는 매출 이벤트나 프로모션 여부도 판단할 수 없습니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/aqqsbPuYk-dU9f0qnyEkHje_IIchFrOhDQfDXozQbD5_n_Hxi18ja4GyEbNYuFD9inoFBUYfZFWK4zSOjsy8Aw=w128",
       "screenshots": [
@@ -1047,13 +1042,13 @@
     }
   },
   "1507872328": {
-    "researchedAt": "2026-12-24T00:32:20.406Z",
+    "researchedAt": "2026-12-24T01:27:06.283Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "버그 수정 업데이트만 확인, 상승 원인 미확인",
-      "summary": "검색으로는 8계단 상승의 원인을 직접 설명한 최신 기사를 찾지 못했다. 제공된 스토어 업데이트 내역은 버그 수정과 UI/UX 최적화뿐이라 매출 순위를 끌어올린 근거로 보기 어렵다. 다만 2026년 12월 기준 카지노 매출 차트에서 WPL이 1위였다는 차트 집계는 확인되며, 상승 원인을 특정하려면 같은 기간의 이벤트·대회·프로모션 자료를 추가로 확인해야 한다.",
+      "short": "공식 기사 없음, 버그 수정 업데이트만 확인",
+      "summary": "검색으로는 이번 8계단 상승(현재 40위)의 원인을 직접 다룬 최신 기사를 찾지 못했습니다. 스토어 최근 업데이트 내역은 기타 버그 수정과 UI/UX 최적화뿐이라 콘텐츠 업데이트나 이벤트의 근거가 되지 않습니다. 따라서 상승 원인은 확인되지 않았으며, 매출 이벤트나 대회 연계 등은 추정에 그칩니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/QQVS3cmt_fMF91ecz8fHExUP_VJUty-9dCmA7sOZQR3086-4nD-2ANOA2cOkFeiHt5eFW55CZJGpiaO_BahNZA=w128",
       "screenshots": [
@@ -1330,25 +1325,29 @@
     }
   },
   "1599719154": {
-    "researchedAt": "2026-12-24T00:31:22.068Z",
-    "verified": false,
+    "researchedAt": "2026-12-24T01:26:28.800Z",
+    "verified": true,
     "data": {
-      "verified": false,
+      "verified": true,
       "category": "콜라보",
-      "short": "4.8 버전 젠레스 존 제로 콜라보·아스트라 야오 무료 지급이 상승 요인으로 보임",
-      "summary": "붕괴: 스타레일 4.8 버전 '필름에서 온 여행객'은 12월 23일 업데이트되며 젠레스 존 제로의 엘렌과 아스트라 야오가 합류하는 협업이 핵심입니다. 버전 기간에 접속한 유저에게 한정 5성 아스트라 야오와 육성 재료를 지급하는 혜택이 함께 제공되어 신규 유입과 복귀 동기가 생겼을 가능성이 큽니다. 다만 확인된 기사들은 업데이트 발표 내용만 다루고 있고, 매출 순위 53계단 상승의 원인을 직접 분석한 기사는 찾지 못했습니다. 따라서 콜라보 및 혜택이 상승 원인이라는 판단은 스토어 업데이트 내역과 발표 내용에 근거한 추정입니다.",
+      "short": "ZZZ 콜라보 4.8 업데이트, 로그인 시 5성 무료 지급",
+      "summary": "12월 23일 4.8 버전 '필름에서 온 여행객'이 업데이트되며 '젠레스 존 제로' 콜라보 캐릭터 엘렌과 아스트라 야오가 합류했습니다. 4.8 기간에 로그인한 유저에게 한정 5성 아스트라 야오와 육성 재료가 지급되고, 두 캐릭터의 한정 광추 워프가 열렸습니다. 기사들은 업데이트 내용과 혜택을 보도하지만, 매출 순위 상승을 직접 원인으로 특정하지는 않아 순위 상승과의 연결은 업데이트 시점과 혜택 구성에 근거한 추정입니다.",
       "articles": [
         {
-          "title": "붕괴: 스타레일, 23일 4.8 버전 업데이트",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324542"
-        },
-        {
-          "title": "스타레일에 젠존제 '엘렌·야오' 온다...5성 야오는 무료",
-          "url": "https://www.gamey.kr/news/articleView.html?idxno=3020379"
-        },
-        {
-          "title": "접속하면 5성 아스트라 야오 지급…'붕괴: 스타레일' 23일 4.8 업데이트",
+          "title": "접속하면 5성 아스트라 야오 지급…‘붕괴: 스타레일’ 23일 4.8 업데이트",
           "url": "https://www.newstap.co.kr/news/articleView.html?idxno=339984"
+        },
+        {
+          "title": "붕괴: 스타레일, 4.8 버전 ‘필름에서 온 여행객’ 23일 업데이트",
+          "url": "https://www.ipnn.co.kr/news/articleView.html?idxno=418646"
+        },
+        {
+          "title": "[G-브리핑] '붕괴:스타레일', '필름에서 온 여행객' 업데이트",
+          "url": "https://news.nate.com/view/20261214n15021"
+        },
+        {
+          "title": "붕괴 스타레일, 이벤트 두 번 마치면 5성 한 명 무료 교환…1년이면 네 명 채운다",
+          "url": "https://www.wikitree.co.kr/articles/1185545"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/aWrGocSA7hEuk1qAPe7L4T57LvLKrwwH26cK2_LOqxRQMQX7j3uHYojC-EKWgYEV2PdrmE0ahqvvhLhXrAGk6Q=w128",
@@ -2209,14 +2208,19 @@
     }
   },
   "com.percent.aos.cooptd": {
-    "researchedAt": "2026-12-24T00:31:45.930Z",
-    "verified": false,
+    "researchedAt": "2026-12-24T01:26:37.522Z",
+    "verified": true,
     "data": {
-      "verified": false,
+      "verified": true,
       "category": "컨텐츠 업데이트",
-      "short": "정규 콘텐츠 '알콩이의 모험'·미믹 해방·연말 이벤트 추정 반영",
-      "summary": "검색으로는 협타디의 Google 매출 순위 상승을 직접 다룬 최신 한국어 기사를 찾지 못했다. 따라서 스토어 최근 업데이트 내역을 근거로 추정하면, 초마신 '미믹' 해방과 크리스마스~신년 연말연시 이벤트, 새 정규 콘텐츠 '알콩이의 모험', 전설급 스킨과 보상이 담긴 시즌패스 시작이 14계단 상승의 유력한 원인으로 보인다. 다만 이는 업데이트 내역에 기반한 추측이며 실제 매출 지표나 기사로 확인된 사실은 아니다.",
-      "articles": [],
+      "short": "2주년 업데이트·신규 캐릭터·첫 PvP 모드로 매출 반등",
+      "summary": "서비스 2주년을 맞아 신규 캐릭터와 첫 PvP 대전 모드가 추가됐고, 35종 스킨을 모으면 단계별 보상을 받는 구조가 함께 공개됐다. 보도에 따르면 이 업데이트 후 7시간 만에 앱스토어 매출 1위에 올랐다. 다만 해당 기사의 순위 성과는 앱스토어 기준이고 구글 플레이 35위 상승을 직접 확인하지는 않으므로, 구글 순위 상승의 주된 원인으로 단정하기는 어렵다.",
+      "articles": [
+        {
+          "title": "'협타디', 2주년 기념 업데이트 7시간 만에 애플 앱스토어 매출 1위 \"예상치 못한 큰 성과\" : 네이트 뉴스",
+          "url": "https://m.news.nate.com/view/20261022n40437"
+        }
+      ],
       "icon": "https://play-lh.googleusercontent.com/vTxEJvWJq3cIbideJTNd9ZAYolS4ll7hUlMT3piDAsP6y84EPI-k1tPpoALoCwvmbJMn3LBW-sjzhHpERqfY=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/x03T74s_9jJd4DFFhy6r3Zv19ryEZ1t5r2nss53BaSF1LqKq2cL0QVeYglIEQ-C6gyCLEtBS6NVh-pnmqGh08f8=w400",
@@ -2478,13 +2482,13 @@
     }
   },
   "6618142292": {
-    "researchedAt": "2026-12-24T00:32:30.262Z",
+    "researchedAt": "2026-12-24T01:27:17.742Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "신규 요리·신규 지역 추가 업데이트가 상승 요인으로 추정",
-      "summary": "최신 한국어 기사에서 이 게임의 순위 상승 원인을 직접 다룬 내용은 찾지 못했다. 검색된 자료는 게임 소개나 공략 글, 실시간 매출 순위표 정도였다. 스토어 업데이트 내역에 신규 요리, 신규 지역 추가, 문제 수정이 적혀 있어 이 업데이트가 상승에 영향을 줬을 가능성이 있으나, 이는 기사 근거가 없는 추정이다.",
+      "short": "신규 요리·신규 지역 추가 업데이트로 매출 순위 상승 추정",
+      "summary": "검색으로는 이 순위 상승을 직접 다룬 한국어 뉴스 기사를 찾지 못했습니다. 스토어 업데이트 내역에 신규 요리와 탐색·리모델링이 가능한 신규 지역 추가가 포함되어 있어, 이것이 신규 유입과 결제 증가로 이어졌을 가능성이 있습니다. 다만 이는 업데이트 내역에 근거한 추정이며, 매출 이벤트나 프로모션 여부는 확인되지 않았습니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY52kYc3xgFpOoVctHqJBdIMv48w9fwNYSacyIplJ1dNU4BSo8-H0qZCGHrteTbLpx01h8Alq-AXfCbFrsNj3hc2y6I17o=w128",
       "screenshots": [
@@ -3101,17 +3105,17 @@
     }
   },
   "6504389641": {
-    "researchedAt": "2026-12-17T00:32:20.323Z",
+    "researchedAt": "2026-12-24T01:27:01.272Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "컨텐츠 업데이트",
-      "short": "연말 크리스마스 던전·시즌 이벤트 추가로 매출 순위 상승",
-      "summary": "컴투스는 16일 '제우스: 오만의 신'에 크리스마스 특별 던전 '얼어붙은 성탄의 정원'을 추가하고 시즌 이벤트를 진행한다고 발표했다. 기사에 따르면 게임은 8월 출시 직후 18시간 만에 국내 구글 플레이와 앱스토어 매출 1위에 올랐고, 이번 연말 업데이트는 초기 흥행을 장기 흥행으로 잇기 위한 콘텐츠 확충의 일환이다. 스토어 업데이트 내역에 있는 크리스마스 특별 의상 스킨, '무한의 탑'·'시련의 전당' 확장, 점령전 룰 개편 등도 같은 흐름으로 볼 수 있다. 다만 이 기사는 순위 변동 수치를 직접 다루지 않으므로, 13계단 상승의 정확한 원인은 연말 콘텐츠 추가가 주된 요인일 가능성이 높다는 수준으로 해석해야 한다.",
+      "short": "23일 점검 업데이트 후 통합 순위 상승 추세",
+      "summary": "컴투스는 23일 점검으로 서사시 신규 악장, 점령전 시즌 4, 콜로세움 시즌 5, 아카디아 제전 시즌 4를 적용했고, 이후 주간 통합 순위가 3위에서 2위로 올랐다. 해당 기사는 이번 캠페인이 순위 재진입에 기여했다고 보도했으나, 집계가 구글 플레이와 앱스토어를 합친 주간 기준이라 앱스토어 매출 10계단 상승을 직접 설명하지는 않는다. 크리스마스 이벤트 던전과 특별 의상 스킨 등 연말 이벤트는 스토어 업데이트 내역에 근거한 추정이다.",
       "articles": [
         {
-          "title": "크리스마스에도 신들의 전쟁 계속···컴투스 '제우스: 오만의 신' 연말 업데이트",
-          "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262436"
+          "title": "카카오게임즈 ‘도깨비의세계’ 3주 만에 통합 1위, ‘제우스’ 2위 추격 < 랭킹 < 게임 < 기사본문 - 게임뷰",
+          "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63462"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaBThz2Y9BLZ2pX-XA4W2wY3UHruxTu5a6tW3Va47Rp7vlqbCskfa1AjBkRtXwMLX9qfDv7CPgKsS69S4jl2EmrPqEQN6J2=w128",
@@ -5349,33 +5353,33 @@
     }
   },
   "6673894896": {
-    "researchedAt": "2026-12-17T00:32:08.406Z",
+    "researchedAt": "2026-12-24T01:26:14.582Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "신규 오픈",
-      "short": "11/26 정식 출시 후 3일 만에 구글 매출 1위, 신작 흥행",
-      "summary": "넥슨이 11월 26일 한국·대만·홍콩·마카오에 출시한 MMORPG 신작으로, 출시 사흘 만인 29일 구글플레이 매출 1위에 올랐습니다. 원작 IP의 인지도와 장비 중심 성장 구조가 초기 유입과 결제로 이어졌다는 분석이 나오며, 신작 MMORPG 특유의 초기 패키지·소환 상품 구매 집중이 순위 급등을 이끈 것으로 보입니다. 다만 기사들이 주로 구글플레이 기준이고, 앱스토어 순위 46위는 출시 첫날 기록으로 언급되어 현재 앱스토어 20계단 상승 자체를 직접 설명하는 자료는 확인되지 않았습니다. 개발사는 기사에 따라 그레이게임즈이며 넥슨은 서비스·퍼블리싱을 맡은 것으로 보도되었습니다.",
+      "short": "정식 출시 3일 만에 구글플레이 매출 1위 달성",
+      "summary": "원작 웹소설·웹툰 합산 14억 조회수를 가진 IP '템빨'을 바탕으로 한 MMORPG로, 11월 26일 국내·대만·홍콩·마카오에 동시 출시됐다. 출시 첫날 매출 20위권에 들었다가 이튿날 5위, 28일 3위로 올라섰고, 첫 주말인 29일 구글플레이 매출 1위를 기록했다. 장비 중심 성장 구조, '갓 핸드' 전투, 무기 개조 등이 입소문을 타며 초기 매출 상승을 이끈 것으로 보이며, 이후 초반 과금 부담과 유저 유지 여부는 더 지켜봐야 한다는 평가가 나온다.",
       "articles": [
         {
-          "title": "[템빨 오버기어드] 이 정도 인기에 1등 못 하면 섭하지",
-          "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=113522"
+          "title": "넥슨 '템빨: 오버기어드', 출시 3일 만에 구글 매출 1위 (플레이포럼)",
+          "url": "https://www.playforum.net/news/articleView.html?idxno=635967"
         },
         {
-          "title": "넥슨 ‘템빨: 오버 기어드’ 구글 매출 1위 등극",
-          "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408290"
-        },
-        {
-          "title": "[주말 단신] 템빨: 오버기어드, 출시 3일 만에 구글 매출 1위 달성",
-          "url": "https://www.gameinsight.co.kr/news/articleView.html?idxno=37026"
-        },
-        {
-          "title": "출시 3일 만에 구글 매출 1위…‘템빨: 오버기어드’ 이름처럼 장비에 힘줬다",
+          "title": "출시 3일 만에 구글 매출 1위…‘템빨: 오버기어드’ 이름처럼 장비에 힘줬다 (플레이포럼)",
           "url": "https://www.playforum.net/news/articleView.html?idxno=635976"
         },
         {
-          "title": "넥슨 '템빨: 오버기어드' 흥행 질주...신흥 MMORPG 삼국지 개막",
+          "title": "넥슨 '템빨: 오버기어드' 흥행 질주...신흥 MMORPG 삼국지 개막 (테크M)",
           "url": "https://www.techm.kr/news/articleView.html?idxno=157885"
+        },
+        {
+          "title": "[주말 단신] 템빨: 오버기어드, 출시 3일 만에 구글 매출 1위 달성 (게임인사이트)",
+          "url": "https://www.gameinsight.co.kr/news/articleView.html?idxno=37026"
+        },
+        {
+          "title": "사흘 만에 매출 1위 '템빨', 무과금으로 살아남는 초반 육성 팁 (데일리게임)",
+          "url": "https://www.dailygame.co.kr/view.php?ud=20261130143226649443da15d9d2_26"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/jNivD4knkGvjNEsD8m_FINuY6vc8rdEPSTIpfdJ0xBtkTXvO1-Xo2LBgfnnL83Aa54RHuiL6OiylXkCAh1Navw=w128",
@@ -5387,7 +5391,7 @@
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.nexon.overgeared&hl=ko&gl=kr",
-      "recentChanges": "버그 및 오류 수정<br>편의성 개선"
+      "recentChanges": "이벤트 던전 추가<br>신규 보스 업데이트"
     }
   },
   "com.ncsoft.aion2": {
@@ -6270,13 +6274,13 @@
     }
   },
   "jp.co.ponos.battlecatskr": {
-    "researchedAt": "2026-12-24T00:32:25.030Z",
+    "researchedAt": "2026-12-24T01:27:12.538Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "16.0.0 친구 초대·진화 4형태·본능 추가로 순위 상승(기사 미확인)",
-      "summary": "최신 한국어 기사는 찾지 못했고, 검색 결과는 나무위키 업데이트 내역 문서뿐이라 신뢰할 수 있는 뉴스 근거로 쓰지 않았습니다. 스토어 업데이트 내역 16.0.0에는 친구 초대 기능(초대 친구가 전용 미션을 클리어하면 양쪽이 보상을 받음), 일부 캐릭터의 제4형태 진화와 본능·초본능 추가, 레전드 스토리 신규 맵과 고난이도 스테이지 해방, 유저 랭크 보상과 냥콤보 추가가 포함되어 있습니다. 이런 대형 콘텐츠 업데이트가 신규 유입과 복귀 유저의 매출 증가로 이어져 매출 차트 순위가 올랐을 가능성이 있으나, 이는 업데이트 내역에 근거한 추정이며 매출 수치로 확인된 사실은 아닙니다.",
+      "short": "16.0 업데이트(친구 초대·진화/본능 추가)가 상승 시점과 맞물려 추정",
+      "summary": "스토어 업데이트 내역상 16.0.0에서 친구 초대 기능과 전용 미션 보상이 추가되었고, 일부 캐릭터에 제4형태 진화와 본능·초본능이 더해졌으며, 레전드 스토리 신규 맵과 냥콤보, 유저 랭크 보상도 들어갔다. 검색으로는 이 업데이트를 순위 상승과 직접 연결한 최신 기사를 찾지 못했다. 따라서 6계단 상승은 16.0 업데이트 효과로 추정되며, 확정된 원인으로 보기는 어렵다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/zWr_DqNTx3s9JnvARIkAv4_putVB35TpXp0RaTYFpUTvgrYUxgJ8wOdlDwU_zJZ4MDH0J93zbr6HPPaGId19lQ=w128",
       "screenshots": [
