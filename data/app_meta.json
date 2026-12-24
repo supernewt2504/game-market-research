@@ -13113,5 +13113,13 @@
     "appId": "jp.fesapp",
     "source": "kr-google-match",
     "title": "Jフェス"
+  },
+  "one:행성파괴냥냐냥머지서바이버": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/08/SE202612041454007120072721/0001014185/ko/img/original/0001014185_20261208140244.png",
+    "released": "2026.12.18",
+    "developer": "VEROPLAY LIMITED",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "행성파괴 냥냐냥: 머지 서바이버"
   }
 }
