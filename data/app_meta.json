@@ -433,6 +433,13 @@
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/0c/84/310c847b-36bc-5bab-5881-65934ba615b1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
+  "1449552940": {
+    "released": "2019.06.03",
+    "developer": "Netmarble Corporation",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/c3/06/d1c306eb-e375-e5ca-726a-ac9d29d2d8e3/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
+    "source": "apple"
+  },
   "1452526406": {
     "released": "2019.03.22",
     "developer": "Crazy Labs",
@@ -10158,7 +10165,7 @@
   "6754922071": {
     "released": "2026.03.19",
     "developer": "Tailormade Games",
-    "country": null,
+    "country": "GB",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/c5/33/7bc53358-324e-65e3-a53a-d97270b3119c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -10340,7 +10347,7 @@
   "6749853213": {
     "released": "2025.12.09",
     "developer": "CAOX",
-    "country": null,
+    "country": "CN",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/bb/cf/e4bbcfd9-92c5-d971-05e1-f711f7edb151/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -10442,7 +10449,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202611/23/SE202206211637068190059359/0001011001/ko/img/original/0001011001_20261123170626.jpg",
     "released": "2026.11.25",
     "developer": "Goat Games Company Limited",
-    "country": null,
+    "country": "HK",
     "source": "kr-onestore",
     "title": "이모탈 라이징: 불멸의 각성"
   },
@@ -10506,7 +10513,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/04/SE201602140238062270008713/0001011259/ko/img/original/0001011259_20261104172930.png",
     "released": "2026.11.26",
     "developer": "REEF GAMES LTD",
-    "country": null,
+    "country": "GB",
     "source": "kr-onestore",
     "title": "Fable Town: 귀여운 머지게임"
   },
@@ -10675,7 +10682,7 @@
   "com.SixtyFiveProductions.ShootTheBox": {
     "released": "2020.06.06",
     "developer": "Bruh Games Ltd",
-    "country": null,
+    "country": "GB",
     "icon": "https://play-lh.googleusercontent.com/IwGOrGeRv2cVGlK-wfIZrmg4YFUDIi8nPojiYq18PH9T1UgoeKG7_Bu2oJxl_CkuvdplYpDbEKMzWTQ1peKhxQ=w48",
     "source": "google"
   },
@@ -12388,7 +12395,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/11/SE202610191838572650071113/0001014861/ko/img/original/0001014861_20261211185523.png",
     "released": "2026.12.15",
     "developer": "123dlagywns",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "그냥 데미지 넣기 - 방치형 RPG"
   },
@@ -12404,7 +12411,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/13/SE202612131223261710072977/0001014946/ko/img/original/0001014946_20261213123732.png",
     "released": "2026.12.16",
     "developer": "djawns123",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "월하검객"
   },
@@ -12508,7 +12515,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/06/SE202511171343201270067615/0001007177/ko/img/original/0001007177_20261106191415.png",
     "released": "2026.12.17",
     "developer": "K&GAMES",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "은밀한 0교시"
   },
@@ -12601,7 +12608,7 @@
   "one:muiinieiiua": {
     "icon": "https://play-lh.googleusercontent.com/fGSvjRaUFjRXySHXTMeVr39la5yyeVn-V9Eo_1y2RtfZ7SnIr3NKYYbZ0UTyZQ0Fymso8FYlLsJkq5Lvbpn4qQ=w48",
     "developer": "muilab, Inc.",
-    "country": null,
+    "country": "KR",
     "released": "2021.11.09",
     "url": "https://play.google.com/store/apps/details?id=com.jp.muilab.mui&hl=ko&gl=kr",
     "appId": "com.jp.muilab.mui",
@@ -13007,7 +13014,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/02/SE202511171343201270067615/0001007868/ko/img/original/0001007868_20261102161618.png",
     "released": "2026.12.22",
     "developer": "K&GAMES",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "맥스 클래식"
   },
@@ -13034,5 +13041,59 @@
     "country": null,
     "source": "kr-onestore",
     "title": "프리 서바이버- 오프라인,공부할 필요"
+  },
+  "6789029829": {
+    "released": "2026.12.23",
+    "developer": "Rays Network Limited",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/72/fd/fd72fdf1-4f2e-2ed4-ff20-2a0a8289d9a7/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6835367272": {
+    "released": "2026.12.06",
+    "developer": "SF NET",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/5a/e6/7d5ae661-1991-8312-d581-8feafe9d2a96/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:컴투스프로야구2027": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202607/23/IF142158856020090629182843/0000755517/ko/img/original/0000755517_20260723164645.jpg",
+    "released": "2021.05.26",
+    "developer": "(주)컴투스",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "컴투스프로야구2027"
+  },
+  "one:삼국의노예들": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/03/SE202603231544182800068524/0001006296/ko/img/original/0001006296_20261203120304.png",
+    "released": "2026.12.23",
+    "developer": "SUPERNEWT",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "삼국의 노예들"
+  },
+  "one:천마복수자들": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/02/SE202606231114485390069398/0001011549/ko/img/original/0001011549_20261202213740.png",
+    "released": "2026.12.23",
+    "developer": "RAYS NETWORK TECHNOLOGY LIMITED",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "천마:복수자들"
+  },
+  "one:크레이지슈퍼마켓": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202611/20/SE202610261512294630071285/0001013095/ko/img/original/0001013095_20261120170542.jpg",
+    "released": "2026.12.04",
+    "developer": "CHENGDU ZIYAO TECHNOLOGY CO.,LTD",
+    "country": "CN",
+    "source": "kr-onestore",
+    "title": "크레이지 슈퍼마켓"
+  },
+  "one:냐옹한해적들": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202612/15/SE202411251936304950065501/0001011664/ko/img/original/0001011664_20261215204115.jpg",
+    "released": "2026.12.23",
+    "developer": "YQGAMES",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "냐옹한 해적들"
   }
 }
