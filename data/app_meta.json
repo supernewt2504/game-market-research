@@ -13149,5 +13149,31 @@
     "country": null,
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/95/ec/1795ecd1-23a8-aa0a-cb07-1151faf0b02e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
+  },
+  "one:다크엠블럼": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/27/SE202607271732436200069754/0001012859/ko/img/original/0001012859_20261127050524.png",
+    "released": "2026.12.24",
+    "developer": "스타게임즈",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "다크엠블럼"
+  },
+  "one:섹스타닷넷더무비이제는199": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/05/SE202307251506337130062051/0001006409/ko/img/original/0001006409_20260605204405.png",
+    "released": "2026.08.28",
+    "developer": "adultfactory19",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "섹스타닷넷 더 무비 : 이제는 199"
+  },
+  "one:한게임신맞고대한민국원조고스톤키": {
+    "icon": "https://play-lh.googleusercontent.com/BmlHi1FAGn5ZWCM13EAAS5K9AToZ1i9Ok10HWoQgaoZMFttJrbHTZUb0Z5zvbxH3xSYVaJ0s4HMUaP2Ko7HKouE=w48",
+    "developer": "NHN Corp.",
+    "country": "KR",
+    "released": "2015.05.18",
+    "url": "https://play.google.com/store/apps/details?id=com.NHNEnt.NDuelgo&hl=ko&gl=kr",
+    "appId": "com.NHNEnt.NDuelgo",
+    "source": "kr-google-match",
+    "title": "한게임 신맞고 : 대한민국 원조 고스톱"
   }
 }
