@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "collectedAt": "2026-12-25T01:25:28.323Z",
+  "collectedAt": "2026-12-25T02:25:28.068Z",
   "country": "kr",
   "charts": {
     "google_popular": [
@@ -230,479 +230,479 @@
       },
       {
         "rank": 33,
-        "name": "Block Blast Lite",
-        "id": "com.blockblast.lite",
-        "developer": "HungryStudio",
-        "url": "https://play.google.com/store/apps/details?id=com.blockblast.lite"
-      },
-      {
-        "rank": 34,
-        "name": "체스 · 플레이 및 배우기 온라인",
-        "id": "com.chess",
-        "developer": "Chess.com",
-        "url": "https://play.google.com/store/apps/details?id=com.chess"
-      },
-      {
-        "rank": 35,
-        "name": "가십하버: 합성 & 스토리 게임",
-        "id": "com.mergegames.gossipharbor",
-        "developer": "Microfun Limited",
-        "url": "https://play.google.com/store/apps/details?id=com.mergegames.gossipharbor"
-      },
-      {
-        "rank": 36,
-        "name": "워라인: 스나이퍼",
-        "id": "com.farlightgames.warline.gp.global",
-        "developer": "Powerfantasy HK Limited",
-        "url": "https://play.google.com/store/apps/details?id=com.farlightgames.warline.gp.global"
-      },
-      {
-        "rank": 37,
         "name": "총잡이 고양이 : 방치형 키우기 RPG",
         "id": "com.Chodun.CatGunner",
         "developer": "Neptune Corp.",
         "url": "https://play.google.com/store/apps/details?id=com.Chodun.CatGunner"
       },
       {
+        "rank": 34,
+        "name": "Block Blast Lite",
+        "id": "com.blockblast.lite",
+        "developer": "HungryStudio",
+        "url": "https://play.google.com/store/apps/details?id=com.blockblast.lite"
+      },
+      {
+        "rank": 35,
+        "name": "체스 · 플레이 및 배우기 온라인",
+        "id": "com.chess",
+        "developer": "Chess.com",
+        "url": "https://play.google.com/store/apps/details?id=com.chess"
+      },
+      {
+        "rank": 36,
+        "name": "가십하버: 합성 & 스토리 게임",
+        "id": "com.mergegames.gossipharbor",
+        "developer": "Microfun Limited",
+        "url": "https://play.google.com/store/apps/details?id=com.mergegames.gossipharbor"
+      },
+      {
+        "rank": 37,
+        "name": "워라인: 스나이퍼",
+        "id": "com.farlightgames.warline.gp.global",
+        "developer": "Powerfantasy HK Limited",
+        "url": "https://play.google.com/store/apps/details?id=com.farlightgames.warline.gp.global"
+      },
+      {
         "rank": 38,
-        "name": "괴물은 죽어야 해!",
-        "id": "com.openew.monster",
-        "developer": "Habby",
-        "url": "https://play.google.com/store/apps/details?id=com.openew.monster"
-      },
-      {
-        "rank": 39,
-        "name": "Wool Connect: 실 퍼즐",
-        "id": "com.arcloom.wool.connect.yarn.puzzle.game",
-        "developer": "Arcloom",
-        "url": "https://play.google.com/store/apps/details?id=com.arcloom.wool.connect.yarn.puzzle.game"
-      },
-      {
-        "rank": 40,
-        "name": "Sled Surfers  - 슬로프 어드벤처",
-        "id": "com.sled.surfers.game",
-        "developer": "CrazyLabs LTD",
-        "url": "https://play.google.com/store/apps/details?id=com.sled.surfers.game"
-      },
-      {
-        "rank": 41,
-        "name": "무한의 계단",
-        "id": "com.nflystudio.InfiniteStaircase",
-        "developer": "Neptune Corp.",
-        "url": "https://play.google.com/store/apps/details?id=com.nflystudio.InfiniteStaircase"
-      },
-      {
-        "rank": 42,
-        "name": "Find The Cat 2 - Spot It!",
-        "id": "com.agavegames.findthecat2",
-        "developer": "Agave Games",
-        "url": "https://play.google.com/store/apps/details?id=com.agavegames.findthecat2"
-      },
-      {
-        "rank": 43,
-        "name": "Slice Away! - Physics Puzzle",
-        "id": "com.pg.slice",
-        "developer": "Pickcel Games",
-        "url": "https://play.google.com/store/apps/details?id=com.pg.slice"
-      },
-      {
-        "rank": 44,
         "name": "마이 키캡 — 힐링 클리커",
         "id": "com.playstrom.keycap",
         "developer": "SayGames Ltd",
         "url": "https://play.google.com/store/apps/details?id=com.playstrom.keycap"
       },
       {
-        "rank": 45,
-        "name": "피아노타일9: 리듬게임 음악·노래·음악·케이팝",
-        "id": "surf.beats.magic.song.game",
-        "developer": "PulseBeat Studios",
-        "url": "https://play.google.com/store/apps/details?id=surf.beats.magic.song.game"
+        "rank": 39,
+        "name": "괴물은 죽어야 해!",
+        "id": "com.openew.monster",
+        "developer": "Habby",
+        "url": "https://play.google.com/store/apps/details?id=com.openew.monster"
       },
       {
-        "rank": 46,
-        "name": "Cozy Jam: 집정리 정리게임",
-        "id": "cozy.jam.house.tidy.puzzle",
-        "developer": "Shycheese",
-        "url": "https://play.google.com/store/apps/details?id=cozy.jam.house.tidy.puzzle"
+        "rank": 40,
+        "name": "Wool Connect: 실 퍼즐",
+        "id": "com.arcloom.wool.connect.yarn.puzzle.game",
+        "developer": "Arcloom",
+        "url": "https://play.google.com/store/apps/details?id=com.arcloom.wool.connect.yarn.puzzle.game"
       },
       {
-        "rank": 47,
-        "name": "Pack the Mess: 쏙쏙 정리 퍼즐",
-        "id": "com.kiwigames.packthemess.find.sort",
-        "developer": "LifeSim",
-        "url": "https://play.google.com/store/apps/details?id=com.kiwigames.packthemess.find.sort"
+        "rank": 41,
+        "name": "Sled Surfers  - 슬로프 어드벤처",
+        "id": "com.sled.surfers.game",
+        "developer": "CrazyLabs LTD",
+        "url": "https://play.google.com/store/apps/details?id=com.sled.surfers.game"
       },
       {
-        "rank": 48,
-        "name": "Draft Showdown",
-        "id": "com.QuestLab.DraftWar",
-        "developer": "VOODOO",
-        "url": "https://play.google.com/store/apps/details?id=com.QuestLab.DraftWar"
+        "rank": 42,
+        "name": "무한의 계단",
+        "id": "com.nflystudio.InfiniteStaircase",
+        "developer": "Neptune Corp.",
+        "url": "https://play.google.com/store/apps/details?id=com.nflystudio.InfiniteStaircase"
       },
       {
-        "rank": 49,
-        "name": "WOS: 화이트아웃 서바이벌",
-        "id": "com.gof.global",
-        "developer": "Century Games PTE. LTD.",
-        "url": "https://play.google.com/store/apps/details?id=com.gof.global"
+        "rank": 43,
+        "name": "Find The Cat 2 - Spot It!",
+        "id": "com.agavegames.findthecat2",
+        "developer": "Agave Games",
+        "url": "https://play.google.com/store/apps/details?id=com.agavegames.findthecat2"
       },
       {
-        "rank": 50,
-        "name": "Tap Tile: 트리플 타일 매치",
-        "id": "com.nebula.tiles",
-        "developer": "Nebula  Studio",
-        "url": "https://play.google.com/store/apps/details?id=com.nebula.tiles"
-      },
-      {
-        "rank": 51,
-        "name": "코지 리페어: 힐링 수리점",
-        "id": "com.fc.electronic.repair.shop.simulator",
-        "developer": "FALCON GAMES",
-        "url": "https://play.google.com/store/apps/details?id=com.fc.electronic.repair.shop.simulator"
-      },
-      {
-        "rank": 52,
-        "name": "Bus Fever Party! 버스게임",
-        "id": "gridplus.busjam.carpuzzle",
-        "developer": "Lumi Games",
-        "url": "https://play.google.com/store/apps/details?id=gridplus.busjam.carpuzzle"
-      },
-      {
-        "rank": 53,
-        "name": "Yarn Loop",
-        "id": "com.combo.yarnflow",
-        "developer": "Combo Game",
-        "url": "https://play.google.com/store/apps/details?id=com.combo.yarnflow"
-      },
-      {
-        "rank": 54,
-        "name": "Arrow Puzzle 3D - 화살표 게임",
-        "id": "com.easybrain.arrow.puzzle3d",
-        "developer": "Easybrain",
-        "url": "https://play.google.com/store/apps/details?id=com.easybrain.arrow.puzzle3d"
-      },
-      {
-        "rank": 55,
+        "rank": 44,
         "name": "틀린그림찾기: 차이점 찾기 마스터",
         "id": "com.find.spot.photo.hunt.differences.free.hidden",
         "developer": "LifePulse Puzzle Game Studio",
         "url": "https://play.google.com/store/apps/details?id=com.find.spot.photo.hunt.differences.free.hidden"
       },
       {
-        "rank": 56,
-        "name": "메이플 키우기",
-        "id": "com.nexon.ma",
-        "developer": "NEXON Company",
-        "url": "https://play.google.com/store/apps/details?id=com.nexon.ma"
+        "rank": 45,
+        "name": "Slice Away! - Physics Puzzle",
+        "id": "com.pg.slice",
+        "developer": "Pickcel Games",
+        "url": "https://play.google.com/store/apps/details?id=com.pg.slice"
       },
       {
-        "rank": 57,
-        "name": "Arrows - 퍼즐 이스케이프",
-        "id": "com.ecffri.arrows",
-        "developer": "Lessmore GmbH",
-        "url": "https://play.google.com/store/apps/details?id=com.ecffri.arrows"
+        "rank": 46,
+        "name": "피아노타일9: 리듬게임 음악·노래·음악·케이팝",
+        "id": "surf.beats.magic.song.game",
+        "developer": "PulseBeat Studios",
+        "url": "https://play.google.com/store/apps/details?id=surf.beats.magic.song.game"
       },
       {
-        "rank": 58,
-        "name": "Geometry Dash Lite",
-        "id": "com.robtopx.geometryjumplite",
-        "developer": "RobTop Games",
-        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjumplite"
+        "rank": 47,
+        "name": "Cozy Jam: 집정리 정리게임",
+        "id": "cozy.jam.house.tidy.puzzle",
+        "developer": "Shycheese",
+        "url": "https://play.google.com/store/apps/details?id=cozy.jam.house.tidy.puzzle"
       },
       {
-        "rank": 59,
-        "name": "헬리콥터 탈출 3D",
-        "id": "com.rescue.agent",
-        "developer": "SayGames Ltd",
-        "url": "https://play.google.com/store/apps/details?id=com.rescue.agent"
+        "rank": 48,
+        "name": "Pack the Mess: 쏙쏙 정리 퍼즐",
+        "id": "com.kiwigames.packthemess.find.sort",
+        "developer": "LifeSim",
+        "url": "https://play.google.com/store/apps/details?id=com.kiwigames.packthemess.find.sort"
       },
       {
-        "rank": 60,
-        "name": "미스터리 타운: 합성 게임 (Mystery Town)",
-        "id": "com.cedargames.mysterytown",
-        "developer": "Cedar Games Studio",
-        "url": "https://play.google.com/store/apps/details?id=com.cedargames.mysterytown"
+        "rank": 49,
+        "name": "Draft Showdown",
+        "id": "com.QuestLab.DraftWar",
+        "developer": "VOODOO",
+        "url": "https://play.google.com/store/apps/details?id=com.QuestLab.DraftWar"
       },
       {
-        "rank": 61,
-        "name": "냥코 대전쟁",
-        "id": "jp.co.ponos.battlecatskr",
-        "developer": "PONOS Corporation",
-        "url": "https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatskr"
+        "rank": 50,
+        "name": "WOS: 화이트아웃 서바이벌",
+        "id": "com.gof.global",
+        "developer": "Century Games PTE. LTD.",
+        "url": "https://play.google.com/store/apps/details?id=com.gof.global"
       },
       {
-        "rank": 62,
-        "name": "협타디: 협동 타워 디펜스",
-        "id": "com.percent.aos.cooptd",
-        "developer": "Supermagic",
-        "url": "https://play.google.com/store/apps/details?id=com.percent.aos.cooptd"
+        "rank": 51,
+        "name": "Tap Tile: 트리플 타일 매치",
+        "id": "com.nebula.tiles",
+        "developer": "Nebula  Studio",
+        "url": "https://play.google.com/store/apps/details?id=com.nebula.tiles"
       },
       {
-        "rank": 63,
-        "name": "나 혼자만 상한가 : 회귀 주식 키우기 게임",
-        "id": "com.seizemode.up",
-        "developer": "seizemode",
-        "url": "https://play.google.com/store/apps/details?id=com.seizemode.up"
+        "rank": 52,
+        "name": "코지 리페어: 힐링 수리점",
+        "id": "com.fc.electronic.repair.shop.simulator",
+        "developer": "FALCON GAMES",
+        "url": "https://play.google.com/store/apps/details?id=com.fc.electronic.repair.shop.simulator"
       },
       {
-        "rank": 64,
-        "name": "Brain Puzzle 3: Crazy Mind",
-        "id": "com.brain.crazy.joygame",
-        "developer": "JoyGame Studio",
-        "url": "https://play.google.com/store/apps/details?id=com.brain.crazy.joygame"
+        "rank": 53,
+        "name": "Bus Fever Party! 버스게임",
+        "id": "gridplus.busjam.carpuzzle",
+        "developer": "Lumi Games",
+        "url": "https://play.google.com/store/apps/details?id=gridplus.busjam.carpuzzle"
       },
       {
-        "rank": 65,
+        "rank": 54,
+        "name": "Yarn Loop",
+        "id": "com.combo.yarnflow",
+        "developer": "Combo Game",
+        "url": "https://play.google.com/store/apps/details?id=com.combo.yarnflow"
+      },
+      {
+        "rank": 55,
         "name": "푸드스타（Foodstars）: 합쳐서 요리하기",
         "id": "com.merge.game.foodstars",
         "developer": "Happibits Game",
         "url": "https://play.google.com/store/apps/details?id=com.merge.game.foodstars"
       },
       {
-        "rank": 66,
-        "name": "꿈의 마을 (Township)",
-        "id": "com.playrix.township",
-        "developer": "Playrix",
-        "url": "https://play.google.com/store/apps/details?id=com.playrix.township"
-      },
-      {
-        "rank": 67,
-        "name": "로얄 매치 Royal Match",
-        "id": "com.dreamgames.royalmatch",
-        "developer": "Dream Games, Ltd.",
-        "url": "https://play.google.com/store/apps/details?id=com.dreamgames.royalmatch"
-      },
-      {
-        "rank": 68,
-        "name": "마이 시크 몰",
-        "id": "com.tomato.and.ssbhckr",
-        "developer": "Luminora Interactive Group Limited",
-        "url": "https://play.google.com/store/apps/details?id=com.tomato.and.ssbhckr"
-      },
-      {
-        "rank": 69,
-        "name": "와르르비버",
-        "id": "com.nep.tr.hybrid.cg.rock",
-        "developer": "Neptune Corp.",
-        "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.cg.rock"
-      },
-      {
-        "rank": 70,
-        "name": "Rummikub",
-        "id": "com.rummikubfree",
-        "developer": "Kinkajoo",
-        "url": "https://play.google.com/store/apps/details?id=com.rummikubfree"
-      },
-      {
-        "rank": 71,
-        "name": "Shoot the Box: 건슈팅 게임",
-        "id": "com.SixtyFiveProductions.ShootTheBox",
-        "developer": "Bruh Games Ltd",
-        "url": "https://play.google.com/store/apps/details?id=com.SixtyFiveProductions.ShootTheBox"
-      },
-      {
-        "rank": 72,
-        "name": "Arrow Puzzle - 화살표 퍼즐 게임",
-        "id": "com.easybrain.arrow.puzzle.game",
+        "rank": 56,
+        "name": "Arrow Puzzle 3D - 화살표 게임",
+        "id": "com.easybrain.arrow.puzzle3d",
         "developer": "Easybrain",
-        "url": "https://play.google.com/store/apps/details?id=com.easybrain.arrow.puzzle.game"
+        "url": "https://play.google.com/store/apps/details?id=com.easybrain.arrow.puzzle3d"
       },
       {
-        "rank": 73,
-        "name": "라스트 어사일럼: 페스트",
-        "id": "com.phs.global",
-        "developer": "37GAMES GLOBAL",
-        "url": "https://play.google.com/store/apps/details?id=com.phs.global"
-      },
-      {
-        "rank": 74,
-        "name": "스도쿠 - 두뇌 훈련용 퍼즐 게임",
-        "id": "com.easybrain.sudoku.android",
-        "developer": "Easybrain",
-        "url": "https://play.google.com/store/apps/details?id=com.easybrain.sudoku.android"
-      },
-      {
-        "rank": 75,
-        "name": "Idol Live: Stream Idle Clicker",
-        "id": "com.fc.p.cp.idol.livestreamer.cliker.idle",
-        "developer": "Think Different FC.",
-        "url": "https://play.google.com/store/apps/details?id=com.fc.p.cp.idol.livestreamer.cliker.idle"
-      },
-      {
-        "rank": 76,
-        "name": "Paper.io 2",
-        "id": "io.voodoo.paper2",
-        "developer": "VOODOO",
-        "url": "https://play.google.com/store/apps/details?id=io.voodoo.paper2"
-      },
-      {
-        "rank": 77,
-        "name": "미르의 전설2: 레볼루션",
-        "id": "com.lycq.kr.and",
-        "developer": "Xsoga Game",
-        "url": "https://play.google.com/store/apps/details?id=com.lycq.kr.and"
-      },
-      {
-        "rank": 78,
-        "name": "Pines Peak: 로얄 머지 게임",
-        "id": "com.vizorapps.merge",
-        "developer": "VIZOR APPS LTD.",
-        "url": "https://play.google.com/store/apps/details?id=com.vizorapps.merge"
-      },
-      {
-        "rank": 79,
-        "name": "둠스데이 × 듄: 파트 3",
-        "id": "com.igg.android.doomsdaylastsurvivors",
-        "developer": "IGG.COM",
-        "url": "https://play.google.com/store/apps/details?id=com.igg.android.doomsdaylastsurvivors"
-      },
-      {
-        "rank": 80,
-        "name": "브롤스타즈",
-        "id": "com.supercell.brawlstars",
-        "developer": "Supercell",
-        "url": "https://play.google.com/store/apps/details?id=com.supercell.brawlstars"
-      },
-      {
-        "rank": 81,
-        "name": "탱크 버스터즈: 슈팅 액션 배틀",
-        "id": "com.tank.busters",
-        "developer": "SayGames Ltd",
-        "url": "https://play.google.com/store/apps/details?id=com.tank.busters"
-      },
-      {
-        "rank": 82,
-        "name": "OMG:여신키우기",
-        "id": "com.myxznskr.gp",
-        "developer": "Miaowu Culture",
-        "url": "https://play.google.com/store/apps/details?id=com.myxznskr.gp"
-      },
-      {
-        "rank": 83,
-        "name": "CubeAway - 3DPuzzle",
-        "id": "jp.co.goodroid.hyper.puzzle.arrows3dcubepuzzle",
-        "developer": "GOODROID,Inc.",
-        "url": "https://play.google.com/store/apps/details?id=jp.co.goodroid.hyper.puzzle.arrows3dcubepuzzle"
-      },
-      {
-        "rank": 84,
-        "name": "아주르 프로밀리아",
-        "id": "com.nexon.azurpromilia",
+        "rank": 57,
+        "name": "메이플 키우기",
+        "id": "com.nexon.ma",
         "developer": "NEXON Company",
-        "url": "https://play.google.com/store/apps/details?id=com.nexon.azurpromilia"
+        "url": "https://play.google.com/store/apps/details?id=com.nexon.ma"
       },
       {
-        "rank": 85,
-        "name": "포켓 정렬 (Pocket Sort): 동전 병합 퍼즐",
-        "id": "com.pocket.sort.coin.puzzle.game",
-        "developer": "SayGames Ltd",
-        "url": "https://play.google.com/store/apps/details?id=com.pocket.sort.coin.puzzle.game"
+        "rank": 58,
+        "name": "Arrows - 퍼즐 이스케이프",
+        "id": "com.ecffri.arrows",
+        "developer": "Lessmore GmbH",
+        "url": "https://play.google.com/store/apps/details?id=com.ecffri.arrows"
       },
       {
-        "rank": 86,
-        "name": "Shoot & Hide",
-        "id": "com.sniper.shoot.hide.game",
-        "developer": "CrazyLabs LTD",
-        "url": "https://play.google.com/store/apps/details?id=com.sniper.shoot.hide.game"
-      },
-      {
-        "rank": 87,
-        "name": "Search It – 숨은그림찾기",
-        "id": "com.leap.searchit",
-        "developer": "Leap Game Studios",
-        "url": "https://play.google.com/store/apps/details?id=com.leap.searchit"
-      },
-      {
-        "rank": 88,
-        "name": "Sand Tap!",
-        "id": "puzzle.sand.art.drop",
-        "developer": "Brave Labs",
-        "url": "https://play.google.com/store/apps/details?id=puzzle.sand.art.drop"
-      },
-      {
-        "rank": 89,
+        "rank": 59,
         "name": "Cube Land Puzzle Game",
         "id": "com.rotatelab.cubeblast",
         "developer": "Rotatelab Yazilim ve Bilisim A.S.",
         "url": "https://play.google.com/store/apps/details?id=com.rotatelab.cubeblast"
       },
       {
+        "rank": 60,
+        "name": "Geometry Dash Lite",
+        "id": "com.robtopx.geometryjumplite",
+        "developer": "RobTop Games",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjumplite"
+      },
+      {
+        "rank": 61,
+        "name": "헬리콥터 탈출 3D",
+        "id": "com.rescue.agent",
+        "developer": "SayGames Ltd",
+        "url": "https://play.google.com/store/apps/details?id=com.rescue.agent"
+      },
+      {
+        "rank": 62,
+        "name": "Sand Tap!",
+        "id": "puzzle.sand.art.drop",
+        "developer": "Brave Labs",
+        "url": "https://play.google.com/store/apps/details?id=puzzle.sand.art.drop"
+      },
+      {
+        "rank": 63,
+        "name": "미스터리 타운: 합성 게임 (Mystery Town)",
+        "id": "com.cedargames.mysterytown",
+        "developer": "Cedar Games Studio",
+        "url": "https://play.google.com/store/apps/details?id=com.cedargames.mysterytown"
+      },
+      {
+        "rank": 64,
+        "name": "냥코 대전쟁",
+        "id": "jp.co.ponos.battlecatskr",
+        "developer": "PONOS Corporation",
+        "url": "https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatskr"
+      },
+      {
+        "rank": 65,
+        "name": "협타디: 협동 타워 디펜스",
+        "id": "com.percent.aos.cooptd",
+        "developer": "Supermagic",
+        "url": "https://play.google.com/store/apps/details?id=com.percent.aos.cooptd"
+      },
+      {
+        "rank": 66,
+        "name": "나 혼자만 상한가 : 회귀 주식 키우기 게임",
+        "id": "com.seizemode.up",
+        "developer": "seizemode",
+        "url": "https://play.google.com/store/apps/details?id=com.seizemode.up"
+      },
+      {
+        "rank": 67,
+        "name": "Brain Puzzle 3: Crazy Mind",
+        "id": "com.brain.crazy.joygame",
+        "developer": "JoyGame Studio",
+        "url": "https://play.google.com/store/apps/details?id=com.brain.crazy.joygame"
+      },
+      {
+        "rank": 68,
+        "name": "꿈의 마을 (Township)",
+        "id": "com.playrix.township",
+        "developer": "Playrix",
+        "url": "https://play.google.com/store/apps/details?id=com.playrix.township"
+      },
+      {
+        "rank": 69,
+        "name": "로얄 매치 Royal Match",
+        "id": "com.dreamgames.royalmatch",
+        "developer": "Dream Games, Ltd.",
+        "url": "https://play.google.com/store/apps/details?id=com.dreamgames.royalmatch"
+      },
+      {
+        "rank": 70,
+        "name": "마이 시크 몰",
+        "id": "com.tomato.and.ssbhckr",
+        "developer": "Luminora Interactive Group Limited",
+        "url": "https://play.google.com/store/apps/details?id=com.tomato.and.ssbhckr"
+      },
+      {
+        "rank": 71,
+        "name": "와르르비버",
+        "id": "com.nep.tr.hybrid.cg.rock",
+        "developer": "Neptune Corp.",
+        "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.cg.rock"
+      },
+      {
+        "rank": 72,
+        "name": "Rummikub",
+        "id": "com.rummikubfree",
+        "developer": "Kinkajoo",
+        "url": "https://play.google.com/store/apps/details?id=com.rummikubfree"
+      },
+      {
+        "rank": 73,
+        "name": "Shoot the Box: 건슈팅 게임",
+        "id": "com.SixtyFiveProductions.ShootTheBox",
+        "developer": "Bruh Games Ltd",
+        "url": "https://play.google.com/store/apps/details?id=com.SixtyFiveProductions.ShootTheBox"
+      },
+      {
+        "rank": 74,
+        "name": "Arrow Puzzle - 화살표 퍼즐 게임",
+        "id": "com.easybrain.arrow.puzzle.game",
+        "developer": "Easybrain",
+        "url": "https://play.google.com/store/apps/details?id=com.easybrain.arrow.puzzle.game"
+      },
+      {
+        "rank": 75,
+        "name": "라스트 어사일럼: 페스트",
+        "id": "com.phs.global",
+        "developer": "37GAMES GLOBAL",
+        "url": "https://play.google.com/store/apps/details?id=com.phs.global"
+      },
+      {
+        "rank": 76,
+        "name": "스도쿠 - 두뇌 훈련용 퍼즐 게임",
+        "id": "com.easybrain.sudoku.android",
+        "developer": "Easybrain",
+        "url": "https://play.google.com/store/apps/details?id=com.easybrain.sudoku.android"
+      },
+      {
+        "rank": 77,
+        "name": "Idol Live: Stream Idle Clicker",
+        "id": "com.fc.p.cp.idol.livestreamer.cliker.idle",
+        "developer": "Think Different FC.",
+        "url": "https://play.google.com/store/apps/details?id=com.fc.p.cp.idol.livestreamer.cliker.idle"
+      },
+      {
+        "rank": 78,
+        "name": "AI커닝을 잡아라!",
+        "id": "com.aicunning.game",
+        "developer": "MEGAMOON",
+        "url": "https://play.google.com/store/apps/details?id=com.aicunning.game"
+      },
+      {
+        "rank": 79,
+        "name": "Paper.io 2",
+        "id": "io.voodoo.paper2",
+        "developer": "VOODOO",
+        "url": "https://play.google.com/store/apps/details?id=io.voodoo.paper2"
+      },
+      {
+        "rank": 80,
+        "name": "미르의 전설2: 레볼루션",
+        "id": "com.lycq.kr.and",
+        "developer": "Xsoga Game",
+        "url": "https://play.google.com/store/apps/details?id=com.lycq.kr.and"
+      },
+      {
+        "rank": 81,
+        "name": "Pines Peak: 로얄 머지 게임",
+        "id": "com.vizorapps.merge",
+        "developer": "VIZOR APPS LTD.",
+        "url": "https://play.google.com/store/apps/details?id=com.vizorapps.merge"
+      },
+      {
+        "rank": 82,
+        "name": "둠스데이 × 듄: 파트 3",
+        "id": "com.igg.android.doomsdaylastsurvivors",
+        "developer": "IGG.COM",
+        "url": "https://play.google.com/store/apps/details?id=com.igg.android.doomsdaylastsurvivors"
+      },
+      {
+        "rank": 83,
+        "name": "브롤스타즈",
+        "id": "com.supercell.brawlstars",
+        "developer": "Supercell",
+        "url": "https://play.google.com/store/apps/details?id=com.supercell.brawlstars"
+      },
+      {
+        "rank": 84,
+        "name": "1945 공군: 레트로 오락실 슈팅 게임",
+        "id": "com.os.airforce",
+        "developer": "1SOFT",
+        "url": "https://play.google.com/store/apps/details?id=com.os.airforce"
+      },
+      {
+        "rank": 85,
+        "name": "탱크 버스터즈: 슈팅 액션 배틀",
+        "id": "com.tank.busters",
+        "developer": "SayGames Ltd",
+        "url": "https://play.google.com/store/apps/details?id=com.tank.busters"
+      },
+      {
+        "rank": 86,
+        "name": "OMG:여신키우기",
+        "id": "com.myxznskr.gp",
+        "developer": "Miaowu Culture",
+        "url": "https://play.google.com/store/apps/details?id=com.myxznskr.gp"
+      },
+      {
+        "rank": 87,
+        "name": "CubeAway - 3DPuzzle",
+        "id": "jp.co.goodroid.hyper.puzzle.arrows3dcubepuzzle",
+        "developer": "GOODROID,Inc.",
+        "url": "https://play.google.com/store/apps/details?id=jp.co.goodroid.hyper.puzzle.arrows3dcubepuzzle"
+      },
+      {
+        "rank": 88,
+        "name": "아주르 프로밀리아",
+        "id": "com.nexon.azurpromilia",
+        "developer": "NEXON Company",
+        "url": "https://play.google.com/store/apps/details?id=com.nexon.azurpromilia"
+      },
+      {
+        "rank": 89,
+        "name": "포켓 정렬 (Pocket Sort): 동전 병합 퍼즐",
+        "id": "com.pocket.sort.coin.puzzle.game",
+        "developer": "SayGames Ltd",
+        "url": "https://play.google.com/store/apps/details?id=com.pocket.sort.coin.puzzle.game"
+      },
+      {
         "rank": 90,
+        "name": "Shoot & Hide",
+        "id": "com.sniper.shoot.hide.game",
+        "developer": "CrazyLabs LTD",
+        "url": "https://play.google.com/store/apps/details?id=com.sniper.shoot.hide.game"
+      },
+      {
+        "rank": 91,
+        "name": "Search It – 숨은그림찾기",
+        "id": "com.leap.searchit",
+        "developer": "Leap Game Studios",
+        "url": "https://play.google.com/store/apps/details?id=com.leap.searchit"
+      },
+      {
+        "rank": 92,
         "name": "타일 클럽 - 매칭 게임",
         "id": "com.gamovation.tileclub",
         "developer": "GamoVation",
         "url": "https://play.google.com/store/apps/details?id=com.gamovation.tileclub"
       },
       {
-        "rank": 91,
+        "rank": 93,
         "name": "로그W : 리메인즈 오브 갓",
         "id": "com.krd8.google",
         "developer": "Efun Company",
         "url": "https://play.google.com/store/apps/details?id=com.krd8.google"
       },
       {
-        "rank": 92,
+        "rank": 94,
         "name": "뚜까펫: 서바이벌",
         "id": "com.farlightgames.pgame.gp",
         "developer": "FARLIGHT",
         "url": "https://play.google.com/store/apps/details?id=com.farlightgames.pgame.gp"
       },
       {
-        "rank": 93,
+        "rank": 95,
         "name": "Viral Streamer: Idle Clicker",
         "id": "com.cscmobi.livestream.idle.clicker",
         "developer": "CSCMobi Studios",
         "url": "https://play.google.com/store/apps/details?id=com.cscmobi.livestream.idle.clicker"
       },
       {
-        "rank": 94,
+        "rank": 96,
         "name": "매직 타일 3: 피아노 게임 케이팝 노래",
         "id": "com.youmusic.magictiles",
         "developer": "AMANOTES PTE. LTD.",
         "url": "https://play.google.com/store/apps/details?id=com.youmusic.magictiles"
       },
       {
-        "rank": 95,
+        "rank": 97,
         "name": "테니스 클래시: 멀티플레이어 게임",
         "id": "com.tfgco.games.sports.free.tennis.clash",
         "developer": "Wildlife Studios",
         "url": "https://play.google.com/store/apps/details?id=com.tfgco.games.sports.free.tennis.clash"
       },
       {
-        "rank": 96,
+        "rank": 98,
         "name": "헬로 타운 : 신입사원 머지 성공 스토리",
         "id": "com.spcomes.hellotown",
         "developer": "Springcomes",
         "url": "https://play.google.com/store/apps/details?id=com.spcomes.hellotown"
       },
       {
-        "rank": 97,
+        "rank": 99,
         "name": "Bulldozer Master: 분쇄 & 채굴",
         "id": "io.supercent.bulldozermasters",
         "developer": "Supercent, Inc.",
         "url": "https://play.google.com/store/apps/details?id=io.supercent.bulldozermasters"
       },
       {
-        "rank": 98,
+        "rank": 100,
         "name": "다크 헌터 - 헌터 히어로 RPG",
         "id": "dovi.darkhero.survival",
         "developer": "Dovi Games",
         "url": "https://play.google.com/store/apps/details?id=dovi.darkhero.survival"
-      },
-      {
-        "rank": 99,
-        "name": "Among Us",
-        "id": "com.innersloth.spacemafia",
-        "developer": "Innersloth LLC",
-        "url": "https://play.google.com/store/apps/details?id=com.innersloth.spacemafia"
-      },
-      {
-        "rank": 100,
-        "name": "폴리스 치프",
-        "id": "com.slg.policewar",
-        "developer": "VoyagerOne IE",
-        "url": "https://play.google.com/store/apps/details?id=com.slg.policewar"
       }
     ],
     "google_grossing": [
@@ -1121,24 +1121,24 @@
       },
       {
         "rank": 60,
+        "name": "RF 온라인 넥스트",
+        "id": "com.netmarble.rfnext",
+        "developer": "Netmarble",
+        "url": "https://play.google.com/store/apps/details?id=com.netmarble.rfnext"
+      },
+      {
+        "rank": 61,
         "name": "배틀그라운드",
         "id": "com.pubg.krmobile",
         "developer": "KRAFTON, Inc.",
         "url": "https://play.google.com/store/apps/details?id=com.pubg.krmobile"
       },
       {
-        "rank": 61,
+        "rank": 62,
         "name": "뮤 모나크2",
         "id": "com.webzen.mumonarch2.google",
         "developer": "Webzen Inc.",
         "url": "https://play.google.com/store/apps/details?id=com.webzen.mumonarch2.google"
-      },
-      {
-        "rank": 62,
-        "name": "RF 온라인 넥스트",
-        "id": "com.netmarble.rfnext",
-        "developer": "Netmarble",
-        "url": "https://play.google.com/store/apps/details?id=com.netmarble.rfnext"
       },
       {
         "rank": 63,
@@ -1191,73 +1191,73 @@
       },
       {
         "rank": 70,
-        "name": "리니지2M",
-        "id": "com.ncsoft.lineage2m19",
-        "developer": "NC Corporation",
-        "url": "https://play.google.com/store/apps/details?id=com.ncsoft.lineage2m19"
-      },
-      {
-        "rank": 71,
-        "name": "AION2",
-        "id": "com.ncsoft.aion2",
-        "developer": "NC Corporation",
-        "url": "https://play.google.com/store/apps/details?id=com.ncsoft.aion2"
-      },
-      {
-        "rank": 72,
-        "name": "리버스: 1999",
-        "id": "kr.haoplay.game.and.reverse",
-        "developer": "HaoPlay Limited",
-        "url": "https://play.google.com/store/apps/details?id=kr.haoplay.game.and.reverse"
-      },
-      {
-        "rank": 73,
-        "name": "트릭컬 리바이브",
-        "id": "com.epidgames.trickcalrevive",
-        "developer": "EPIDGames",
-        "url": "https://play.google.com/store/apps/details?id=com.epidgames.trickcalrevive"
-      },
-      {
-        "rank": 74,
-        "name": "탕탕에이스",
-        "id": "com.survivor.ace",
-        "developer": "Gorilla Studio",
-        "url": "https://play.google.com/store/apps/details?id=com.survivor.ace"
-      },
-      {
-        "rank": 75,
-        "name": "eFootball™",
-        "id": "jp.konami.pesam",
-        "developer": "KONAMI",
-        "url": "https://play.google.com/store/apps/details?id=jp.konami.pesam"
-      },
-      {
-        "rank": 76,
-        "name": "카오스 제로 나이트메어",
-        "id": "com.smilegate.chaoszero.stove.google",
-        "developer": "Smilegate, Inc.",
-        "url": "https://play.google.com/store/apps/details?id=com.smilegate.chaoszero.stove.google"
-      },
-      {
-        "rank": 77,
-        "name": "마피아42",
-        "id": "com.sopt.mafia42.client",
-        "developer": "TEAM42",
-        "url": "https://play.google.com/store/apps/details?id=com.sopt.mafia42.client"
-      },
-      {
-        "rank": 78,
         "name": "I9: 인페르노 나인",
         "id": "com.kr.firegp",
         "developer": "Leniu Technology Co., Limited",
         "url": "https://play.google.com/store/apps/details?id=com.kr.firegp"
       },
       {
-        "rank": 79,
+        "rank": 71,
+        "name": "리니지2M",
+        "id": "com.ncsoft.lineage2m19",
+        "developer": "NC Corporation",
+        "url": "https://play.google.com/store/apps/details?id=com.ncsoft.lineage2m19"
+      },
+      {
+        "rank": 72,
+        "name": "AION2",
+        "id": "com.ncsoft.aion2",
+        "developer": "NC Corporation",
+        "url": "https://play.google.com/store/apps/details?id=com.ncsoft.aion2"
+      },
+      {
+        "rank": 73,
+        "name": "리버스: 1999",
+        "id": "kr.haoplay.game.and.reverse",
+        "developer": "HaoPlay Limited",
+        "url": "https://play.google.com/store/apps/details?id=kr.haoplay.game.and.reverse"
+      },
+      {
+        "rank": 74,
+        "name": "트릭컬 리바이브",
+        "id": "com.epidgames.trickcalrevive",
+        "developer": "EPIDGames",
+        "url": "https://play.google.com/store/apps/details?id=com.epidgames.trickcalrevive"
+      },
+      {
+        "rank": 75,
+        "name": "탕탕에이스",
+        "id": "com.survivor.ace",
+        "developer": "Gorilla Studio",
+        "url": "https://play.google.com/store/apps/details?id=com.survivor.ace"
+      },
+      {
+        "rank": 76,
+        "name": "eFootball™",
+        "id": "jp.konami.pesam",
+        "developer": "KONAMI",
+        "url": "https://play.google.com/store/apps/details?id=jp.konami.pesam"
+      },
+      {
+        "rank": 77,
         "name": "Disney Solitaire 디즈니 솔리테어",
         "id": "com.superplaystudios.disneysolitairedreams",
         "developer": "SuperPlay.",
         "url": "https://play.google.com/store/apps/details?id=com.superplaystudios.disneysolitairedreams"
+      },
+      {
+        "rank": 78,
+        "name": "카오스 제로 나이트메어",
+        "id": "com.smilegate.chaoszero.stove.google",
+        "developer": "Smilegate, Inc.",
+        "url": "https://play.google.com/store/apps/details?id=com.smilegate.chaoszero.stove.google"
+      },
+      {
+        "rank": 79,
+        "name": "마피아42",
+        "id": "com.sopt.mafia42.client",
+        "developer": "TEAM42",
+        "url": "https://play.google.com/store/apps/details?id=com.sopt.mafia42.client"
       },
       {
         "rank": 80,
@@ -1268,59 +1268,59 @@
       },
       {
         "rank": 81,
-        "name": "아주르 프로밀리아",
-        "id": "com.nexon.azurpromilia",
-        "developer": "NEXON Company",
-        "url": "https://play.google.com/store/apps/details?id=com.nexon.azurpromilia"
-      },
-      {
-        "rank": 82,
-        "name": "이환",
-        "id": "com.hottagames.nte",
-        "developer": "N2E",
-        "url": "https://play.google.com/store/apps/details?id=com.hottagames.nte"
-      },
-      {
-        "rank": 83,
-        "name": "타일 서바이벌",
-        "id": "com.funplus.ts.global",
-        "developer": "FunPlus International AG",
-        "url": "https://play.google.com/store/apps/details?id=com.funplus.ts.global"
-      },
-      {
-        "rank": 84,
-        "name": "후더덕 서바이벌-777뽑기 증정",
-        "id": "com.mrtgd2kr.google",
-        "developer": "Joy Nice Games",
-        "url": "https://play.google.com/store/apps/details?id=com.mrtgd2kr.google"
-      },
-      {
-        "rank": 85,
         "name": "푸드스타（Foodstars）: 합쳐서 요리하기",
         "id": "com.merge.game.foodstars",
         "developer": "Happibits Game",
         "url": "https://play.google.com/store/apps/details?id=com.merge.game.foodstars"
       },
       {
+        "rank": 82,
+        "name": "아주르 프로밀리아",
+        "id": "com.nexon.azurpromilia",
+        "developer": "NEXON Company",
+        "url": "https://play.google.com/store/apps/details?id=com.nexon.azurpromilia"
+      },
+      {
+        "rank": 83,
+        "name": "이환",
+        "id": "com.hottagames.nte",
+        "developer": "N2E",
+        "url": "https://play.google.com/store/apps/details?id=com.hottagames.nte"
+      },
+      {
+        "rank": 84,
+        "name": "메이플스토리M",
+        "id": "com.nexon.nsc.maplem",
+        "developer": "NEXON Company",
+        "url": "https://play.google.com/store/apps/details?id=com.nexon.nsc.maplem"
+      },
+      {
+        "rank": 85,
+        "name": "타일 서바이벌",
+        "id": "com.funplus.ts.global",
+        "developer": "FunPlus International AG",
+        "url": "https://play.google.com/store/apps/details?id=com.funplus.ts.global"
+      },
+      {
         "rank": 86,
+        "name": "후더덕 서바이벌-777뽑기 증정",
+        "id": "com.mrtgd2kr.google",
+        "developer": "Joy Nice Games",
+        "url": "https://play.google.com/store/apps/details?id=com.mrtgd2kr.google"
+      },
+      {
+        "rank": 87,
         "name": "마이 시크 몰",
         "id": "com.tomato.and.ssbhckr",
         "developer": "Luminora Interactive Group Limited",
         "url": "https://play.google.com/store/apps/details?id=com.tomato.and.ssbhckr"
       },
       {
-        "rank": 87,
+        "rank": 88,
         "name": "워라인: 스나이퍼",
         "id": "com.farlightgames.warline.gp.global",
         "developer": "Powerfantasy HK Limited",
         "url": "https://play.google.com/store/apps/details?id=com.farlightgames.warline.gp.global"
-      },
-      {
-        "rank": 88,
-        "name": "메이플스토리M",
-        "id": "com.nexon.nsc.maplem",
-        "developer": "NEXON Company",
-        "url": "https://play.google.com/store/apps/details?id=com.nexon.nsc.maplem"
       },
       {
         "rank": 89,
@@ -1345,52 +1345,52 @@
       },
       {
         "rank": 92,
+        "name": "한게임 신맞고 : 대한민국 원조 고스톱",
+        "id": "com.NHNEnt.NDuelgo",
+        "developer": "NHN Corp.",
+        "url": "https://play.google.com/store/apps/details?id=com.NHNEnt.NDuelgo"
+      },
+      {
+        "rank": 93,
         "name": "천마: 복수자들",
         "id": "com.xykr.az",
         "developer": "Rays Network Limited",
         "url": "https://play.google.com/store/apps/details?id=com.xykr.az"
       },
       {
-        "rank": 93,
+        "rank": 94,
         "name": "컴투스프로야구2027",
         "id": "com.com2us.probaseball3d.normal.freefull.google.global.android.common",
         "developer": "Com2uS",
         "url": "https://play.google.com/store/apps/details?id=com.com2us.probaseball3d.normal.freefull.google.global.android.common"
       },
       {
-        "rank": 94,
+        "rank": 95,
         "name": "몬스터헌터 아웃랜더스",
         "id": "com.garena.game.mho",
         "developer": "Garena Online Private Limited",
         "url": "https://play.google.com/store/apps/details?id=com.garena.game.mho"
       },
       {
-        "rank": 95,
+        "rank": 96,
         "name": "S.O.S: 스테이트 오브 서바이벌",
         "id": "com.kingsgroup.sos",
         "developer": "FunPlus International AG",
         "url": "https://play.google.com/store/apps/details?id=com.kingsgroup.sos"
       },
       {
-        "rank": 96,
+        "rank": 97,
         "name": "갓깨비 키우기-999뽑기 증정",
         "id": "com.zzsjkr.google",
         "developer": "Joy Nice Games",
         "url": "https://play.google.com/store/apps/details?id=com.zzsjkr.google"
       },
       {
-        "rank": 97,
+        "rank": 98,
         "name": "뮤 모나크",
         "id": "com.webzen.muangel.google",
         "developer": "Webzen Inc.",
         "url": "https://play.google.com/store/apps/details?id=com.webzen.muangel.google"
-      },
-      {
-        "rank": 98,
-        "name": "한게임 신맞고 : 대한민국 원조 고스톱",
-        "id": "com.NHNEnt.NDuelgo",
-        "developer": "NHN Corp.",
-        "url": "https://play.google.com/store/apps/details?id=com.NHNEnt.NDuelgo"
       },
       {
         "rank": 99,
@@ -2861,7 +2861,7 @@
         "rank": 6,
         "name": "컴투스프로야구2027",
         "id": "one:컴투스프로야구2027",
-        "developer": "",
+        "developer": "(주)컴투스",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202607/23/IF142158856020090629182843/0000755517/ko/img/original/0000755517_20260723164645.jpg",
         "released": "2021.05.26"
@@ -2870,7 +2870,7 @@
         "rank": 7,
         "name": "후더덕 서바이벌",
         "id": "one:후더덕서바이벌",
-        "developer": "JOY MOBILE NETWORK PTE. LTD",
+        "developer": "INY MORILE NETWORK PTE I TO",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202609/11/SE202305191649311540061664/0001007788/ko/img/original/0001007788_20260911185228.jpg",
         "released": "2026.09.17"
@@ -2915,7 +2915,7 @@
         "rank": 12,
         "name": "캣 히어로 : 방치형 RPG",
         "id": "one:캣히어로방치형rpg",
-        "developer": "",
+        "developer": "주식회사 게임듀오",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202506/10/SE202210272032113180060296/0001001156/ko/img/original/0001001156_20250610140908.png",
         "released": "2025.06.13"
@@ -2933,7 +2933,7 @@
         "rank": 14,
         "name": "그놈은 드래곤",
         "id": "one:그놈은드래곤",
-        "developer": "HongKong GameTree Limited",
+        "developer": "HongKong Game Tree Limited",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202607/03/SE202502202054322730066016/0001003330/ko/img/original/0001003330_20260703132133.png",
         "released": "2026.01.13"
@@ -2969,7 +2969,7 @@
         "rank": 18,
         "name": "창세기전 모바일 - 서풍의 광시곡",
         "id": "one:창세기전모바일서풍의광시곡",
-        "developer": "INF Games",
+        "developer": "LINE Games",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/03/SE202009161645355210053006/0000773185/ko/img/original/0000773185_20261003060142.png",
         "released": "2024.01.08"
@@ -2987,7 +2987,7 @@
         "rank": 20,
         "name": "미르의 전설2: 레볼루션",
         "id": "one:미르의전설2레볼루션",
-        "developer": "MIAO PLAY ENTERTAINMENT NETWORK ••",
+        "developer": "MIAO PLAY ENTERTAINMENT NETWORK",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202608/26/SE202308111528228040062171/0001008510/ko/img/original/0001008510_20260826115142.png",
         "released": "2026.11.11"
@@ -3248,7 +3248,7 @@
         "rank": 49,
         "name": "영웅전설: 가가브 트릴로지",
         "id": "one:영웅전설가가브트릴로지",
-        "developer": "towgames",
+        "developer": "fowgames",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202608/20/SE202002191540181790050703/0000770636/ko/img/original/0000770636_20260820100411.png",
         "released": "2024.09.02"
@@ -3257,7 +3257,7 @@
         "rank": 50,
         "name": "히어로즈 테일즈2",
         "id": "one:히어로즈테일즈2",
-        "developer": "SUNFLOWER NETWORK TECHNOLOGY C.•",
+        "developer": "SUNFLOWER NETWORK TECHNOLOGY C..•",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202608/13/SE202506031629454610066665/0001008198/ko/img/original/0001008198_20260813163113.jpg",
         "released": "2026.10.14"
@@ -3311,7 +3311,7 @@
         "rank": 56,
         "name": "INFINITE BORDERS - 인피니트 보더스",
         "id": "one:infiniteborders인피니트보더스",
-        "developer": "HK NETEASE INTERACTIVE ENT LIMITED",
+        "developer": "",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202210/12/SE201812131608139870035108/0000760600/ko/img/original/0000760600_DP000101_20221012105109.png",
         "released": "2022.04.11"
@@ -3345,9 +3345,9 @@
       },
       {
         "rank": 60,
-        "name": "에보니: 왕의 귀환 (Evony: The King'S",
+        "name": "에보니: 왕의 귀환 (Evony: The King'S…",
         "id": "one:에보니왕의귀환evonythekings",
-        "developer": "TG InC",
+        "developer": "TG Inc",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202404/23/SE201602140238062270008713/0000758142/ko/img/original/0000758142_DP000101_20240423202356.png",
         "released": "2021.10.19"
@@ -3365,7 +3365,7 @@
         "rank": 62,
         "name": "좀비 웨이브스",
         "id": "one:좀비웨이브스",
-        "developer": "Fun Formula",
+        "developer": "",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202408/28/SE201602140238062270008713/0000778332/ko/img/original/0000778332_DP000101_20240828211404.png",
         "released": "2024.09.25"
@@ -3410,14 +3410,14 @@
         "rank": 67,
         "name": "Total Football: Mobile Soccer 2026",
         "id": "one:totalfootballmobilesoccer2026",
-        "developer": "",
+        "developer": "GALA SPORTS TECHNOLOGY LIMITED",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202605/20/SE202109241516523740056882/0000776041/ko/img/original/0000776041_20260520171214.png",
         "released": "2024.07.08"
       },
       {
         "rank": 68,
-        "name": "왕 검 키우기: 방치형 RPG",
+        "name": "왕 검 키우기 : 방치형 RPG",
         "id": "one:왕검키우기방치형rpg",
         "developer": "주식회사 조직게임즈",
         "url": "",
@@ -3464,7 +3464,7 @@
         "rank": 73,
         "name": "스타 여친",
         "id": "one:스타여친",
-        "developer": "",
+        "developer": "HONG KONG SING WIN LIMITED",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/23/SE202512191631564330067842/0001003604/ko/img/original/0001003604_20261023120541.png",
         "released": "2026.02.26"
@@ -3611,7 +3611,7 @@
       },
       {
         "rank": 90,
-        "name": "왕이되는자- 서민에서 왕까지, 세상을 •••",
+        "name": "왕이되는자- 서민에서 왕까지, 세상을 ··•",
         "id": "one:왕이되는자서민에서왕까지세상을",
         "developer": "chuangcool",
         "url": "",
@@ -3793,7 +3793,7 @@
         "rank": 10,
         "name": "천마:복수자들",
         "id": "one:천마복수자들",
-        "developer": "RAYS NETWORK TECHNOLOGY LIMITED",
+        "developer": "RAYS NETWORK TECHNOLOGY LIMITE\"",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/02/SE202606231114485390069398/0001011549/ko/img/original/0001011549_20261202213740.png",
         "released": "2026.12.23"
@@ -3856,7 +3856,7 @@
         "rank": 17,
         "name": "호라이즌 워커",
         "id": "one:호라이즌워커",
-        "developer": "젠틀매니악",
+        "developer": "",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202608/27/SE202402151820201840063417/0000776102/ko/img/original/0000776102_20260827101333.png",
         "released": "2024.08.28"
@@ -3910,7 +3910,7 @@
         "rank": 23,
         "name": "럽플레이스",
         "id": "one:럽플레이스",
-        "developer": "(주)캐킷",
+        "developer": "",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/07/SE202504081244543290066298/0001000312/ko/img/original/0001000312_20261007164358.png",
         "released": "2025.05.29"
@@ -3926,7 +3926,7 @@
       },
       {
         "rank": 25,
-        "name": "행성파괴 냥냥: 머지 서바이버",
+        "name": "행성파괴 냥냥:머지 서바이버",
         "id": "one:행성파괴냥냥머지서바이버",
         "developer": "VEROPLAY LIMITED",
         "url": ""
@@ -3951,16 +3951,18 @@
       },
       {
         "rank": 28,
-        "name": "므리스 키우기• 리바이브",
-        "id": "one:므리스키우기리바이브",
-        "developer": "",
-        "url": ""
+        "name": "무림소녀 키우기: 리바이브",
+        "id": "one:무림소녀키우기리바이브",
+        "developer": "Game2Gather",
+        "url": "",
+        "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/17/SE202110181401575080057140/0001008723/ko/img/original/0001008723_20260917142017.png",
+        "released": "2026.10.01"
       },
       {
         "rank": 29,
         "name": "라스트 어사일럼: 페스트",
         "id": "one:라스트어사일럼페스트",
-        "developer": "FRONTIER GAMES CO LIMITED",
+        "developer": "CDANTIED CAMECCA LIMITED",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202603/16/SE202401161347052530063207/0001004747/ko/img/original/0001004747_20260316213353.jpg",
         "released": "2026.03.24"
@@ -3969,14 +3971,14 @@
         "rank": 30,
         "name": "삼국지 신마전",
         "id": "one:삼국지신마전",
-        "developer": "ASCENDANT TECHNOLOGY HOLDINGS C",
+        "developer": "ASCENDANT TECHNOLOGY HOLDINGS C.•",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202608/31/SE202506271147171890066796/0001008664/ko/img/original/0001008664_20260831155038.jpg",
         "released": "2026.12.17"
       },
       {
         "rank": 31,
-        "name": "OMG: 여신키우기",
+        "name": "OMG:여신키우기",
         "id": "one:omg여신키우기",
         "developer": "Miaowu Culture",
         "url": "",
@@ -4023,7 +4025,7 @@
         "rank": 36,
         "name": "팬덤시티 클래식",
         "id": "one:팬덤시티클래식",
-        "developer": "YNH Games co.,ltd",
+        "developer": "YNH Games co.,Itd",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/30/SE202303281638006420061378/0001013863/ko/img/original/0001013863_20261130120718.png",
         "released": "2026.12.15"
@@ -4059,7 +4061,7 @@
         "rank": 40,
         "name": "이것이 삼국지다",
         "id": "one:이것이삼국지다",
-        "developer": "",
+        "developer": "END9 GAMES Corp",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/06/SE202407111318497980064305/0001006079/ko/img/original/0001006079_20260606150240.png",
         "released": "2026.07.08"
@@ -4084,7 +4086,7 @@
       },
       {
         "rank": 43,
-        "name": "피망 뉴맞고: 대한민국 1등 고스톱",
+        "name": "피망 뉴맞고 : 대한민국 1등 고스톱",
         "id": "one:피망뉴맞고대한민국1등고스톱",
         "developer": "NEOWIZ",
         "url": "",
@@ -4140,7 +4142,7 @@
         "rank": 49,
         "name": "언데드 워: 쫄병팡팡",
         "id": "one:언데드워쫄병팡팡",
-        "developer": "HONGKONG JIUJIUWAN NETWORK TEC'.•",
+        "developer": "HONGKONG JIUJIUWAN NETWORK TEC•",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/26/SE202403191253539200063636/0001006000/ko/img/original/0001006000_20261126213742.png",
         "released": "2026.12.16"
@@ -4165,10 +4167,12 @@
       },
       {
         "rank": 52,
-        "name": "한게임 신맞고 : 대한민국 원조 고스톤 키",
-        "id": "one:한게임신맞고대한민국원조고스톤키",
+        "name": "한게임 신맞고: 대한민국 원조 고스톱",
+        "id": "one:한게임신맞고대한민국원조고스톱",
         "developer": "NHN Corporation",
-        "url": ""
+        "url": "",
+        "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202607/20/IF1423400704020110531171530/0001006138/ko/img/original/0001006138_20260720085038.png",
+        "released": "2026.07.27"
       },
       {
         "rank": 53,
@@ -4246,7 +4250,7 @@
         "rank": 61,
         "name": "그놈은 드래곤",
         "id": "one:그놈은드래곤",
-        "developer": "HongKong GameTree Limited",
+        "developer": "Hongkong GameTree Limited",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202607/03/SE202502202054322730066016/0001003330/ko/img/original/0001003330_20260703132133.png",
         "released": "2026.01.13"
@@ -4271,8 +4275,8 @@
       },
       {
         "rank": 64,
-        "name": "섹스타매치 : 지루할 틈 없는 리얼 야한",
-        "id": "one:섹스타매치지루할틈없는리얼야한",
+        "name": "섹스타매치 : 지루할 틈 없는 리얼 야한 1•••",
+        "id": "one:섹스타매치지루할틈없는리얼야한1",
         "developer": "adultfactory19",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202607/22/SE202307251506337130062051/0001006315/ko/img/original/0001006315_20260722145957.png",
@@ -4316,7 +4320,7 @@
       },
       {
         "rank": 69,
-        "name": "던전표류기- 도트 디펜스 RPG",
+        "name": "던전표류기 - 도트 디펜스 RPG",
         "id": "one:던전표류기도트디펜스rpg",
         "developer": "STARRY",
         "url": "",
@@ -4325,7 +4329,7 @@
       },
       {
         "rank": 70,
-        "name": "모아용:SSS급 영웅 지급 중",
+        "name": "모아용: SSS급 영웅 지급 중",
         "id": "one:모아용sss급영웅지급중",
         "developer": "캡클라우드(주)",
         "url": ""
@@ -4397,7 +4401,7 @@
         "rank": 78,
         "name": "삼국지: 구주제패",
         "id": "one:삼국지구주제패",
-        "developer": "RASTAR GAMES (HK) CO. LIMITED",
+        "developer": "",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/28/SE201912191731148780050026/0001006327/ko/img/original/0001006327_20260928113246.png",
         "released": "2026.11.11"
@@ -4422,8 +4426,8 @@
       },
       {
         "rank": 81,
-        "name": "섹스타닷넷 더 무비 : 이제는 199",
-        "id": "one:섹스타닷넷더무비이제는199",
+        "name": "섹스타닷넷 더 무비 : 이제는 18영상의",
+        "id": "one:섹스타닷넷더무비이제는18영상의",
         "developer": "adultfactory19",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/05/SE202307251506337130062051/0001006409/ko/img/original/0001006409_20260605204405.png",
@@ -4449,7 +4453,7 @@
         "rank": 84,
         "name": "모리멘스 Morimens",
         "id": "one:모리멘스morimens",
-        "developer": "Qookka Games",
+        "developer": "",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/21/SE202007212129343820052373/0001001789/ko/img/original/0001001789_20261121002408.png",
         "released": "2026.03.19"
@@ -4492,9 +4496,9 @@
       },
       {
         "rank": 89,
-        "name": "한게임포커 for OneStore - 7포커, 바둑·•·",
+        "name": "한게임포커 for OneStore - 7포커, 바둑•••",
         "id": "one:한게임포커7포커바둑",
-        "developer": "",
+        "developer": "NHN Corp",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202007/21/IF1424000464120140212155903/0000749741/img/original/0000749741_DP000101_20200721170218.png",
         "released": "2020.08.19"
@@ -4503,7 +4507,7 @@
         "rank": 90,
         "name": "로그W: 리메인즈 오브 갓",
         "id": "one:로그w리메인즈오브갓",
-        "developer": "이펀 컴퍼니",
+        "developer": "이퍼 커퍼!",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/11/SE202606251257097140069418/0001007321/ko/img/original/0001007321_20260911160225.png",
         "released": "2026.08.31"
@@ -4548,7 +4552,7 @@
         "rank": 95,
         "name": "미녀 맞고: 100명의 미녀와 고스톱",
         "id": "one:미녀맞고100명의미녀와고스톱",
-        "developer": "",
+        "developer": "싹쓰리게임즈",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202412/06/SE201901041401570270036615/0000779237/ko/img/original/0000779237_DP000101_20241206181803.png",
         "released": "2024.12.06"
