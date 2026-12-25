@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "collected_at": "2026-12-25 10:00",
+  "collected_at": "2026-12-25 11:00",
   "source": "secretary-ocr",
   "charts": {
     "onestore_grossing": [
@@ -53,7 +53,7 @@
         "rank": 6,
         "name": "컴투스프로야구2027",
         "id": "one:컴투스프로야구2027",
-        "developer": "",
+        "developer": "(주)컴투스",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202607/23/IF142158856020090629182843/0000755517/ko/img/original/0000755517_20260723164645.jpg",
         "released": "2021.05.26"
@@ -62,7 +62,7 @@
         "rank": 7,
         "name": "후더덕 서바이벌",
         "id": "one:후더덕서바이벌",
-        "developer": "JOY MOBILE NETWORK PTE. LTD",
+        "developer": "INY MORILE NETWORK PTE I TO",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202609/11/SE202305191649311540061664/0001007788/ko/img/original/0001007788_20260911185228.jpg",
         "released": "2026.09.17"
@@ -107,7 +107,7 @@
         "rank": 12,
         "name": "캣 히어로 : 방치형 RPG",
         "id": "one:캣히어로방치형rpg",
-        "developer": "",
+        "developer": "주식회사 게임듀오",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202506/10/SE202210272032113180060296/0001001156/ko/img/original/0001001156_20250610140908.png",
         "released": "2025.06.13"
@@ -125,7 +125,7 @@
         "rank": 14,
         "name": "그놈은 드래곤",
         "id": "one:그놈은드래곤",
-        "developer": "HongKong GameTree Limited",
+        "developer": "HongKong Game Tree Limited",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202607/03/SE202502202054322730066016/0001003330/ko/img/original/0001003330_20260703132133.png",
         "released": "2026.01.13"
@@ -161,7 +161,7 @@
         "rank": 18,
         "name": "창세기전 모바일 - 서풍의 광시곡",
         "id": "one:창세기전모바일서풍의광시곡",
-        "developer": "INF Games",
+        "developer": "LINE Games",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/03/SE202009161645355210053006/0000773185/ko/img/original/0000773185_20261003060142.png",
         "released": "2024.01.08"
@@ -179,7 +179,7 @@
         "rank": 20,
         "name": "미르의 전설2: 레볼루션",
         "id": "one:미르의전설2레볼루션",
-        "developer": "MIAO PLAY ENTERTAINMENT NETWORK ••",
+        "developer": "MIAO PLAY ENTERTAINMENT NETWORK",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202608/26/SE202308111528228040062171/0001008510/ko/img/original/0001008510_20260826115142.png",
         "released": "2026.11.11"
@@ -440,7 +440,7 @@
         "rank": 49,
         "name": "영웅전설: 가가브 트릴로지",
         "id": "one:영웅전설가가브트릴로지",
-        "developer": "towgames",
+        "developer": "fowgames",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202608/20/SE202002191540181790050703/0000770636/ko/img/original/0000770636_20260820100411.png",
         "released": "2024.09.02"
@@ -449,7 +449,7 @@
         "rank": 50,
         "name": "히어로즈 테일즈2",
         "id": "one:히어로즈테일즈2",
-        "developer": "SUNFLOWER NETWORK TECHNOLOGY C.•",
+        "developer": "SUNFLOWER NETWORK TECHNOLOGY C..•",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202608/13/SE202506031629454610066665/0001008198/ko/img/original/0001008198_20260813163113.jpg",
         "released": "2026.10.14"
@@ -503,7 +503,7 @@
         "rank": 56,
         "name": "INFINITE BORDERS - 인피니트 보더스",
         "id": "one:infiniteborders인피니트보더스",
-        "developer": "HK NETEASE INTERACTIVE ENT LIMITED",
+        "developer": "",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202210/12/SE201812131608139870035108/0000760600/ko/img/original/0000760600_DP000101_20221012105109.png",
         "released": "2022.04.11"
@@ -537,9 +537,9 @@
       },
       {
         "rank": 60,
-        "name": "에보니: 왕의 귀환 (Evony: The King'S",
+        "name": "에보니: 왕의 귀환 (Evony: The King'S…",
         "id": "one:에보니왕의귀환evonythekings",
-        "developer": "TG InC",
+        "developer": "TG Inc",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202404/23/SE201602140238062270008713/0000758142/ko/img/original/0000758142_DP000101_20240423202356.png",
         "released": "2021.10.19"
@@ -557,7 +557,7 @@
         "rank": 62,
         "name": "좀비 웨이브스",
         "id": "one:좀비웨이브스",
-        "developer": "Fun Formula",
+        "developer": "",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202408/28/SE201602140238062270008713/0000778332/ko/img/original/0000778332_DP000101_20240828211404.png",
         "released": "2024.09.25"
@@ -602,14 +602,14 @@
         "rank": 67,
         "name": "Total Football: Mobile Soccer 2026",
         "id": "one:totalfootballmobilesoccer2026",
-        "developer": "",
+        "developer": "GALA SPORTS TECHNOLOGY LIMITED",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202605/20/SE202109241516523740056882/0000776041/ko/img/original/0000776041_20260520171214.png",
         "released": "2024.07.08"
       },
       {
         "rank": 68,
-        "name": "왕 검 키우기: 방치형 RPG",
+        "name": "왕 검 키우기 : 방치형 RPG",
         "id": "one:왕검키우기방치형rpg",
         "developer": "주식회사 조직게임즈",
         "url": "",
@@ -656,7 +656,7 @@
         "rank": 73,
         "name": "스타 여친",
         "id": "one:스타여친",
-        "developer": "",
+        "developer": "HONG KONG SING WIN LIMITED",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/23/SE202512191631564330067842/0001003604/ko/img/original/0001003604_20261023120541.png",
         "released": "2026.02.26"
@@ -803,7 +803,7 @@
       },
       {
         "rank": 90,
-        "name": "왕이되는자- 서민에서 왕까지, 세상을 •••",
+        "name": "왕이되는자- 서민에서 왕까지, 세상을 ··•",
         "id": "one:왕이되는자서민에서왕까지세상을",
         "developer": "chuangcool",
         "url": "",
@@ -985,7 +985,7 @@
         "rank": 10,
         "name": "천마:복수자들",
         "id": "one:천마복수자들",
-        "developer": "RAYS NETWORK TECHNOLOGY LIMITED",
+        "developer": "RAYS NETWORK TECHNOLOGY LIMITE\"",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/02/SE202606231114485390069398/0001011549/ko/img/original/0001011549_20261202213740.png",
         "released": "2026.12.23"
@@ -1048,7 +1048,7 @@
         "rank": 17,
         "name": "호라이즌 워커",
         "id": "one:호라이즌워커",
-        "developer": "젠틀매니악",
+        "developer": "",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202608/27/SE202402151820201840063417/0000776102/ko/img/original/0000776102_20260827101333.png",
         "released": "2024.08.28"
@@ -1102,7 +1102,7 @@
         "rank": 23,
         "name": "럽플레이스",
         "id": "one:럽플레이스",
-        "developer": "(주)캐킷",
+        "developer": "",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/07/SE202504081244543290066298/0001000312/ko/img/original/0001000312_20261007164358.png",
         "released": "2025.05.29"
@@ -1118,7 +1118,7 @@
       },
       {
         "rank": 25,
-        "name": "행성파괴 냥냥: 머지 서바이버",
+        "name": "행성파괴 냥냥:머지 서바이버",
         "id": "one:행성파괴냥냥머지서바이버",
         "developer": "VEROPLAY LIMITED",
         "url": ""
@@ -1143,16 +1143,18 @@
       },
       {
         "rank": 28,
-        "name": "므리스 키우기• 리바이브",
-        "id": "one:므리스키우기리바이브",
-        "developer": "",
-        "url": ""
+        "name": "무림소녀 키우기: 리바이브",
+        "id": "one:무림소녀키우기리바이브",
+        "developer": "Game2Gather",
+        "url": "",
+        "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/17/SE202110181401575080057140/0001008723/ko/img/original/0001008723_20260917142017.png",
+        "released": "2026.10.01"
       },
       {
         "rank": 29,
         "name": "라스트 어사일럼: 페스트",
         "id": "one:라스트어사일럼페스트",
-        "developer": "FRONTIER GAMES CO LIMITED",
+        "developer": "CDANTIED CAMECCA LIMITED",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202603/16/SE202401161347052530063207/0001004747/ko/img/original/0001004747_20260316213353.jpg",
         "released": "2026.03.24"
@@ -1161,14 +1163,14 @@
         "rank": 30,
         "name": "삼국지 신마전",
         "id": "one:삼국지신마전",
-        "developer": "ASCENDANT TECHNOLOGY HOLDINGS C",
+        "developer": "ASCENDANT TECHNOLOGY HOLDINGS C.•",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202608/31/SE202506271147171890066796/0001008664/ko/img/original/0001008664_20260831155038.jpg",
         "released": "2026.12.17"
       },
       {
         "rank": 31,
-        "name": "OMG: 여신키우기",
+        "name": "OMG:여신키우기",
         "id": "one:omg여신키우기",
         "developer": "Miaowu Culture",
         "url": "",
@@ -1215,7 +1217,7 @@
         "rank": 36,
         "name": "팬덤시티 클래식",
         "id": "one:팬덤시티클래식",
-        "developer": "YNH Games co.,ltd",
+        "developer": "YNH Games co.,Itd",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/30/SE202303281638006420061378/0001013863/ko/img/original/0001013863_20261130120718.png",
         "released": "2026.12.15"
@@ -1251,7 +1253,7 @@
         "rank": 40,
         "name": "이것이 삼국지다",
         "id": "one:이것이삼국지다",
-        "developer": "",
+        "developer": "END9 GAMES Corp",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/06/SE202407111318497980064305/0001006079/ko/img/original/0001006079_20260606150240.png",
         "released": "2026.07.08"
@@ -1276,7 +1278,7 @@
       },
       {
         "rank": 43,
-        "name": "피망 뉴맞고: 대한민국 1등 고스톱",
+        "name": "피망 뉴맞고 : 대한민국 1등 고스톱",
         "id": "one:피망뉴맞고대한민국1등고스톱",
         "developer": "NEOWIZ",
         "url": "",
@@ -1332,7 +1334,7 @@
         "rank": 49,
         "name": "언데드 워: 쫄병팡팡",
         "id": "one:언데드워쫄병팡팡",
-        "developer": "HONGKONG JIUJIUWAN NETWORK TEC'.•",
+        "developer": "HONGKONG JIUJIUWAN NETWORK TEC•",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/26/SE202403191253539200063636/0001006000/ko/img/original/0001006000_20261126213742.png",
         "released": "2026.12.16"
@@ -1357,10 +1359,12 @@
       },
       {
         "rank": 52,
-        "name": "한게임 신맞고 : 대한민국 원조 고스톤 키",
-        "id": "one:한게임신맞고대한민국원조고스톤키",
+        "name": "한게임 신맞고: 대한민국 원조 고스톱",
+        "id": "one:한게임신맞고대한민국원조고스톱",
         "developer": "NHN Corporation",
-        "url": ""
+        "url": "",
+        "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202607/20/IF1423400704020110531171530/0001006138/ko/img/original/0001006138_20260720085038.png",
+        "released": "2026.07.27"
       },
       {
         "rank": 53,
@@ -1438,7 +1442,7 @@
         "rank": 61,
         "name": "그놈은 드래곤",
         "id": "one:그놈은드래곤",
-        "developer": "HongKong GameTree Limited",
+        "developer": "Hongkong GameTree Limited",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202607/03/SE202502202054322730066016/0001003330/ko/img/original/0001003330_20260703132133.png",
         "released": "2026.01.13"
@@ -1463,8 +1467,8 @@
       },
       {
         "rank": 64,
-        "name": "섹스타매치 : 지루할 틈 없는 리얼 야한",
-        "id": "one:섹스타매치지루할틈없는리얼야한",
+        "name": "섹스타매치 : 지루할 틈 없는 리얼 야한 1•••",
+        "id": "one:섹스타매치지루할틈없는리얼야한1",
         "developer": "adultfactory19",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202607/22/SE202307251506337130062051/0001006315/ko/img/original/0001006315_20260722145957.png",
@@ -1508,7 +1512,7 @@
       },
       {
         "rank": 69,
-        "name": "던전표류기- 도트 디펜스 RPG",
+        "name": "던전표류기 - 도트 디펜스 RPG",
         "id": "one:던전표류기도트디펜스rpg",
         "developer": "STARRY",
         "url": "",
@@ -1517,7 +1521,7 @@
       },
       {
         "rank": 70,
-        "name": "모아용:SSS급 영웅 지급 중",
+        "name": "모아용: SSS급 영웅 지급 중",
         "id": "one:모아용sss급영웅지급중",
         "developer": "캡클라우드(주)",
         "url": ""
@@ -1589,7 +1593,7 @@
         "rank": 78,
         "name": "삼국지: 구주제패",
         "id": "one:삼국지구주제패",
-        "developer": "RASTAR GAMES (HK) CO. LIMITED",
+        "developer": "",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/28/SE201912191731148780050026/0001006327/ko/img/original/0001006327_20260928113246.png",
         "released": "2026.11.11"
@@ -1614,8 +1618,8 @@
       },
       {
         "rank": 81,
-        "name": "섹스타닷넷 더 무비 : 이제는 199",
-        "id": "one:섹스타닷넷더무비이제는199",
+        "name": "섹스타닷넷 더 무비 : 이제는 18영상의",
+        "id": "one:섹스타닷넷더무비이제는18영상의",
         "developer": "adultfactory19",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/05/SE202307251506337130062051/0001006409/ko/img/original/0001006409_20260605204405.png",
@@ -1641,7 +1645,7 @@
         "rank": 84,
         "name": "모리멘스 Morimens",
         "id": "one:모리멘스morimens",
-        "developer": "Qookka Games",
+        "developer": "",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/21/SE202007212129343820052373/0001001789/ko/img/original/0001001789_20261121002408.png",
         "released": "2026.03.19"
@@ -1684,9 +1688,9 @@
       },
       {
         "rank": 89,
-        "name": "한게임포커 for OneStore - 7포커, 바둑·•·",
+        "name": "한게임포커 for OneStore - 7포커, 바둑•••",
         "id": "one:한게임포커7포커바둑",
-        "developer": "",
+        "developer": "NHN Corp",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202007/21/IF1424000464120140212155903/0000749741/img/original/0000749741_DP000101_20200721170218.png",
         "released": "2020.08.19"
@@ -1695,7 +1699,7 @@
         "rank": 90,
         "name": "로그W: 리메인즈 오브 갓",
         "id": "one:로그w리메인즈오브갓",
-        "developer": "이펀 컴퍼니",
+        "developer": "이퍼 커퍼!",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/11/SE202606251257097140069418/0001007321/ko/img/original/0001007321_20260911160225.png",
         "released": "2026.08.31"
@@ -1740,7 +1744,7 @@
         "rank": 95,
         "name": "미녀 맞고: 100명의 미녀와 고스톱",
         "id": "one:미녀맞고100명의미녀와고스톱",
-        "developer": "",
+        "developer": "싹쓰리게임즈",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202412/06/SE201901041401570270036615/0000779237/ko/img/original/0000779237_DP000101_20241206181803.png",
         "released": "2024.12.06"
