@@ -13121,5 +13121,33 @@
     "country": null,
     "source": "kr-onestore",
     "title": "행성파괴 냥냐냥: 머지 서바이버"
+  },
+  "com.brownie.tamerland": {
+    "released": "2026.12.19",
+    "developer": "YoonGiHyun",
+    "country": "KR",
+    "icon": "https://play-lh.googleusercontent.com/p1g2nTwJeMKdw80aF4WTuU_tH-CEg31MBNk60pZ4ofoDxi1z584D6AWpSxQ9zPtPIjsDrsMhlbhB-NECIjmz=w48",
+    "source": "google"
+  },
+  "com.xykr.az": {
+    "released": "2026.12.09",
+    "developer": "Rays Network Limited",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/tdQnhzfI-J24Awg1V4tRG-5H6h-TdhSm303pGMcCzXBVrBzrkRl9_AU36IV_bcGyKA_qHXIiTPIH9Iy3ghpXmhQ=w48",
+    "source": "google"
+  },
+  "6818143682": {
+    "released": "2026.12.17",
+    "developer": "SayGames LTD",
+    "country": "CY",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/7e/dc/ee7edc49-c6fc-4b19-9f15-71c8aff4eb0c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6457256716": {
+    "released": "2024.07.08",
+    "developer": "Gala Sports Technology Limited",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/95/ec/1795ecd1-23a8-aa0a-cb07-1151faf0b02e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
   }
 }
