@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "collected_at": "2026-12-26 10:00",
+  "collected_at": "2026-12-26 11:00",
   "source": "secretary-ocr",
   "charts": {
     "onestore_grossing": [
@@ -125,7 +125,7 @@
         "rank": 14,
         "name": "미르의 전설2: 레볼루션",
         "id": "one:미르의전설2레볼루션",
-        "developer": "MIAO PLAY ENTERTAINMENT NETWORK .••",
+        "developer": "MIAO PLAY ENTERTAINMENT NETWORK",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202608/26/SE202308111528228040062171/0001008510/ko/img/original/0001008510_20260826115142.png",
         "released": "2026.11.11"
@@ -323,7 +323,7 @@
         "rank": 36,
         "name": "삼국지M",
         "id": "one:삼국지m",
-        "developer": "Efun Company",
+        "developer": "Etun Company",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202603/13/IF1423499941320130701113434/0000730787/ko/img/original/0000730787_20260313111557.png",
         "released": "2018.07.12"
@@ -411,7 +411,7 @@
       },
       {
         "rank": 46,
-        "name": "에보니: 왕의 귀환 (Evony: The King'S",
+        "name": "에보니: 왕의 귀환 (Evony: The King'S…",
         "id": "one:에보니왕의귀환evonythekings",
         "developer": "TG Inc",
         "url": "",
@@ -420,7 +420,7 @@
       },
       {
         "rank": 47,
-        "name": "에브리타운 : 점핑타운 업데이트",
+        "name": "에브리타운 점핑타운 업데이트",
         "id": "one:에브리타운점핑타운업데이트",
         "developer": "위메이드커넥트",
         "url": "",
@@ -449,15 +449,15 @@
         "rank": 50,
         "name": "히어로즈 테일즈2",
         "id": "one:히어로즈테일즈2",
-        "developer": "SUNFLOWER NETWORK TECHNOLOGY C..•",
+        "developer": "SUNFLOWER NETWORK TECHNOLOGY C.•",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202608/13/SE202506031629454610066665/0001008198/ko/img/original/0001008198_20260813163113.jpg",
         "released": "2026.10.14"
       },
       {
         "rank": 51,
-        "name": "그라나도에스파다M",
-        "id": "one:그라나도에스파다m",
+        "name": "그라나도에스파다",
+        "id": "one:그라나도에스파다",
         "developer": "(주)한빛소프트",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/17/SE201509221446386500007319/0000772353/ko/img/original/0000772353_20260917091030.png",
@@ -492,8 +492,8 @@
       },
       {
         "rank": 55,
-        "name": "1-=J.",
-        "id": "one:1j",
+        "name": "드래고시 그기이 가버",
+        "id": "one:드래고시그기이가버",
         "developer": "",
         "url": ""
       },
@@ -544,16 +544,18 @@
       },
       {
         "rank": 61,
-        "name": "INFINITF BORDFRS - 인피니트 보더스",
-        "id": "one:infinitfbordfrs인피니트보더스",
+        "name": "INFINITE BORDERS - 인피니트 보더스",
+        "id": "one:infiniteborders인피니트보더스",
         "developer": "",
-        "url": ""
+        "url": "",
+        "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202210/12/SE201812131608139870035108/0000760600/ko/img/original/0000760600_DP000101_20221012105109.png",
+        "released": "2022.04.11"
       },
       {
         "rank": 62,
         "name": "삼국지: 구주제패",
         "id": "one:삼국지구주제패",
-        "developer": "RASTAR GAMES (HK) CO.,LIMITED",
+        "developer": "RASTAR GAMES (HK) CO. LIMITED",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202609/28/SE201912191731148780050026/0001006327/ko/img/original/0001006327_20260928113246.png",
         "released": "2026.11.11"
@@ -596,7 +598,7 @@
         "rank": 67,
         "name": "조선협객전 클래식",
         "id": "one:조선협객전클래식",
-        "developer": "",
+        "developer": "/l",
         "url": "",
         "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202512/15/SE201601141758498030008456/0000779318/ko/img/original/0000779318_20251215140701.png",
         "released": "2026.02.23"
@@ -693,7 +695,7 @@
       },
       {
         "rank": 78,
-        "name": "한게임포커 for OneStore - 7포커, 바둑···",
+        "name": "한게임포커 for OneStore- 7포커, 바둑···",
         "id": "one:한게임포커7포커바둑",
         "developer": "NHN Corp",
         "url": "",
@@ -842,7 +844,7 @@
       },
       {
         "rank": 95,
-        "name": "왕이되는자- 서민에서 왕까지, 세상을 ··•",
+        "name": "왕이되는자- 서민에서 왕까지, 세상을 •··",
         "id": "one:왕이되는자서민에서왕까지세상을",
         "developer": "chuangcool",
         "url": "",
@@ -878,7 +880,7 @@
       },
       {
         "rank": 99,
-        "name": "킹덤 가드:타워 디펜스 TD (Kingdom G…••",
+        "name": "킹덤 가드:타워 디펜스 TD (Kingdom G…",
         "id": "one:킹덤가드타워디펜스tdkingdomg",
         "developer": "tap4fun",
         "url": "",
