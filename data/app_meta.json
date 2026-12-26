@@ -11804,7 +11804,7 @@
   "6784551416": {
     "released": "2026.11.23",
     "developer": "PLAYLINKS Corp.",
-    "country": null,
+    "country": "JP",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/1d/dd/691ddd66-dceb-a7aa-26ad-d81df8414e95/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -11940,7 +11940,7 @@
   "6758293735": {
     "released": "2026.07.08",
     "developer": "SUPERBOX. Inc",
-    "country": null,
+    "country": "KR",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/b1/be/74b1bed7-f736-8d45-b8c0-bbaaecae45f6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -11962,7 +11962,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/22/SE202012211856089560054409/0001008575/ko/img/original/0001008575_20261022184440.png",
     "released": "2026.12.10",
     "developer": "NEOJOY",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "심쿵 ! 고양이 소녀"
   },
@@ -12201,14 +12201,14 @@
   "6840861932": {
     "released": "2026.12.08",
     "developer": "POPZLE Inc.",
-    "country": null,
+    "country": "KR",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/e8/b9/eae8b9b9-7a46-74f6-a978-38175bb3ac88/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
   "6823053979": {
     "released": "2026.11.08",
     "developer": "Mobigames INC.",
-    "country": null,
+    "country": "KR",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/e1/d0/32e1d060-40ff-8ff6-7792-2010dac007d8/AppBranding-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -12776,7 +12776,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202510/15/SE202508120559279500067035/0001002112/ko/img/original/0001002112_20251015060331.png",
     "released": "2025.10.15",
     "developer": "Superclay Inc",
-    "country": null,
+    "country": "US",
     "source": "kr-onestore",
     "title": "블랙 쉐도우 키우기"
   },
@@ -13225,5 +13225,15 @@
     "country": "CN",
     "source": "kr-onestore",
     "title": "Once Human"
+  },
+  "one:infinitfbordfrs인피니트보더스": {
+    "icon": "https://play-lh.googleusercontent.com/MNMJrNDRXc-vuXWPM1acTYG68JCz8XDyvsVURornGdxwL60QmkrqzmxcB8KATHJo-iwabSg335fOzJR2aC5S=w48",
+    "developer": "NetEase Games",
+    "country": "CN",
+    "released": "2016.05.31",
+    "url": "https://play.google.com/store/apps/details?id=com.entermate.stzb&hl=ko&gl=kr",
+    "appId": "com.entermate.stzb",
+    "source": "kr-google-match",
+    "title": "Infinite Borders-인피니트 보더스"
   }
 }
