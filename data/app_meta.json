@@ -48,6 +48,13 @@
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/4a/4f/104a4fc2-250c-15a1-23a4-4366a2ce4449/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
+  "646315802": {
+    "released": "2013.06.10",
+    "developer": "Netmarble Corporation",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/6f/97/dd6f9781-10e0-da7b-8a95-a32b154bdac2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
   "664575829": {
     "released": "2015.12.10",
     "developer": "Playrix",
@@ -165,6 +172,13 @@
     "developer": "SUD Inc.",
     "country": "KR",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/93/53/87/935387a0-e5d0-db61-d55a-f953d4273073/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "1027688889": {
+    "released": "2015.08.19",
+    "developer": "Kooapps",
+    "country": "TR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/c3/f1/16c3f186-7ffd-ec2c-5579-407695d098be/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
   "1036661603": {
@@ -447,6 +461,13 @@
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/fc/7a/e6fc7ad0-5793-fd3f-69ff-fe50c97cb7d6/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
     "source": "apple"
   },
+  "1453720435": {
+    "released": "2019.02.26",
+    "developer": "DongUk Kim",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/47/e6/5447e65a-32b7-f5dd-0123-1e8b72b5a5a4/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
   "1453989822": {
     "released": "2019.05.17",
     "developer": "Voodoo",
@@ -492,7 +513,7 @@
   "1465731199": {
     "released": "2019.05.31",
     "developer": "Moreno Maio",
-    "country": null,
+    "country": "IT",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/21/73/b42173ba-ff97-524d-e384-db5e0c53052d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -2571,7 +2592,7 @@
   "6448104157": {
     "released": "2023.08.08",
     "developer": "Moreno Maio",
-    "country": null,
+    "country": "IT",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/31/b8/c431b886-ec97-a961-b096-d14420542794/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -13175,5 +13196,34 @@
     "appId": "com.NHNEnt.NDuelgo",
     "source": "kr-google-match",
     "title": "한게임 신맞고 : 대한민국 원조 고스톱"
+  },
+  "com.gx.snake.snack": {
+    "released": "2026.12.01",
+    "developer": "CozyTap Studio",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphanu0pDVLTwmsRkh0i0JLDI-RRrrbI1u49w0fJb--tpz0LGqXKT-4ZqoTzMyB2Rh8KKu4E0S56rPoXtSrZ_YD0bYwle8bU=w48",
+    "source": "google"
+  },
+  "6808048592": {
+    "released": "2026.11.26",
+    "developer": "ONIGIRI GAMES",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/7d/f4/c17df4da-c6d1-b213-4e03-3045fc85ece6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6850826004": {
+    "released": "2026.12.24",
+    "developer": "Sunbird Creative Labs LLC",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/55/00/ac5500f2-e724-adfb-0143-f319624a933e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:oncehuman": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202502/28/SE202008121128380290052561/0000780754/ko/img/original/0000780754_DP000101_20250228205810.png",
+    "released": "2025.04.23",
+    "developer": "NetEase Games",
+    "country": "CN",
+    "source": "kr-onestore",
+    "title": "Once Human"
   }
 }
