@@ -13,6 +13,13 @@
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/ff/27/64ff277d-2576-c0c9-2aae-dfd792464411/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
+  "479516143": {
+    "released": "2011.11.17",
+    "developer": "Mojang",
+    "country": "SE",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/db/8d/d6db8ddf-4c14-6966-97c8-8bca2e3fcb18/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
   "529479190": {
     "released": "2012.08.02",
     "developer": "Supercell",
@@ -7514,7 +7521,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/29/IF1423641613020120202111831/0000761446/ko/img/original/0000761446_20261029140518.png",
     "released": "2022.03.14",
     "developer": "AwesomePiece Inc",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "좀비고등학교"
   },
@@ -12839,7 +12846,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/16/SE202612142330308200073025/0001015163/ko/img/original/0001015163_20261216144645262.png",
     "released": "2026.12.18",
     "developer": "Bomori",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "네크로마치"
   },
@@ -13066,7 +13073,7 @@
   "6789029829": {
     "released": "2026.12.23",
     "developer": "Rays Network Limited",
-    "country": null,
+    "country": "HK",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/72/fd/fd72fdf1-4f2e-2ed4-ff20-2a0a8289d9a7/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -13097,7 +13104,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/02/SE202606231114485390069398/0001011549/ko/img/original/0001011549_20261202213740.png",
     "released": "2026.12.23",
     "developer": "RAYS NETWORK TECHNOLOGY LIMITED",
-    "country": null,
+    "country": "HK",
     "source": "kr-onestore",
     "title": "천마:복수자들"
   },
@@ -13113,7 +13120,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202612/15/SE202411251936304950065501/0001011664/ko/img/original/0001011664_20261215204115.jpg",
     "released": "2026.12.23",
     "developer": "YQGAMES",
-    "country": null,
+    "country": "CN",
     "source": "kr-onestore",
     "title": "냐옹한 해적들"
   },
@@ -13153,7 +13160,7 @@
   "com.xykr.az": {
     "released": "2026.12.09",
     "developer": "Rays Network Limited",
-    "country": null,
+    "country": "HK",
     "icon": "https://play-lh.googleusercontent.com/tdQnhzfI-J24Awg1V4tRG-5H6h-TdhSm303pGMcCzXBVrBzrkRl9_AU36IV_bcGyKA_qHXIiTPIH9Iy3ghpXmhQ=w48",
     "source": "google"
   },
@@ -13214,7 +13221,7 @@
   "6850826004": {
     "released": "2026.12.24",
     "developer": "Sunbird Creative Labs LLC",
-    "country": null,
+    "country": "US",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/55/00/ac5500f2-e724-adfb-0143-f319624a933e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -13235,5 +13242,48 @@
     "appId": "com.entermate.stzb",
     "source": "kr-google-match",
     "title": "Infinite Borders-인피니트 보더스"
+  },
+  "com.trickylab2.mindflip.puzzle": {
+    "released": "2026.12.07",
+    "developer": "Amobear Game Global",
+    "country": "HK",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYqwcCI8rxSzlPWkIXVNsFaU_ovutKHAt9iqDaemtO16P8_AO-qbtgKpYo6A0WmN-98heQxH-KY12zInx35cJLgmflvn0I=w48",
+    "source": "google"
+  },
+  "com.nebula.blockbloom": {
+    "released": "2026.06.30",
+    "developer": "Nebula  Studio",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/oIgMl1g8JA-w6N_2e9nGB6tKD6nrBLUmfWY3u-C9-zvXsJ-DxAfqQxdJ8efKqDgSeyUJIBflG2fyeaix28q2Ebs=w48",
+    "source": "google"
+  },
+  "puzzle.grill.party": {
+    "released": "2026.12.15",
+    "developer": "Brave Labs",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZa-wpFbd5aMkS7ti49Vi6lxqz5HpHh8AeUcAXrFbuaVypYeTMMIeEv14iQ_UmVaeK-DOcGrIXYk53s383kiv3F-AXqyyo=w48",
+    "source": "google"
+  },
+  "com.games.mergebubbles": {
+    "released": "2026.11.16",
+    "developer": "Cheer Games",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/woljjb93G27V0Q6m2axoeTauOg8PimFJgXIiheNgoIxVXczW0AEDweJebvW76Dq2VdiyioG9jrjSfge4I3LaXQ=w48",
+    "source": "google"
+  },
+  "6810886970": {
+    "released": "2026.09.16",
+    "developer": "Heseri Games Inc",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/c7/e8/80c7e858-cdc4-107f-281f-ea0e57a64e3c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:킹덤가드타워디펜스tdkingdon키": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202309/05/SE201602140238062270008713/0000768233/ko/img/original/0000768233_DP000101_20230905232221.png",
+    "released": "2023.04.05",
+    "developer": "tap4fun",
+    "country": "SG",
+    "source": "kr-onestore",
+    "title": "킹덤 가드:타워 디펜스 TD (Kingdon 키"
   }
 }

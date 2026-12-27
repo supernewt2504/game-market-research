@@ -44,13 +44,13 @@
     }
   },
   "553834731": {
-    "researchedAt": "2026-12-21T00:32:06.761Z",
+    "researchedAt": "2026-12-27T00:31:28.467Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "기타",
-      "short": "주간 업데이트 반영 추정, 구체적 원인 미확인(7계단 상승)",
-      "summary": "최신 한국어 기사를 찾지 못했고, 찾은 기사들은 2017년 이전이나 2024년 자료로 이번 App Store 매출 7계단 상승과 직접 관련이 없어 근거로 쓰지 않았다. 스토어 업데이트 내역에는 게임이 매주 새로운 업데이트를 받는다는 문구만 있고 구체적인 이벤트나 콘텐츠 정보는 없다. 따라서 상승 원인은 정기 업데이트 누적 효과 등으로 추정할 수 있을 뿐 확인되지 않았으며, 매출 이벤트나 콜라보 여부도 확인되지 않았다.",
+      "category": "컨텐츠 업데이트",
+      "short": "주간 업데이트·신규 레벨 추가 추정, 기사 미확인",
+      "summary": "최신 한국어 기사에서 2026년 12월 기준 캔디크러쉬사가의 10계단 상승 원인을 확인하지 못했다. 검색된 기사는 2010년대 중반 이전과 2022년 자료뿐이라 현재 순위 변동과 직접 연결되지 않는다. 스토어 업데이트 내역에 매주 새 업데이트와 새로운 기능·레벨 추가가 안내되어 있어, 이를 근거로 컨텐츠 업데이트가 상승 요인일 가능성이 있다고 추정한다. 다만 구체적인 이벤트나 매출 요인은 확인되지 않았다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYM7ZpOPMuRh3sUy4ARKtIJCMYNqK5Y6Ncc4uzKgzgqf1F_V97lgpReNm2KwSry0xfNc6_WQG6-9T8zNSu6biXAWdT44C8F=w128",
       "screenshots": [
@@ -88,14 +88,25 @@
     }
   },
   "638689075": {
-    "researchedAt": "2026-12-26T02:27:45.790Z",
+    "researchedAt": "2026-12-27T00:31:21.192Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "기타",
-      "short": "상승 원인 기사 미확인, 스토어 업데이트 내역 필요",
-      "summary": "검색된 한국어 기사 중 꿈의 마을(Township)의 App Store 매출 순위 상승을 직접 설명하는 자료는 없었습니다. 게임포커스 기사에는 꿈의 마을이 순위표에 언급되지만 상승 원인은 다루지 않았습니다. 모바일인덱스 실시간 순위(2026-12-25 기준)에서는 App Store 매출 50위로 나와 입력된 44위와 차이가 있어 확인이 필요합니다. 제공된 recentChanges가 없어 업데이트나 이벤트 근거를 확인하지 못했으므로, 원인은 확정하지 않습니다.",
-      "articles": []
+      "category": "컨텐츠 업데이트",
+      "short": "시즌 패스·신규 어드벤처 등 업데이트 효과로 추정(근거 기사 없음)",
+      "summary": "검색에서는 꿈의 마을의 22계단 상승 원인을 직접 설명한 한국어 기사를 찾지 못했고, 나온 자료는 순위표 위주였습니다. 따라서 스토어 업데이트 내역을 근거로 판단하면, 시네마 컬렉션과 시즌 어드벤처(매직 패스·시네마 패스), 에베레스트·외딴섬 신규 어드벤처, 스코틀랜드 레가타 등 여러 콘텐츠가 한꺼번에 추가된 점이 매출 상승과 맞닿아 있을 가능성이 있습니다. 다만 이는 추정이며, 상승 폭과 업데이트 시점의 정확한 인과관계는 확인되지 않았습니다.",
+      "articles": [],
+      "icon": "https://play-lh.googleusercontent.com/R57nBnvKx2fcs-Ct1wKW2j85S4f8h2dPsn2L9jO4G0pxZIHRozdwPRZ_tAvT6Kh-P8I7A6CDJFu8cYuvBzccvIU=w128",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/BGhGK1nmLzW-MbLgWMleTP0163b-uW4TsgyZKaI3WSH9IYhSqK7wdGwE4flo33Cq_bnykwIvd6PkuwlMHjH-=w400",
+        "https://play-lh.googleusercontent.com/WHhdGo32kpK51pu_afNQsSX1DgluAK8NxTyZQV8vgnJxYfktFGjKWVFsvOe2wXXXNk7WzaHxjw3A812jgkzzvQ=w400",
+        "https://play-lh.googleusercontent.com/izA_ktpjlK0BRUFQw0U8nCdKsjF2I0Ih-_5B4ctc7D4QCpuvvX-BkHHsywo4aX70TvTSHyalcP0lrwR2Od6WiQE=w400",
+        "https://play-lh.googleusercontent.com/E1RurfjUfSlstO0uRmVRiPDI_rdTeDs1oairKovGznoljEGqtHB_1potdTaLQVa9AqO9vFNeZuXqKz6_nT_ZqRU=w400"
+      ],
+      "video": "https://www.youtube.com/embed/YDl1rDgFhP8?vq=large&rel=0&autohide=1&showinfo=0",
+      "videoImage": "https://play-lh.googleusercontent.com/qhA5Hm8hYwTcQx0Rk6cmbpwUUsku51_tSzWfhCKIpUr-X2IXPSpIgrse-DfUaUgvbJB5i1Xz8TjnGxCT4NH8Sw=w480",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.playrix.township&hl=ko&gl=kr",
+      "recentChanges": "신규 카드 컬렉션<br>* 시네마 컬렉션을 완성하고 특별한 배지를 받으세요!<br><br>시즌 어드벤처:<br>* 매직 패스와 시네마 패스로 마을을 업그레이드하고 꾸밀 자원을 획득하세요!<br><br>흥미진진한 신규 어드벤처:<br>* 에베레스트산에서 레이첼, 잭과 함께 리처드를 구조하세요!<br>* 로비 가족과 함께 외딴섬으로 여행을 떠나세요!<br><br>그 외에도:<br>* 스코틀랜드 레가타와 축제 레가타에 참여하세요!<br>* 신규 매치3 요소: 종이접기<br>* 신규 마을 건물: 수처리 시설!"
     }
   },
   "848091833": {
@@ -920,14 +931,19 @@
     }
   },
   "1480616748": {
-    "researchedAt": "2026-12-25T02:26:39.223Z",
+    "researchedAt": "2026-12-27T00:31:44.332Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "이번 세트 첫 주요 밸런스 패치로 메타 조정, 26위 상승",
-      "summary": "검색된 최신 한국어 기사에서는 이번 상승 원인을 확인하지 못했고, 찾은 기사들은 모두 과거 세트 출시나 이벤트에 관한 것이라 이번 순위 변동과 직접 연결되지 않았습니다. 따라서 스토어 업데이트 내역을 근거로 판단하면, 이번 세트의 첫 번째 주요 밸런스 패치가 다양한 밴드·아티스트·사운드에 맞춘 메타 조정을 통해 상위 4위 도전을 유도하는 콘텐츠 업데이트가 순위 상승의 원인으로 보입니다. 다만 기사로 검증되지 않은 추정이므로 verified는 false입니다.",
-      "articles": [],
+      "short": "신규 세트 첫 주요 밸런스 패치로 상위권 진입 추정(기사 미확인)",
+      "summary": "스토어 업데이트 내역에 따르면 이번 세트의 첫 번째 주요 밸런스 패치로 다양한 밴드, 아티스트, 사운드에 맞춘 메타 조정이 이뤄졌고, 이것이 App Store 매출 순위 7계단 상승의 배경으로 보인다. 다만 이번 상승(현재 19위)을 직접 다룬 최신 기사는 찾지 못했다. 2026년 4월 기사는 세트 17 출시 이후 매출 차트 상승을 보도했고, 모바일인덱스 2026년 5월 자료는 e스포츠 시즌 효과를 언급했지만 이번 12월 변동의 직접 원인은 확인되지 않았다. 따라서 이 판단은 스토어 업데이트 내역에 근거한 추정이다.",
+      "articles": [
+        {
+          "title": "'몬길'과 '전략적 팀 전투' 상승세, 4월 넷째 주 모바일 매출 차트 - 게임뷰",
+          "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=57332"
+        }
+      ],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphasm_390golcDm_VbBA02oJtUIyhwN3iHulxqEwIrcWa8w1dMEyhH9UAMuBtRf7VK3r4bSH6ZFG5PtlrMBGK0Q25WzRiV7n=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZOJuV1nHFl6wUrKvxRCnuxAJVB3-GWMcGkwZA0RNnGXzpCa0Cv0Ma1j4CSm-KXyDy6c8kfM0r7Mx_ouqPgHZnZDOO4W_w=w400",
@@ -942,14 +958,25 @@
     }
   },
   "1480616990": {
-    "researchedAt": "2026-12-26T02:27:27.958Z",
+    "researchedAt": "2026-12-27T00:31:59.036Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "기타",
-      "short": "최신 상승 원인 기사 미확인, 업데이트 내역 미제공",
-      "summary": "검색으로 찾은 한국어 기사는 2021~2023년 와일드 리프트의 누적 매출, 중국 출시, 2주년 업데이트 관련 보도뿐이었고, 2026년 12월 기준 11계단 상승의 직접 원인을 설명하는 기사는 찾지 못했다. 제공된 recentChanges(스토어 업데이트 내역)도 입력에 없어 근거로 삼을 수 없었다. 따라서 이번 상승 원인은 확인되지 않았으며, 최근 업데이트·이벤트·콜라보 내역을 확보한 뒤 재조사가 필요하다.",
-      "articles": []
+      "category": "컨텐츠 업데이트",
+      "short": "7.3 패치(신규 챔피언·3대3 모드) 효과로 추정",
+      "summary": "검색으로 찾은 한국어 기사들은 2020년 출시 직후 역주행, 누적 매출 돌파 등 과거 성과를 다룰 뿐 이번 순위 변동을 설명하지 않아 근거로 쓰지 않았습니다. 스토어 업데이트 내역에 따르면 9월부터 적용된 7.3 패치가 신규 챔피언 3종, 신규 3대3 모드, 신규 증강과 스킨을 추가했으며, 이 콘텐츠 업데이트가 신규 유입과 결제를 늘린 것으로 보입니다. 다만 매출 순위의 정확한 상승 시점과 기여도는 확인되지 않아 추정으로만 판단합니다.",
+      "articles": [],
+      "icon": "https://play-lh.googleusercontent.com/7-kbcpgrCOE1mleJ9g0d61sJeoqKcQRIj4iFvJ8DjPlRIfocOWfOQsXzKWw2I5oHySVdbjR2fvzfCCz1FYQ-RQ=w128",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/w1W7oCTrSlR8RwsLtggFKyRTAcozXPSEb8Y85bIrrtSED8RYnQ8yhx4TNJtqOVKEkEVK_tV9uujBU4bISZoGBg=w400",
+        "https://play-lh.googleusercontent.com/S1RinXUQmF9yBRnIBGixp3hB4ArmPYyUXhkKG1qQ6viBlsCjMbTYx7VQg_L-YrnO_2qweIMvVcYR0wZhmBxmXw=w400",
+        "https://play-lh.googleusercontent.com/tU8J7_Gr2BXk5ytwAbqHv3yN2QJPmENc-uZWQFq7bgDvFX-xvuKPY-UZNYQMzQndY9_O-ASgyLebfhCFWXd3APM=w400",
+        "https://play-lh.googleusercontent.com/g0tJbgpcloLsDWpPAQSHPVabPpC8yMBa0sS4GEONNo-PEgtbX3-JGuOuwRKLNSwBIS4RWi3iMvrKjnXvgrMwf9o=w400"
+      ],
+      "video": "https://www.youtube.com/embed/tiJzaNEv5Y0?vq=large&rel=0&autohide=1&showinfo=0",
+      "videoImage": "https://play-lh.googleusercontent.com/5qTpeuvBboLTf-jyUWpddOza6LahuC89LhsMpO_RlO7ZLDfnDqsSzdj-g4WvBgGuTTbPhOdJRUmkwnB3c8FnvZ4=w480",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.riotgames.league.wildrift&hl=ko&gl=kr",
+      "recentChanges": "스포트라이트가 켜졌습니다. 7.3 패치, 무대의 중심에서 신나게 놀아 보세요! (9월부터)\r<br>\r<br>• 신규 챔피언: 흐웨이, 사일러스, 렉사이와 함께 무대를 장악해 보세요! \r<br>• 스매쉬: 와일드 리프트 커뮤니티 최고의 크리에이터들이 한자리에 모입니다.\r<br>• 신규 모드: 친구들과 함께 새로운 3대3대3대3 모드에서 난투를 벌이세요! \r<br>• 음악과 함께: 특별한 스킨, 무무무작위 총력전의 신규 증강과 함께 볼륨을 한껏 높일 때입니다. \r<br>\r<br>패치 노트 전문은 https://wildrift.leagueoflegends.com에서 확인할 수 있습니다.\r<br>\r<br>"
     }
   },
   "1482155847": {
@@ -974,13 +1001,13 @@
     }
   },
   "1507872328": {
-    "researchedAt": "2026-12-24T02:26:44.140Z",
+    "researchedAt": "2026-12-27T00:31:33.916Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "기사 미확인, 최근 업데이트는 버그 수정만 있음",
-      "summary": "순위 상승 원인을 설명하는 최신 한국어 기사는 찾지 못했다. 스토어 최근 업데이트 내역은 기타 버그 수정과 UI/UX 최적화뿐이라 신규 콘텐츠나 이벤트 근거가 없다. 검색된 2026년 4월 제6회 홀덤 마스터스 관련 기사는 이벤트 수 확대를 다루지만 이번 8계단 상승과의 직접적 연관은 확인되지 않아 원인은 미확정이다.",
+      "short": "원인 기사 미확인, 최근 업데이트는 버그 수정·UI 최적화뿐이라 원인 불명",
+      "summary": "검색으로 찾은 자료는 카지노 매출 1위 유지와 앱스토어 순위 변동을 보여주는 차트 집계이며, 상승 원인을 설명하는 한국어 기사는 확인되지 않았다. 제공된 스토어 최근 업데이트 내역은 기타 버그 수정과 UI/UX 최적화뿐이라 이벤트나 신규 콘텐츠로 상승을 설명할 근거가 없다. 따라서 10계단 상승의 직접 원인은 확정할 수 없으며, 프로모션·매출 이벤트 여부는 운영사 공지 확인이 필요하다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/QQVS3cmt_fMF91ecz8fHExUP_VJUty-9dCmA7sOZQR3086-4nD-2ANOA2cOkFeiHt5eFW55CZJGpiaO_BahNZA=w128",
       "screenshots": [
@@ -4389,13 +4416,13 @@
     }
   },
   "6443755785": {
-    "researchedAt": "2026-12-19T00:32:11.216Z",
+    "researchedAt": "2026-12-27T00:31:53.741Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "주간 신규 장소·이벤트 추가로 매출 순위 상승 추정(6계단)",
-      "summary": "검색에서 이번 6계단 상승을 직접 다룬 최신 한국어 기사는 찾지 못했습니다. 스토어 업데이트 내역에는 매주 새로운 콘텐츠가 추가된다는 내용과 새 장소 해제 및 이번 주 이벤트 도전 과제가 명시되어 있습니다. 따라서 주간 콘텐츠 업데이트와 이벤트가 신규 유입과 결제를 자극했을 것으로 추정되지만, 근거는 스토어 공지에 한정되며 검증되지 않았습니다.",
+      "short": "주간 신규 장소·이벤트 추가로 매출 순위 상승 추정",
+      "summary": "이번 상승의 직접 원인을 다룬 최신 한국어 기사는 찾지 못했습니다. 스토어 업데이트 내역에는 매주 새 콘텐츠를 추가한다는 점, 새로운 지역을 열고 로웬과 함께 이야기를 탐색하게 한 점, 주간 이벤트로 도전 콘텐츠를 늘린 점이 나와 있습니다. 따라서 주간 콘텐츠 업데이트가 매출 상승의 원인일 가능성이 있으나, 이는 업데이트 내역에 근거한 추정이며 확인된 사실은 아닙니다. 참고로 기사로 확인되는 것은 2025년 이전의 장기 성장 흐름뿐입니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/8nrl-23VkfKxd9HoGpSBaxz0oK3c6hpsFGPwMIyOP94CIndFH8teUUi8ULDr0UHqtVRBJOpHDTdMHvEVE7XjbA=w128",
       "screenshots": [
@@ -4512,13 +4539,13 @@
     }
   },
   "6752886832": {
-    "researchedAt": "2026-11-09T14:47:29.941Z",
+    "researchedAt": "2026-12-27T00:31:37.872Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "지도 확장·신규 이벤트 업데이트 반영, 기사 미확인",
-      "summary": "검색으로는 호텔 레거시의 순위 상승을 다룬 최신 한국어 기사를 찾지 못했다. 스토어 업데이트 내역에는 더 많은 호텔 구역을 추가한 지도 업데이트, 신규 이벤트, 다수의 문제를 수정한 경험 개선이 포함되어 있다. 따라서 최근 콘텐츠 업데이트와 이벤트가 매출 순위 상승의 원인일 가능성이 있으나, 이는 스토어 기록에 근거한 추정이며 매출 증가 원인으로 확정된 것은 아니다.",
+      "short": "지도 확장과 신규 이벤트 추가로 매출 순위 9계단 상승 추정",
+      "summary": "검색에서 호텔 레거시 게임의 순위 상승을 다룬 한국어 기사는 찾지 못했고, 검색 결과는 실제 호텔 업계 순위 기사뿐이었습니다. 따라서 스토어 업데이트 내역을 근거로 판단하면, 새로운 호텔 구역이 추가된 지도 업데이트와 신규 이벤트가 주요 원인으로 보입니다. 경험 개선 패치도 함께 적용되었으나, 매출 순위 상승과의 직접적 인과관계는 확인되지 않았습니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/1KL6I-K6mxHUTmHHyowWioY0xjdHeG1yskUjMNuabw_t9bS0Kc7jO01lSd8wOYui2pXWht-0aW1KI2OnkSTEFw=w128",
       "screenshots": [
@@ -6325,13 +6352,13 @@
     }
   },
   "com.wlxq.kr.gp": {
-    "researchedAt": "2026-12-26T00:32:05.110Z",
+    "researchedAt": "2026-12-27T00:31:49.196Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "구글 매출 7계단 상승, 명확한 원인 기사 미확인 (1.1.2 UX 최적화)",
-      "summary": "이 용병단 머지: 디펜스의 순위 상승을 직접 설명하는 최신 한국어 기사는 검색되지 않았다. 제공된 스토어 업데이트 내역에는 2026년 12월 10일 배포된 1.1.2 버전의 '사용자 경험 최적화' 업데이트만 확인되며, 이는 매출 급등을 설명할 만한 신규 콘텐츠나 이벤트 정보가 아니다. 따라서 이번 7계단 상승의 원인은 확정하기 어렵고, 출시 초기의 노출 확대나 스토어 내 순위 변동 등이 영향을 준 것으로 추정할 수 있을 뿐이며 근거가 부족하다. 스토어 기록상 출시일도 플랫폼마다 다르게 표기되어(Google Play는 2026년 11월 24일 첫 확인, App Store는 12월 11일 출시) 추가 확인이 필요하다.",
+      "short": "최신 한국어 기사 없음, 사용자 경험 최적화 업데이트 기준 추정",
+      "summary": "한국어 뉴스 기사는 찾지 못했고, 확인된 자료는 스토어 집계 사이트의 앱 정보뿐이었습니다. 스토어 업데이트 내역에는 1.1.2 버전(12월 10일)의 '사용자 경험 최적화'만 기록되어 있어 이를 순위 변동의 근거로 볼 수 있으나, 구체적인 콘텐츠나 이벤트 정보는 확인되지 않습니다. 따라서 5계단 상승의 직접 원인은 검증되지 않았으며, 기타로 분류한 추정입니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYUgBpPOqmmzs4ouJfAjfo7iFdv_iA57SO5oydX1378X1YAVREppjVI84w-l1dI34XBpBSqj_GWTGw_lBZjZNjbC3Ryzw5A=w128",
       "screenshots": [
