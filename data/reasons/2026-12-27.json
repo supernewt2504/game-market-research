@@ -2,8 +2,8 @@
   "553834731": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "주간 업데이트·신규 레벨 추가 추정, 기사 미확인",
-    "summary": "최신 한국어 기사에서 2026년 12월 기준 캔디크러쉬사가의 10계단 상승 원인을 확인하지 못했다. 검색된 기사는 2010년대 중반 이전과 2022년 자료뿐이라 현재 순위 변동과 직접 연결되지 않는다. 스토어 업데이트 내역에 매주 새 업데이트와 새로운 기능·레벨 추가가 안내되어 있어, 이를 근거로 컨텐츠 업데이트가 상승 요인일 가능성이 있다고 추정한다. 다만 구체적인 이벤트나 매출 요인은 확인되지 않았다.",
+    "short": "주간 콘텐츠 업데이트 추정, 최신 기사 미확인",
+    "summary": "최근 기사 검색에서는 이번 10계단 상승을 직접 설명하는 최신 기사를 찾지 못했다. 검색된 기사들은 2013~2022년 자료여서 현재 순위 변동의 근거로 쓸 수 없다. 스토어 업데이트 내역에 나온 매주 업데이트와 새 기능·레벨 추가 문구를 근거로 콘텐츠 업데이트가 상승 요인일 가능성이 있다고 추정하지만, 확정된 원인은 아니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYM7ZpOPMuRh3sUy4ARKtIJCMYNqK5Y6Ncc4uzKgzgqf1F_V97lgpReNm2KwSry0xfNc6_WQG6-9T8zNSu6biXAWdT44C8F=w128",
     "screenshots": [
@@ -20,8 +20,8 @@
   "638689075": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "시즌 패스·신규 어드벤처 등 업데이트 효과로 추정(근거 기사 없음)",
-    "summary": "검색에서는 꿈의 마을의 22계단 상승 원인을 직접 설명한 한국어 기사를 찾지 못했고, 나온 자료는 순위표 위주였습니다. 따라서 스토어 업데이트 내역을 근거로 판단하면, 시네마 컬렉션과 시즌 어드벤처(매직 패스·시네마 패스), 에베레스트·외딴섬 신규 어드벤처, 스코틀랜드 레가타 등 여러 콘텐츠가 한꺼번에 추가된 점이 매출 상승과 맞닿아 있을 가능성이 있습니다. 다만 이는 추정이며, 상승 폭과 업데이트 시점의 정확한 인과관계는 확인되지 않았습니다.",
+    "short": "시네마 카드 컬렉션·신규 어드벤처 등 대규모 업데이트로 매출 상승 추정",
+    "summary": "검색으로는 순위 상승 원인을 직접 다룬 최신 한국어 기사를 찾지 못했다. 스토어 업데이트 내역에는 신규 카드 컬렉션, 시즌 패스 기반 자원 획득, 에베레스트산과 외딴섬 등 신규 어드벤처, 레가타, 신규 매치3 요소와 수처리 시설 건물이 포함되어 있다. 이러한 콘텐츠 추가가 22계단 상승의 원인일 가능성이 있으나, 매출 데이터와의 직접적 연결은 확인되지 않은 추측이다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/R57nBnvKx2fcs-Ct1wKW2j85S4f8h2dPsn2L9jO4G0pxZIHRozdwPRZ_tAvT6Kh-P8I7A6CDJFu8cYuvBzccvIU=w128",
     "screenshots": [
@@ -35,59 +35,12 @@
     "storeUrl": "https://play.google.com/store/apps/details?id=com.playrix.township&hl=ko&gl=kr",
     "recentChanges": "신규 카드 컬렉션<br>* 시네마 컬렉션을 완성하고 특별한 배지를 받으세요!<br><br>시즌 어드벤처:<br>* 매직 패스와 시네마 패스로 마을을 업그레이드하고 꾸밀 자원을 획득하세요!<br><br>흥미진진한 신규 어드벤처:<br>* 에베레스트산에서 레이첼, 잭과 함께 리처드를 구조하세요!<br>* 로비 가족과 함께 외딴섬으로 여행을 떠나세요!<br><br>그 외에도:<br>* 스코틀랜드 레가타와 축제 레가타에 참여하세요!<br>* 신규 매치3 요소: 종이접기<br>* 신규 마을 건물: 수처리 시설!"
   },
-  "1128255542": {
-    "verified": true,
-    "category": "컨텐츠 업데이트",
-    "short": "12/2 UNBREAKABLE 업데이트, 기사·마법사 리부트로 매출 반등",
-    "summary": "엔씨는 12월 2일 대규모 업데이트 'UNBREAKABLE'을 적용해 기사와 마법사 클래스를 리부트하고, 연금술 통합 개편, 신규 성장 시스템 '연성', 숙련도 확장을 함께 도입했다. 업데이트 직후 구글 매출 1위 복귀가 보도됐고, 12월 16일 마스터 던전 '에오딘의 알현실' 오픈과 TJ 쿠폰 판매가 이어진다. 다만 제공된 순위 정보는 App Store 44위이고 보도는 주로 구글플레이 1위 복귀를 다루므로, 앱스토어 순위 상승폭과의 정확한 대응은 추가 확인이 필요하다.",
-    "articles": [
-      {
-        "title": "엔씨 리니지M, 182일 만에 매출 1위 귀환... 비결은?",
-        "url": "https://www.gameple.co.kr/news/articleView.html?idxno=217145"
-      },
-      {
-        "title": "엔씨 The Return of the King",
-        "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=113671"
-      },
-      {
-        "title": "[월요게임순위] 리니지M, 국내 구글 매출 1위 복귀",
-        "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321703"
-      },
-      {
-        "title": "[주간 모바일 순위] 리니지M-젠레스 존 제로, 업데이트와 함께 매출 상승",
-        "url": "https://www.betanews.net/article/view/beta202612070005"
-      },
-      {
-        "title": "‘리니지M’ 신규 업데이트 ‘UNBREAKABLE’ 실시",
-        "url": "https://www.ilovepcbang.com/news/articleView.html?idxno=203892"
-      },
-      {
-        "title": "리니지M, UNBREAKABLE 업데이트 통해 기사와 마법사 리부트",
-        "url": "https://www.betanews.net/article/view/beta202611260050"
-      }
-    ],
-    "icon": "https://play-lh.googleusercontent.com/MzMjZDpV2qLj34eMjWXBNSyOaSINWvqjWuzF7W0LiazKbWbqae230F0BwkATJl4eQd1a6S1Lp1SLeRn6tRUt=w128",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/pcsb/AEecphbr-Ihaol6hxezyAg5Ksy8JVzMo07r4OifpF5wpTagK6T66KuGCsG3F_9TGTFyyXRxXk3B6dBCcIIRMnMhklyufMvXNxk49=w400",
-      "https://play-lh.googleusercontent.com/y1SI3XFzYtd6_kex8xg-ir3JDGmY9TsG7eHeiZZPo8QbvOxtrqUTK9n6FTwvVHIvWXY-mMBOxBu5tcVCl5Dz=w400",
-      "https://play-lh.googleusercontent.com/cPoS-FUnPP4TrSXdTsY-LqT23ZiEY_GUGzhMaqIbJYNbGfQM_92S_QWQNiWwmLVlz_shS6Ro-igFac65Uhg_=w400",
-      "https://play-lh.googleusercontent.com/XZF4pNE5ouJO8dxDAK6hN8PY0qy-wP5m8fpFeAbIeWTllIyPdKamRyrQeu9VIqc91Pi48IYuPXFh_q75wg1lYAg=w400"
-    ],
-    "video": null,
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.ncsoft.lineagem&hl=ko&gl=kr",
-    "recentChanges": ""
-  },
   "1480616748": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "신규 세트 첫 주요 밸런스 패치로 상위권 진입 추정(기사 미확인)",
-    "summary": "스토어 업데이트 내역에 따르면 이번 세트의 첫 번째 주요 밸런스 패치로 다양한 밴드, 아티스트, 사운드에 맞춘 메타 조정이 이뤄졌고, 이것이 App Store 매출 순위 7계단 상승의 배경으로 보인다. 다만 이번 상승(현재 19위)을 직접 다룬 최신 기사는 찾지 못했다. 2026년 4월 기사는 세트 17 출시 이후 매출 차트 상승을 보도했고, 모바일인덱스 2026년 5월 자료는 e스포츠 시즌 효과를 언급했지만 이번 12월 변동의 직접 원인은 확인되지 않았다. 따라서 이 판단은 스토어 업데이트 내역에 근거한 추정이다.",
-    "articles": [
-      {
-        "title": "'몬길'과 '전략적 팀 전투' 상승세, 4월 넷째 주 모바일 매출 차트 - 게임뷰",
-        "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=57332"
-      }
-    ],
+    "short": "세트19 첫 주요 밸런스 패치 등 신규 콘텐츠 효과 추정",
+    "summary": "검색에서 App Store 매출 차트 8계단 상승을 직접 다룬 최신 한국어 기사는 찾지 못했다. 스토어 업데이트 내역에 따르면 이번 세트(세트 19)의 첫 번째 주요 밸런스 패치가 나왔고, 다양한 밴드·아티스트·사운드에 맞춘 춤과 리듬 콘셉트의 메타 조정이 이뤄졌다. 관련 기사에서는 세트 19 프리즘 투어가 12월 2일 출시된 뒤 국내 순위가 10~11위권을 유지하고 있다고 보도했으나, 이는 App Store 매출 18위·8계단 상승과 직접 일치하지 않아 상승 원인을 확정하기 어렵다. 따라서 신규 콘텐츠 출시와 패치에 따른 상승으로 추정하되 검증되지 않은 판단이다.",
+    "articles": [],
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphasm_390golcDm_VbBA02oJtUIyhwN3iHulxqEwIrcWa8w1dMEyhH9UAMuBtRf7VK3r4bSH6ZFG5PtlrMBGK0Q25WzRiV7n=w128",
     "screenshots": [
       "https://play-lh.googleusercontent.com/pcsb/AEecphZOJuV1nHFl6wUrKvxRCnuxAJVB3-GWMcGkwZA0RNnGXzpCa0Cv0Ma1j4CSm-KXyDy6c8kfM0r7Mx_ouqPgHZnZDOO4W_w=w400",
@@ -103,8 +56,8 @@
   "1480616990": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "7.3 패치(신규 챔피언·3대3 모드) 효과로 추정",
-    "summary": "검색으로 찾은 한국어 기사들은 2020년 출시 직후 역주행, 누적 매출 돌파 등 과거 성과를 다룰 뿐 이번 순위 변동을 설명하지 않아 근거로 쓰지 않았습니다. 스토어 업데이트 내역에 따르면 9월부터 적용된 7.3 패치가 신규 챔피언 3종, 신규 3대3 모드, 신규 증강과 스킨을 추가했으며, 이 콘텐츠 업데이트가 신규 유입과 결제를 늘린 것으로 보입니다. 다만 매출 순위의 정확한 상승 시점과 기여도는 확인되지 않아 추정으로만 판단합니다.",
+    "short": "7.3 패치(스포트라이트) 신규 챔피언·신규 모드 공개로 매출 상승",
+    "summary": "검색에서는 이번 순위 상승을 직접 다룬 최신 한국어 기사를 찾지 못했고, 확인된 기사는 2020~2023년 매출 보도뿐이었습니다. 스토어 업데이트 내역 기준으로는 9월부터 적용된 7.3 패치 '스포트라이트'가 주요 원인으로 보입니다. 신규 챔피언 흐웨이·사일러스·렉사이, 신규 3대3대3대3 모드, 커뮤니티 크리에이터 행사 '스매쉬', 신규 스킨과 무작위 총력전 증강 등이 포함되었습니다. 다만 이는 업데이트 내역에 근거한 추정이며 매출 상승과의 직접적 인과는 기사로 검증되지 않았습니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/7-kbcpgrCOE1mleJ9g0d61sJeoqKcQRIj4iFvJ8DjPlRIfocOWfOQsXzKWw2I5oHySVdbjR2fvzfCCz1FYQ-RQ=w128",
     "screenshots": [
@@ -121,8 +74,8 @@
   "1507872328": {
     "verified": false,
     "category": "기타",
-    "short": "원인 기사 미확인, 최근 업데이트는 버그 수정·UI 최적화뿐이라 원인 불명",
-    "summary": "검색으로 찾은 자료는 카지노 매출 1위 유지와 앱스토어 순위 변동을 보여주는 차트 집계이며, 상승 원인을 설명하는 한국어 기사는 확인되지 않았다. 제공된 스토어 최근 업데이트 내역은 기타 버그 수정과 UI/UX 최적화뿐이라 이벤트나 신규 콘텐츠로 상승을 설명할 근거가 없다. 따라서 10계단 상승의 직접 원인은 확정할 수 없으며, 프로모션·매출 이벤트 여부는 운영사 공지 확인이 필요하다.",
+    "short": "스토어 업데이트는 버그 수정뿐, 상승 원인 미확인",
+    "summary": "검색으로 찾은 기사 중 WPL의 10계단 상승 원인을 직접 다룬 최신 한국어 기사는 없었다. 스토어 최근 업데이트 내역은 버그 수정과 UI/UX 최적화뿐이라 순위 상승을 설명하는 신규 콘텐츠나 이벤트가 확인되지 않는다. 2026년 4월 토너먼트 상금 상향 공지가 있었으나 현재 상승 시점과 직접 연결되는 근거가 없어 원인은 추정하지 않았다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/QQVS3cmt_fMF91ecz8fHExUP_VJUty-9dCmA7sOZQR3086-4nD-2ANOA2cOkFeiHt5eFW55CZJGpiaO_BahNZA=w128",
     "screenshots": [
@@ -169,8 +122,8 @@
   "6752886832": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "지도 확장과 신규 이벤트 추가로 매출 순위 9계단 상승 추정",
-    "summary": "검색에서 호텔 레거시 게임의 순위 상승을 다룬 한국어 기사는 찾지 못했고, 검색 결과는 실제 호텔 업계 순위 기사뿐이었습니다. 따라서 스토어 업데이트 내역을 근거로 판단하면, 새로운 호텔 구역이 추가된 지도 업데이트와 신규 이벤트가 주요 원인으로 보입니다. 경험 개선 패치도 함께 적용되었으나, 매출 순위 상승과의 직접적 인과관계는 확인되지 않았습니다.",
+    "short": "지도 확장·신규 이벤트 업데이트 기반 추정(기사 미확인)",
+    "summary": "검색으로 찾은 한국어 기사는 모두 실제 호텔 업계 소식이어서 이 모바일 게임과 관련된 기사는 확인되지 않았습니다. 스토어 업데이트 내역에는 더 많은 호텔 구역이 추가된 지도 업데이트, 신규 이벤트, 다양한 문제 수정과 개선이 포함되어 있어 콘텐츠 추가가 9계단 상승의 원인일 가능성이 있습니다. 다만 이는 스토어 공지에 근거한 추정이며, 매출 변화의 직접적 원인으로 확인된 것은 아닙니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/1KL6I-K6mxHUTmHHyowWioY0xjdHeG1yskUjMNuabw_t9bS0Kc7jO01lSd8wOYui2pXWht-0aW1KI2OnkSTEFw=w128",
     "screenshots": [
@@ -209,67 +162,11 @@
     "storeUrl": "https://play.google.com/store/apps/details?id=com.survivor.ace&hl=ko&gl=kr",
     "recentChanges": ""
   },
-  "com.garena.game.mho": {
-    "verified": true,
-    "category": "컨텐츠 업데이트",
-    "short": "시즌1 개막(12/25)과 연말 한정 사냥 이벤트 효과로 추정",
-    "summary": "가레나는 12월 25일 몬스터헌터 아웃랜더스 시즌 1을 시작했고, 신규 지역 '용암 호수', 신규 캐릭터 '유미아'와 '비트라나', 진오우거·테오 테스카토르 사냥 이벤트를 공개했습니다. 연말 한정 패키지는 12월 27일부터 시작됩니다. 다만 기사들은 업데이트 내용만 다루고 순위 상승을 직접 언급하지 않으므로, 57계단 상승은 시즌 1 개막과 연말 이벤트의 영향으로 추정하는 것이 타당합니다. 참고로 11월 27일 신규 캐릭터 추가 때도 일본 iOS 매출 1위를 기록하는 등 업데이트 직후 매출이 크게 늘었다는 보도가 있습니다.",
-    "articles": [
-      {
-        "title": "몬스터헌터 아웃랜더스, 25일 시즌 1 개막",
-        "url": "https://www.inven.co.kr/webzine/news/?news=324807"
-      },
-      {
-        "title": "토벌 선물 가득, 몬스터헌터 아웃랜더스 시즌1 25일 개막",
-        "url": "https://www.gamemeca.com/view.php?gid=1786054"
-      },
-      {
-        "title": "가레나, '몬스터헌터 아웃랜더스' 오는 25일 시즌 1 개막! ",
-        "url": "https://www.bodnara.co.kr/bbs/article.html?num=215903"
-      },
-      {
-        "title": "진오우거부터 테오 테스카토르까지…'몬스터헌터 아웃랜더스', 시즌 1 사냥 이벤트 전개",
-        "url": "https://news.nate.com/view/20261222n36979"
-      },
-      {
-        "title": "몬스터헌터 아웃랜더스, 시즌1 '작열의 하늘, 창광의 밤' 25일 개막",
-        "url": "https://www.ipnn.co.kr/news/articleView.html?idxno=418740"
-      }
-    ],
-    "icon": "https://play-lh.googleusercontent.com/ZPNpOwGr2MKvcICAPsduTVDJNOQRMUcrzr1X30WlKLV-GdIIbRTNQFiyemLkuLMx_t3Jfeovf8Qo38DglZY6=w128",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/pcsb/AEecphYG-FccCTnLD4d6THdxoFaMQHeS7cN6nqjRegKvuNBUmumTQDW6wPzf6JsFEyIYcEKrMevV4kpdhtNru5mC2c8R-c5fzQ=w400",
-      "https://play-lh.googleusercontent.com/9sxS4Ss_3s4HQ7_I4WkPWlcFFI3GNPYZxFdD6k3JRR2PcMgGpqfnk1d2wdI3l85dLYzePFJYPZrWw6FKiiP8wg=w400",
-      "https://play-lh.googleusercontent.com/8LkqtOiVFKXklMfaLbgB24y3UPipod0nw2C6MdzGcwjsSkSKYUsrqJl7dQvfavbIPYjvKO307MdBUT2b8l2M3A=w400",
-      "https://play-lh.googleusercontent.com/LPXrqRsvsFulyTXcOKqlrgjGicXPZHImkaJYD0T_h7Q3ixk3ikHEDfQ4JVirbcUN8iK-j35qjg0uuiqsPJ_JnA=w400"
-    ],
-    "video": "https://www.youtube.com/embed/qfRYHhVRdAc?vq=large&rel=0&autohide=1&showinfo=0",
-    "videoImage": "https://play-lh.googleusercontent.com/pcsb/AEecphaulZoFvnajCtST9XxyqemBfkjeZoH2_FX72X10CLPB4vWBoeOABfLbaok7BdnmWnvsWAIFBppDSzV4rnSq9xoOEyGIR6E=w480",
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.garena.game.mho&hl=ko&gl=kr",
-    "recentChanges": ""
-  },
-  "com.wlxq.kr.gp": {
-    "verified": false,
-    "category": "기타",
-    "short": "최신 한국어 기사 없음, 사용자 경험 최적화 업데이트 기준 추정",
-    "summary": "한국어 뉴스 기사는 찾지 못했고, 확인된 자료는 스토어 집계 사이트의 앱 정보뿐이었습니다. 스토어 업데이트 내역에는 1.1.2 버전(12월 10일)의 '사용자 경험 최적화'만 기록되어 있어 이를 순위 변동의 근거로 볼 수 있으나, 구체적인 콘텐츠나 이벤트 정보는 확인되지 않습니다. 따라서 5계단 상승의 직접 원인은 검증되지 않았으며, 기타로 분류한 추정입니다.",
-    "articles": [],
-    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYUgBpPOqmmzs4ouJfAjfo7iFdv_iA57SO5oydX1378X1YAVREppjVI84w-l1dI34XBpBSqj_GWTGw_lBZjZNjbC3Ryzw5A=w128",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/pcsb/AEecphY5gT6elOjHpQbONBl2ol7GXfwPE8Mr39LEbuYC0wWFevcyP3e64emF_Of3kHMWW8BHr1EMuEwsPAGNZDRkLoQDN2n9bcE=w400",
-      "https://play-lh.googleusercontent.com/WQApLSFs8oJVjS_T0V_aaHKdRMDPpAHkaBZbYJtU9UwNAq3Ibzmb43cbyODQUZgTU5J1RYl3l75Ooei6n3XU=w400",
-      "https://play-lh.googleusercontent.com/X2YL6pQVSSSXpK5uIOB3ubcoaHkp42s8k4suytYQhn39Brq2K0G_U6SBOhVZhPVlOPdJxjzhTRNaKk4Y8Jqa=w400",
-      "https://play-lh.googleusercontent.com/HO9gqZmBPplcEV_lUS9izzIaMEOfWOxSFXh0Bod1IewiqsLD_NaiA0WwHYjTCC9aOni2varyFXAF93IllnkJ8Q=w400"
-    ],
-    "video": null,
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.wlxq.kr.gp&hl=ko&gl=kr",
-    "recentChanges": "사용자 경험 최적화"
-  },
   "6443755785": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "주간 신규 장소·이벤트 추가로 매출 순위 상승 추정",
-    "summary": "이번 상승의 직접 원인을 다룬 최신 한국어 기사는 찾지 못했습니다. 스토어 업데이트 내역에는 매주 새 콘텐츠를 추가한다는 점, 새로운 지역을 열고 로웬과 함께 이야기를 탐색하게 한 점, 주간 이벤트로 도전 콘텐츠를 늘린 점이 나와 있습니다. 따라서 주간 콘텐츠 업데이트가 매출 상승의 원인일 가능성이 있으나, 이는 업데이트 내역에 근거한 추정이며 확인된 사실은 아닙니다. 참고로 기사로 확인되는 것은 2025년 이전의 장기 성장 흐름뿐입니다.",
+    "short": "주간 신규 장소·이벤트 추가로 콘텐츠 갱신(추정)",
+    "summary": "관련 한국어 기사를 찾지 못해 스토어 업데이트 내역을 근거로 판단했습니다. 최근 업데이트에서는 매주 새로운 장소와 이번 주 이벤트(새로운 도전)를 추가했고, 일부 버그 수정과 신규 기능도 함께 반영되었습니다. 이러한 주간 콘텐츠 갱신이 매출 순위 상승의 가능성 있는 원인으로 보이나, 매출 증가를 직접 확인한 자료는 없으므로 추정입니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/8nrl-23VkfKxd9HoGpSBaxz0oK3c6hpsFGPwMIyOP94CIndFH8teUUi8ULDr0UHqtVRBJOpHDTdMHvEVE7XjbA=w128",
     "screenshots": [

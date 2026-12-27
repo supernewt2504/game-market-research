@@ -12914,7 +12914,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202603/13/SE202305191649311540061664/0001002649/ko/img/original/0001002649_20260313185657.png",
     "released": "2026.03.19",
     "developer": "joynetgames",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "우와 모험단"
   },
@@ -12922,7 +12922,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/30/SE202611300033554040072559/0001013881/ko/img/original/0001013881_20261130155924.png",
     "released": "2026.12.21",
     "developer": "WORKUNIVERSE",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "도토리 원정대"
   },
@@ -12991,7 +12991,7 @@
   "6806967283": {
     "released": "2026.12.21",
     "developer": "Playworks. Corporation",
-    "country": null,
+    "country": "KR",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/60/90/8d6090b2-f6df-0ac7-ade8-85fe2df1f0cd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -13285,5 +13285,36 @@
     "country": "SG",
     "source": "kr-onestore",
     "title": "킹덤 가드:타워 디펜스 TD (Kingdon 키"
+  },
+  "com.hybridparking.game": {
+    "released": "2024.10.08",
+    "developer": "Highcore Labs LLC",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/q-Q8NgMgWtKOFil2KoN_I6zqEix9zPDbIAEvkNjvCp7eeapt9vFk-1uUfuF3VAboV98puqWWeov-CboHXlh3=w48",
+    "source": "google"
+  },
+  "one:한게임포커7포커6": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202007/21/IF1424000464120140212155903/0000749741/img/original/0000749741_DP000101_20200721170218.png",
+    "released": "2020.08.19",
+    "developer": "NHN Corp",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "한게임포커 for OneStore - 7포커, 6."
+  },
+  "one:킹덤가드타워디펜스tdkingdom": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202309/05/SE201602140238062270008713/0000768233/ko/img/original/0000768233_DP000101_20230905232221.png",
+    "released": "2023.04.05",
+    "developer": "tap4fun",
+    "country": "CN",
+    "source": "kr-onestore",
+    "title": "킹덤 가드:타워 디펜스 TD (Kingdom (…"
+  },
+  "one:갸루닌자키우기": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/17/SE202605131624096240068978/0001015252/ko/img/original/0001015252_20261217171507.png",
+    "released": "2026.12.26",
+    "developer": "Return Pixel Co., Ltd",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "갸루닌자 키우기"
   }
 }
