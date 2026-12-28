@@ -1,10 +1,10 @@
 {
   "date": "2026-12-27",
-  "collected_at": "2026-12-27 09:00",
+  "collected_at": "2026-12-27 12:00",
   "source": "secretary-rankcheck",
   "depth": {
-    "onestore_grossing": 500,
-    "onestore_popular": 16,
+    "onestore_grossing": 504,
+    "onestore_popular": 505,
     "galaxy_grossing": 0,
     "galaxy_popular": 0
   },
@@ -12,7 +12,7 @@
     "projectA": {
       "onestore": {
         "popular": null,
-        "grossing": 440
+        "grossing": 439
       },
       "galaxy": {
         "popular": null,
@@ -21,8 +21,8 @@
     },
     "projectB": {
       "onestore": {
-        "popular": null,
-        "grossing": 418
+        "popular": 33,
+        "grossing": 417
       }
     },
     "projectC": {
