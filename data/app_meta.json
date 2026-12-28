@@ -13289,7 +13289,7 @@
   "com.hybridparking.game": {
     "released": "2024.10.08",
     "developer": "Highcore Labs LLC",
-    "country": null,
+    "country": "US",
     "icon": "https://play-lh.googleusercontent.com/q-Q8NgMgWtKOFil2KoN_I6zqEix9zPDbIAEvkNjvCp7eeapt9vFk-1uUfuF3VAboV98puqWWeov-CboHXlh3=w48",
     "source": "google"
   },
@@ -13370,5 +13370,12 @@
     "country": "KR",
     "source": "kr-onestore",
     "title": "한게임포커 for OneStore - 7포커, 비,"
+  },
+  "com.igenesoft.hideio": {
+    "released": "2026.12.07",
+    "developer": "iGene",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYDu38DLX5NvtwhCyaxCdqmb5eTp0FErax3cDnqQm85H7_6W2ZOgcZB8acNqYJoY1FYb1yq_C351bCFS0bX5TlbkyQrVco=w48",
+    "source": "google"
   }
 }
