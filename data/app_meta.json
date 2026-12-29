@@ -10493,7 +10493,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202611/18/SE202402151505591980063412/0001012928/ko/img/original/0001012928_20261118145722.jpg",
     "released": "2026.11.22",
     "developer": "PLUG GAME LIMITED",
-    "country": null,
+    "country": "HK",
     "source": "kr-onestore",
     "title": "무극삼국지"
   },
@@ -13444,5 +13444,23 @@
     "country": null,
     "source": "kr-onestore",
     "title": "엔드리스 킹덤M - 판타지 MMORPG"
+  },
+  "one:섹스타닷넷더무비이제는18": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/05/SE202307251506337130062051/0001006409/ko/img/original/0001006409_20260605204405.png",
+    "released": "2026.08.28",
+    "developer": "adultfactory19",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "섹스타닷넷 더 무비 : 이제는 18"
+  },
+  "one:nn": {
+    "icon": "https://play-lh.googleusercontent.com/DlOuXXntg0s5Jif5kgH5NQP5FfJIJGLGliA7J-orBz1zXLpyGR5zk7y19xJg3DZlCpZgHgSRZPApXrQZpSXXRg=w48",
+    "developer": "NN Education",
+    "country": null,
+    "released": "2026.08.01",
+    "url": "https://play.google.com/store/apps/details?id=com.nneducation.app&hl=ko&gl=kr",
+    "appId": "com.nneducation.app",
+    "source": "kr-google-match",
+    "title": "NN Education"
   }
 }
