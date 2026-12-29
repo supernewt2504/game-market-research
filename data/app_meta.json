@@ -12111,7 +12111,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202601/09/SE201811231110238560033887/0000740545/ko/img/original/0000740545_20260109172958.png",
     "released": "2019.06.25",
     "developer": "chuangcool",
-    "country": null,
+    "country": "CN",
     "source": "kr-onestore",
     "title": "왕이되는자- 서민에서 왕까지, 세상들 키"
   },
@@ -12662,7 +12662,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202601/09/SE201811231110238560033887/0000740545/ko/img/original/0000740545_20260109172958.png",
     "released": "2019.06.25",
     "developer": "chuangcool",
-    "country": null,
+    "country": "CN",
     "source": "kr-onestore",
     "title": "왕이되는자- 서민에서 왕까지, 세상을 지"
   },
@@ -13019,7 +13019,7 @@
   "6822174534": {
     "released": "2026.12.03",
     "developer": "ONIGIRI GAMES",
-    "country": null,
+    "country": "JP",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/2a/61/3e2a612c-8e2b-509e-a855-1a05dc05ecfc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -13214,7 +13214,7 @@
   "6808048592": {
     "released": "2026.11.26",
     "developer": "ONIGIRI GAMES",
-    "country": null,
+    "country": "JP",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/7d/f4/c17df4da-c6d1-b213-4e03-3045fc85ece6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -13377,5 +13377,72 @@
     "country": null,
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYDu38DLX5NvtwhCyaxCdqmb5eTp0FErax3cDnqQm85H7_6W2ZOgcZB8acNqYJoY1FYb1yq_C351bCFS0bX5TlbkyQrVco=w48",
     "source": "google"
+  },
+  "com.yjpub.dolsoe": {
+    "released": "2026.12.14",
+    "developer": "YJ Publishing",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZAYFPU0mvZRXxpM7x8yQPNZ-tj-K3cW6ZW51r7fGOqFlckS-6BfongFAFhpKR7dIoTdnjHfU2eCEXDNmIVU-VrmDqIx2M=w48",
+    "source": "google"
+  },
+  "com.tidy.up.find.sort.puzzle.free.games": {
+    "released": "2026.11.30",
+    "developer": "Art Coloring Group",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZTM-WoMQeamB2VEcGtRdblINjzBxI4Ebpmcf0M3CSTP6FtBnyvOWwe_ajbLNxEHPB5z-mayHYIPxTYPcA3SMMdyJHmLsQ=w48",
+    "source": "google"
+  },
+  "com.rawhand.pixelslash": {
+    "released": "2026.12.07",
+    "developer": "METAPLUG Inc.",
+    "country": "KR",
+    "icon": "https://play-lh.googleusercontent.com/gAiqrbZ6RlXcg0eh9BiCmJERYDet72QG2GN69x_M2qd58DiiAkpgaBfGmqGoF_V6-I3UkVN_IBZT70wKc5mG8g=w48",
+    "source": "google"
+  },
+  "com.netmarble.lineageII": {
+    "released": "2016.12.13",
+    "developer": "Netmarble",
+    "country": "KR",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb_-Uvl_1YwDRaU5aLw2jEc9HkYO0W8pKxbpVjGYlA5W_8LIzV0CDoY5A_yiS-R8_sC41XgenSBa_mDil7psGHXPgRJy40=w48",
+    "source": "google"
+  },
+  "6849113359": {
+    "released": "2026.12.22",
+    "developer": "Kickru Studio",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/31/c2/7531c2da-75ce-f80e-137f-b38890d66b87/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:킹덤가드타워디펜스tdkingdon": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202309/05/SE201602140238062270008713/0000768233/ko/img/original/0000768233_DP000101_20230905232221.png",
+    "released": "2023.04.05",
+    "developer": "tap4fun",
+    "country": "CN",
+    "source": "kr-onestore",
+    "title": "킹덤 가드:타워 디펜스 TD (Kingdon"
+  },
+  "one:별빛수비대": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/26/SE202610300147527150071374/0001016026/ko/img/original/0001016026_20261226023552.png",
+    "released": "2026.12.27",
+    "developer": "Antton Studio",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "별빛 수비대"
+  },
+  "one:리버스콜": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/30/SE202610261813211200071295/0001011647/ko/img/original/0001011647_20261030154335.png",
+    "released": "2026.10.30",
+    "developer": "YAKCODE",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "리버스콜"
+  },
+  "one:엔드리스킹덤m판타지mmorpg": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/24/SE202608031607300850069833/0001013399/ko/img/original/0001013399_20261124154945.png",
+    "released": "2026.12.28",
+    "developer": "WITHEL GAMES",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "엔드리스 킹덤M - 판타지 MMORPG"
   }
 }
