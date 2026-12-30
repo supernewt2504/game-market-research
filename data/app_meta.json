@@ -13087,7 +13087,7 @@
   "6835367272": {
     "released": "2026.12.06",
     "developer": "SF NET",
-    "country": null,
+    "country": "KR",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/5a/e6/7d5ae661-1991-8312-d581-8feafe9d2a96/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -13480,7 +13480,7 @@
   "io.modoo.games.repting": {
     "released": "2026.10.10",
     "developer": "modoo.io",
-    "country": null,
+    "country": "KR",
     "icon": "https://play-lh.googleusercontent.com/fTSvxC4n5TyX1CGv-4w5QtF4nmFmzcNZKeZHIWAqL2JOFiF9HES8LpH9L-5ZkSkCTYVbyfWe0cwhIsDkigiW=w48",
     "source": "google"
   },
@@ -13519,8 +13519,23 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/15/SE202408161610374590064590/0001014621/ko/img/original/0001014621_20261215151943.png",
     "released": "2026.12.29",
     "developer": "HK ELECTRIC CITY COMPANY LIMITED",
-    "country": null,
+    "country": "HK",
     "source": "kr-onestore",
     "title": "귀살 소녀단"
+  },
+  "pics.onigiri.trimin4": {
+    "released": "2026.10.22",
+    "developer": "ONIGIRI GAMES",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbZHCuOFjcQCtTpqwKIKLaNsBsv6tUOSLIV9ZpZzZbFMfhQZVa13Joj9FXj52YkMqTSaPs9LxwyE9fdH17W9lw8Ev0-v0s=w48",
+    "source": "google"
+  },
+  "one:섹스타닷넷더무비이제는186": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202606/05/SE202307251506337130062051/0001006409/ko/img/original/0001006409_20260605204405.png",
+    "released": "2026.08.28",
+    "developer": "adultfactory19",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "섹스타닷넷 더 무비 : 이제는 186"
   }
 }
