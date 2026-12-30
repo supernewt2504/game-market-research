@@ -622,6 +622,13 @@
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/de/aa/24deaa83-7e15-c811-cc29-5f8dca26bbf9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
+  "1483058899": {
+    "released": "2020.11.15",
+    "developer": "Magic Tavern, Inc.",
+    "country": "US",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/dd/e5/91dde54c-f0f8-949c-6440-26f4b21c7e72/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
   "1484442152": {
     "released": "2020.09.16",
     "developer": "Metacore Games Oy",
@@ -13462,5 +13469,58 @@
     "appId": "com.nneducation.app",
     "source": "kr-google-match",
     "title": "NN Education"
+  },
+  "com.kickru.app": {
+    "released": "2026.12.19",
+    "developer": "Kickru Studio",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaBEtZ4A_LLGSbmUZ3VX3Txy5KPVsuawxjzcoA6N2zEdcilwz_yQMv7Mqu0MaGFGK7_z-v7roPwh9BCIanQW5uxXvmgrCM=w48",
+    "source": "google"
+  },
+  "io.modoo.games.repting": {
+    "released": "2026.10.10",
+    "developer": "modoo.io",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/fTSvxC4n5TyX1CGv-4w5QtF4nmFmzcNZKeZHIWAqL2JOFiF9HES8LpH9L-5ZkSkCTYVbyfWe0cwhIsDkigiW=w48",
+    "source": "google"
+  },
+  "com.sorting.games.match3d.goods.triple.puzzle": {
+    "released": "2023.11.17",
+    "developer": "Pleasure City",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/AzNQv1Pcu-bTCQZ2M7NcrcGkprBUAzCK4uX9RtFuVV-98WytvREylVDAwVc0uHnyQaGfNMPjsPgKCzsL-faALg=w48",
+    "source": "google"
+  },
+  "one:원피스황금시대": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202603/19/SE202509121832285860067237/0001003523/ko/img/original/0001003523_20260319151642.png",
+    "released": "2025.12.17",
+    "developer": "Fly Games Ltd",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "원피스: 황금 시대"
+  },
+  "one:소녀에볼루션": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/21/SE202607231459284730069697/0001014696/ko/img/original/0001014696_20261221171900.png",
+    "released": "2026.12.29",
+    "developer": "SINGULARITY INTERACTIVE ENTERTA",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "소녀 에볼루션"
+  },
+  "one:라스트세이프조": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202611/13/SE202611021515259630071499/0001012251/ko/img/original/0001012251_20261113184058.jpg",
+    "released": "2026.12.18",
+    "developer": "",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "라스트 세이프 조"
+  },
+  "one:귀살소녀단": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/15/SE202408161610374590064590/0001014621/ko/img/original/0001014621_20261215151943.png",
+    "released": "2026.12.29",
+    "developer": "HK ELECTRIC CITY COMPANY LIMITED",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "귀살 소녀단"
   }
 }
