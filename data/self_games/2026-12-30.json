@@ -1,9 +1,9 @@
 {
   "date": "2026-12-30",
-  "collected_at": "2026-12-30 09:00",
+  "collected_at": "2026-12-30 12:00",
   "source": "secretary-rankcheck",
   "depth": {
-    "onestore_grossing": 499,
+    "onestore_grossing": 500,
     "onestore_popular": 504,
     "galaxy_grossing": 0,
     "galaxy_popular": 0
