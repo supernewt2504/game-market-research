@@ -196,13 +196,13 @@
     }
   },
   "947258826": {
-    "researchedAt": "2026-12-29T02:50:45.938Z",
+    "researchedAt": "2026-12-31T00:32:22.027Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "시즌·패스",
-      "short": "시즌19 신규 직업·스킨 추가와 마피아패스 시즌 시작으로 매출 상승 추정",
-      "summary": "검색에서 순위 상승을 직접 다룬 한국어 기사는 찾지 못했다. 공식 X 계정에서 시즌 19 신규 직업 '속기사' 업데이트와 마피아패스 시즌 19 동시 시작을 알렸고, 스토어 업데이트 내역에는 신규 직업·스킨 추가와 밸런스 조정이 포함되어 있다. 이 시점에 시즌과 패스가 함께 열리며 결제 유인이 커진 것이 상승 원인으로 추정되지만, 기사로 확인된 사실은 아니다.",
+      "short": "시즌19 개막·신규 직업 속기사·마피아패스 시즌19 동시 시작",
+      "summary": "시즌 19 업데이트와 함께 신규 직업 '속기사'가 추가되었고, 같은 시기에 마피아패스 시즌 19도 함께 시작되었다. 스킨 추가와 밸런스 조정도 이루어져 기존 이용자 복귀와 신규 유입을 함께 자극했을 가능성이 있다. 다만 순위 상승을 직접 설명하는 뉴스 기사는 찾지 못해, 스토어 업데이트 내역을 근거로 한 추정이다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/WDmskcXWZg3KGLKdTd4DOAmMCfO3fuV7J3-074To22GFvVaFVE3Nyu-RJdVTrG4hqMD7AK5oKm3-0uzhj80cWzs=w128",
       "screenshots": [
@@ -1100,24 +1100,32 @@
     }
   },
   "1520354659": {
-    "researchedAt": "2026-12-24T00:31:27.463Z",
+    "researchedAt": "2026-12-31T00:31:36.722Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "컨텐츠 업데이트",
-      "short": "5주년 업데이트(알케미스트·월드 거점 점령전·스카디 서버)로 매출 상승",
-      "summary": "2026년 6월 24일 서비스 5주년 대형 업데이트로 신규 전직 '알케미스트', 인터서버 PvP '월드 거점 점령전', 신규 서버 '스카디'가 추가되었고, 이후 애플 앱스토어 매출 1위와 구글플레이 상위권 진입으로 이어졌다고 보도됐다. 기사들은 새 서버와 직업, 대규모 전투 콘텐츠가 기존 이용자 복귀와 신규 유입을 함께 이끈 것으로 분석했다. 5주년 출석 이벤트 등 기념 행사가 업데이트 효과를 보탰다는 평가도 있다. 다만 현재 29위라는 순위 자체를 직접 다룬 기사는 확인되지 않았다.",
+      "short": "5주년 업데이트(알케미스트·거점 점령전·스카디 서버)로 매출 상위권 복귀",
+      "summary": "서비스 5주년 대규모 업데이트 직후 애플 앱스토어 매출 1위에 올랐고, 구글플레이에서도 상위권에 진입했다. 상승 요인으로는 신규 전직 클래스 '알케미스트', 인터서버 콘텐츠 '월드 거점 점령전', 신규 서버 '스카디' 공개와 5주년 기념 이벤트가 꼽힌다. 기사들은 새 서버와 전투 콘텐츠가 기존 이용자 복귀와 신규 유입을 동시에 이끌었다고 분석했으며, 이 기사들은 업데이트 직후의 최고 순위를 다룬 것이라 현재 12위와는 시점 차이가 있다.",
       "articles": [
+        {
+          "title": "서비스 5주년 '오딘: 발할라 라이징', 앱스토어 매출 1위 올라",
+          "url": "https://www.inven.co.kr/webzine/news/?news=317838"
+        },
         {
           "title": "'오딘' 출시 5주년 업데이트 효과로 구글플레이 매출 1위 탈환",
           "url": "https://www.inven.co.kr/webzine/news/?news=318366"
+        },
+        {
+          "title": "5주년 맞은 `오딘`, 양대 앱마켓 매출 최상위권 재진입 - 디지털데일리",
+          "url": "https://www.ddaily.co.kr/page/view/2026062617440954638"
         },
         {
           "title": "카카오게임즈, ‘오딘: 발할라 라이징’ 5주년…양대 마켓 최상위권 탈환",
           "url": "https://www.asiatime.co.kr/article/20260626500294"
         },
         {
-          "title": "5년 된 게임인데 또 1위…카카오게임즈 '오딘' 정상 탈환",
+          "title": "5년 된 게임인데 또 1위…카카오게임즈 '오딘' 정상 탈환 : 네이트 뉴스",
           "url": "https://m.news.nate.com/view/20260713n20848"
         }
       ],
@@ -1244,13 +1252,13 @@
     }
   },
   "1585915174": {
-    "researchedAt": "2026-12-11T00:32:39.526Z",
+    "researchedAt": "2026-12-31T00:31:49.041Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "크리스마스 테마 업데이트(신규 SSR·풀보이스 이벤트)로 매출 순위 상승 추정",
-      "summary": "스토어 업데이트 내역상 '신규 SSR 브래디·키리(산타·루돌프 코스튬)', '풀 보이스 스토리 이벤트 A.C.P.U. HO HO HOLD IT!', 미니게임, 21일 출석 이벤트, 신규 코스튬이 함께 출시되어 연말 시즌 콘텐츠 업데이트가 순위 상승의 유력한 원인으로 보입니다. 검색으로 찾은 기사들은 3.5주년(2026년 4~5월), 여름 업데이트(2026년 7월) 등 이전 업데이트의 매출 1위 소식이며, 이번 업데이트의 순위 상승을 직접 다룬 기사는 찾지 못해 verified=false로 둡니다.",
+      "short": "크리스마스 테마 업데이트·신규 SSR·풀보이스 이벤트로 16계단 상승 추정",
+      "summary": "검색에서 이번 'A.C.P.U. HO HO HOLD IT!' 업데이트의 순위 상승을 직접 다룬 최신 기사를 찾지 못했다. 스토어 업데이트 내역 기준으로는 산타·루돌프 테마의 신규 SSR 브래디(산타 슈톨렌)와 키리(블라인드 루돌프), 풀 보이스 스토리 이벤트, 미니게임, 21일 출석 이벤트 등 대형 콘텐츠 업데이트가 상승 요인으로 추정된다. 다만 검색된 기사들은 3주년, 3.5주년, 4주년, 여름 업데이트 등 다른 시기의 성과를 다룬 것이라 이번 16계단 상승과 직접 연결되지 않아 근거로 사용하지 않았다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/JK5mejs0bVT_9613gCxNfCjRw_m3JiQ4wC8B8Kt471yu7ThFQazVkCLTfPZ81hnenft7ilaE-qSwVGpQT6sEFcY=w128",
       "screenshots": [
@@ -1353,15 +1361,15 @@
     }
   },
   "1606549505": {
-    "researchedAt": "2026-12-19T00:32:41.412Z",
+    "researchedAt": "2026-12-31T00:32:26.502Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "신규 레벨 100개·토끼 아이템·바다 이벤트 업데이트로 매출 순위 상승",
-      "summary": "로얄 킹덤의 순위 상승 원인을 다룬 최신 한국어 기사는 찾지 못했다. 검색된 자료는 모바일인덱스 순위 집계와 2025년 WAU 기사뿐이어서 상승 원인을 설명하지 못한다. 따라서 스토어 업데이트 내역을 근거로 보면, 신규 레벨 100개, 신규 아이템 '토끼', 새 적 '다이너마이트 나무통', 화석 박물관 구역, 바다 이벤트가 추가되어 신규 콘텐츠 중심의 업데이트가 이뤄진 것으로 추정된다.",
+      "short": "레벨 100개 추가와 '연구 센터' 구역 공개로 App Store 매출 5계단 상승(추정)",
+      "summary": "검색에서는 로얄 킹덤의 순위 상승 원인을 직접 다룬 최신 한국어 기사를 찾지 못했고, 확인된 자료는 순위 집계 페이지뿐이었다. 따라서 스토어 최근 업데이트 내역을 근거로 판단하면, 새 레벨 100개 추가와 새 구역 '연구 센터' 공개라는 콘텐츠 업데이트가 신규 유저 유입과 기존 유저 복귀를 늘렸을 가능성이 있다. 다만 이는 추정이며, 매출 이벤트나 프로모션 등 다른 요인의 영향은 확인되지 않았다.",
       "articles": [],
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZLE1lozqdfU1yTbFjzjXsJrcu4M7vdfk6WR0MxEhNP9KCut_ndwbDTDNTXddrEgXHx90O2lJbNMkD4PmrIC9rcVILbF5Z2=w128",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaOt-kFflvNkdjnhpnIqrlNJauqHwVNsNk3dyfjWOZMtAxL3TwTp-LF4ScUQgYFR4jKvGmBdgR6olmsViNlOcFbrVb5YA=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZZvmMilfHlAlszFQr_jZ7DPA43s15eR_-1245bxPZrPVyZO9EVqK8JKVIsHS2Fm4u9eOjAnkXPlZzlSAhmi39zid_dy9c=w400",
         "https://play-lh.googleusercontent.com/pcsb/AEecphaJgcBGaDe8Gxi4RFV2APlypK8t14QLDCK4yuCoHZTVbmcXLOChUXwTLd4DiQfRgJfM1RM2hvFbz9MjCVgJD7zMP6GqpwwV=w400",
@@ -1370,7 +1378,7 @@
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.dreamgames.royalkingdom&hl=ko&gl=kr",
-      "recentChanges": "멋진 신규 업데이트를 맞이할 준비를 하세요!<br>• 새로운 레벨 100개를 만나 보세요! 재미있고 신나는 도전을 즐겨 보세요!<br>• 최신 아이템 &#39;토끼&#39;를 잠금 해제하세요! 당근을 손에 든 채 모자 속에 숨어, 땅을 가로질러 달리는 토끼를 잡아 보세요!<br>• 새로운 적 &#39;다이너마이트 나무통&#39;을 물리치세요! 일단 퓨즈에 불이 붙으면, 모든 나무통이 차례대로 타오릅니다!<br>• 새로운 구역, 화석 박물관을 탐험하세요! 왕국을 확장해 가며 새로운 장소들을 확인해 보세요!<br>• 새로운 이벤트, 바다의 경이로움에 빠져들어 보세요! 바다 깊은 곳에서 보물을 발견하고, 보상도 획득해 보세요!<br>지금 로얄 킹덤을 플레이하세요!"
+      "recentChanges": "근사한 신규 업데이트를 맞이할 준비를 하세요!<br>• 새로운 레벨 100개를 만나 보세요! 재미있고 신나는 도전을 즐겨 보세요!<br>• 새로운 구역 &#39;연구 센터&#39;를 탐험하세요! 왕국을 확장해 가며 새로운 장소들을 확인해 보세요!<br>지금 로얄 킹덤을 플레이하세요!"
     }
   },
   "1606685106": {
@@ -2241,13 +2249,13 @@
     }
   },
   "6503603603": {
-    "researchedAt": "2026-12-29T02:50:39.194Z",
+    "researchedAt": "2026-12-31T00:32:06.048Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "기사 미확인·스토어 내역에 구체적 원인 없음, 추정 불가",
-      "summary": "검색으로 확인된 한국어 보도 기사는 없었습니다. 제공된 스토어 업데이트 내역은 '신나는 이벤트가 계속되니, 기대해 주세요!'라는 일반적인 문구뿐이라 신규 오픈, 콘텐츠 업데이트, 매출 이벤트 등 구체적인 상승 원인을 특정할 수 없습니다. 따라서 6계단 상승의 원인은 확인되지 않았으며, 앱 내 이벤트 진행 여부나 마케팅 집행 등은 별도 자료로 검증이 필요합니다.",
+      "short": "기사 미확인, 스토어 공지만으로는 상승 원인 특정 불가",
+      "summary": "한국어 기사는 검색되지 않았고, 확인된 자료는 앱스토어 버전 기록과 공식 소개문뿐입니다. 버전 기록에는 매 업데이트마다 같은 문구가 반복되어 있어 구체적인 상승 동력을 알 수 없습니다. 45위 상승은 이벤트나 업데이트 효과로 추정될 수 있으나, 확인된 근거가 없어 검증되지 않은 상태입니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/uVjVMEJrhT-xRoUtKIUj8tOVSbCWw4IsRHaTDYICRNjQycUj6SucVpeoAPiNZWeJ5JuzIt_ZZRo1X1pW6XJFAQE=w128",
       "screenshots": [
@@ -2889,25 +2897,25 @@
     }
   },
   "6748004690": {
-    "researchedAt": "2026-12-24T00:31:07.814Z",
+    "researchedAt": "2026-12-31T00:31:22.534Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "신규 오픈",
-      "short": "출시 22시간 만에 애플·구글 매출 1위, 보상 프로모션 병행",
-      "summary": "넷마블의 신작 MMORPG 'SOL: enchant'는 2026년 6월 18일 정식 출시된 뒤 약 8시간 만에 애플 앱스토어, 약 22시간 만에 구글 플레이 매출 1위에 올랐다. 회사는 매출 1위 기념 보상과 전 보스 드롭률 3배 상향, 서버 첫 50레벨 달성자 보상 등 출시 이벤트를 함께 운영했다. 여기에 이용자가 서버 운영 방향에 참여하는 '신권' 시스템이 초반 관심을 끈 것으로 분석된다. 다만 기사들은 초기 매출 1위가 장기 흥행을 보장하지는 않는다고 보고, 경제 밸런스와 이용자 유지율을 향후 변수로 꼽았다.",
+      "short": "출시 첫날 양대 마켓 매출 1위, 초반 과금 몰림",
+      "summary": "출시 약 8시간 만에 애플 앱스토어 매출 1위에 올랐고, 약 22시간 만에 구글 플레이에서도 1위를 기록했습니다. 넷마블은 보스 보상 드롭률 상향과 서버별 첫 50레벨 달성자 보상 등 출시 기념 이벤트로 초반 이용자를 끌어들였습니다. 통신3사 결제 할인도 초반 과금을 자극한 요인으로 언급됐습니다. 현재 24위는 이 초반 매출 정점 이후의 순위 하락으로 보이며, 기사들은 장기 흥행의 변수로 경제 밸런스와 이용자 피로도를 꼽고 있습니다.",
       "articles": [
         {
           "title": "넷마블 '솔: 인챈트' 출시 직후 양대마켓 매출 1위 안착…흥행 청신호",
           "url": "https://v.daum.net/v/20260619092942739"
         },
         {
-          "title": "넷마블 'SOL: enchant', 출시 22시간 만에 양대 마켓 매출 1위",
-          "url": "https://sports.news.nate.com/view/20260619n10554"
+          "title": "넷마블 '솔: 인챈트', 하루 만에 양대마켓 1위…MMORPG 흥행 공식 다시 통했나",
+          "url": "https://news.nate.com/view/20260619n24660"
         },
         {
-          "title": "넷마블 '솔: 인챈트', 하루 만에 양대마켓 1위…MMORPG 흥행 공식 다시 통했나",
-          "url": "https://m.news.nate.com/view/20260619n24660"
+          "title": "넷마블 'SOL: enchant', 출시 22시간 만에 양대 마켓 매출 1위",
+          "url": "https://sports.news.nate.com/view/20260619n10554"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/eRGPrWXzheZvTiTRBDBuaysX8ptDH5xasKV8rzWmuEKA9WsXfftcybnz9zQB89Iiqx7WKa_naS_WK5DdT1KB=w128",
@@ -2989,29 +2997,25 @@
     }
   },
   "6745164499": {
-    "researchedAt": "2026-12-17T00:31:35.451Z",
+    "researchedAt": "2026-12-31T00:31:30.873Z",
     "verified": true,
     "data": {
       "verified": true,
       "category": "신규 오픈",
-      "short": "9/10 출시 후 5일 만에 양대 마켓 매출 1위, 현재 20위로 하락",
-      "summary": "스마일게이트 서비스, 엔픽셀 개발의 MMORPG '이클립스: 더 어웨이크닝'은 9월 10일 출시 직후 애플 앱스토어 매출 1위에 올랐고, 출시 5일 만인 9월 15일 구글 플레이 매출 1위까지 차지했다. 사전등록 100만 명 돌파, 출시 당일 24개 서버 전체의 캐릭터 생성 마감과 접속 대기열 등 높은 초반 관심이 상승 배경으로 보도됐다. 성소에서 시간에 따라 소환권과 성장 재화를 주는 구조와 자동 성장 AI 모드로 신규 유입을 노린 점도 언급됐다. 다만 이는 9월 중순 기준 1위 보도이며, 현재 20위로의 하락 원인은 이번 기사에서 확인되지 않았다.",
+      "short": "9/10 출시 후 5일 만에 애플·구글 매출 1위, 신규 진입 흥행",
+      "summary": "스마일게이트(개발 엔픽셀)의 신작 MMORPG '이클립스: 더 어웨이크닝'은 9월 10일 출시 직후 애플 앱스토어 매출 1위에 올랐고, 출시 5일째인 9월 15일에는 구글 플레이 매출 1위도 차지했다. 출시 당일 24개 서버의 캐릭터 생성이 마감되고 접속 대기열이 생길 만큼 초반 이용자가 몰렸으며, 기사들은 '성소' 시스템과 접속 부담을 낮춘 'AI 모드' 등 MMO 라이트 설계가 유입과 매출로 이어졌다고 분석했다. 다만 근거 기사는 9월 중순 1위 달성 시점의 보도이며, 현재 43위 신규 진입의 직접 원인을 다룬 기사는 찾지 못했다.",
       "articles": [
         {
-          "title": "'이클립스: 더 어웨이크닝', 구글·애플 매출 1위 달성",
-          "url": "https://www.inven.co.kr/webzine/news/?news=320901"
+          "title": "스마일게이트 '이클립스', 출시 5일 만에 양대 앱마켓 매출 1위",
+          "url": "https://www.newsis.com/view/NISX20260915_0003790206"
         },
         {
-          "title": "스마일게이트 '이클립스', 매출 1위 휩쓴 비결 두 가지",
-          "url": "https://www.gameple.co.kr/news/articleView.html?idxno=216482"
+          "title": "'MMO라이트' 통했다…스마일게이트 '이클립스', 출시 5일 만에 양대 마켓 1위",
+          "url": "https://news.nate.com/view/20260915n31235"
         },
         {
-          "title": "양대 마켓 매출 1위 '이클립스'... 낮은 평점은 '숙제'",
-          "url": "http://www.gamey.kr/news/articleView.html?idxno=3018706"
-        },
-        {
-          "title": "스마일게이트 '이클립스', 초반 흥행 성공…출시 5일만에 양대 마켓 매출 1위",
-          "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=89255"
+          "title": "양대 마켓 1위 올라선 '이클립스', 빠른 라이브 소통·서버 증설로 흥행 가속",
+          "url": "https://www.playforum.net/news/articleView.html?idxno=635356"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/JhepoyYDmabwj5ffSFC3cyfAdllyeIdHzSW5a3i_nlzsahXojL7S57JR1_RlYYkRh02OXzZM6K1s9KWnd-1Mpw=w128",
@@ -3156,29 +3160,21 @@
     }
   },
   "com.smilegate.eclipse.stove.google": {
-    "researchedAt": "2026-12-17T00:32:01.178Z",
+    "researchedAt": "2026-12-31T00:31:43.481Z",
     "verified": true,
     "data": {
       "verified": true,
-      "category": "신규 오픈",
-      "short": "9/10 출시 후 앱스토어·구글 매출 1위, 기념 보상 진행",
-      "summary": "이 게임은 9월 10일 출시 직후 애플 앱스토어 매출 1위에 올랐고, 출시 5일 만인 9월 15일 구글 플레이 매출 1위도 차지했다. 개발은 엔픽셀이 맡고 스마일게이트가 서비스하며, 회사는 양대 마켓 1위를 기념해 9월 14일까지 성장 재화와 골드를 지급했다. 핵심 콘텐츠인 '성소'가 시간에 따라 소환권과 성장 재화를 주고, 접속하지 않아도 성장하는 'AI 모드'가 이용자 호응을 얻은 것으로 보인다. 신규 월드 '벨제라'도 9월 16일 열렸다.",
+      "category": "컨텐츠 업데이트",
+      "short": "출시 100일 업데이트: 50인 공격대·카스티아 확장·아르카나 추가",
+      "summary": "스마일게이트는 엔픽셀이 개발한 이 게임의 정식 출시 100일을 기념해 대규모 업데이트를 실시했다. 협동 전투용 50인 공격대 시스템, 최상위 필드 카스티아의 지역 확장, 신규 성장 콘텐츠 아르카나가 추가됐고, 기념 이벤트 9종이 함께 진행된다. 기사에는 매출 순위 변화가 직접 언급되어 있지 않아, 25계단 상승과의 연결은 업데이트 시점과 신규 콘텐츠 규모를 근거로 한 추정이다.",
       "articles": [
         {
-          "title": "'이클립스: 더 어웨이크닝', 구글·애플 매출 1위 달성",
-          "url": "https://www.inven.co.kr/webzine/news/?news=320901"
+          "title": "스마일게이트 이클립스, 100일 기념 업데이트",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324640"
         },
         {
-          "title": "‘이클립스: 더 어웨이크닝’, 국내 양대 앱 마켓 매출 1위 달성",
-          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=308408"
-        },
-        {
-          "title": "스마일게이트 '이클립스', 출시 5일 만에 양대 앱마켓 매출 1위",
-          "url": "https://m.news.nate.com/view/20260915n20393"
-        },
-        {
-          "title": "[주간 핫 게임] 이클립스·제우스, 모바일 매출 1~2위 싹쓸이",
-          "url": "http://www.gamey.kr/news/articleView.html?idxno=3018736"
+          "title": "‘이클립스: 더 어웨이크닝’, 서비스 100일 기념 콘텐츠 확장",
+          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311458"
         }
       ],
       "icon": "https://play-lh.googleusercontent.com/JhepoyYDmabwj5ffSFC3cyfAdllyeIdHzSW5a3i_nlzsahXojL7S57JR1_RlYYkRh02OXzZM6K1s9KWnd-1Mpw=w128",
@@ -4450,13 +4446,13 @@
     }
   },
   "6776891493": {
-    "researchedAt": "2026-12-25T02:26:23.965Z",
+    "researchedAt": "2026-12-31T00:31:54.960Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "펫·크리스마스 이벤트·신규 스킬/영웅 추가로 14위 상승",
-      "summary": "조사 과정에서 이 게임의 순위 상승을 직접 다룬 최신 한국어 기사는 찾지 못했다. 제공된 스토어 업데이트 내역에 따르면 펫 콘텐츠, 크리스마스 이벤트, 신규 스킬 및 영웅, 숙제 도우미가 추가되었고 기존 콘텐츠도 확장되었다. 크리스마스 이벤트 시기와 맞물려 신규 콘텐츠와 이벤트가 유입을 늘린 것으로 보이지만, 이는 업데이트 내역에 근거한 추정이며 매출 수치나 순위 원인에 대한 공식 확인은 없다.",
+      "short": "펫·크리스마스 이벤트·신규 영웅 추가 등 업데이트로 상승 추정",
+      "summary": "검색에서 이 게임의 7계단 상승 원인을 직접 다룬 한국어 기사를 찾지 못했다. 대신 확인된 스토어 업데이트 내역에는 펫 콘텐츠, 크리스마스 이벤트, 신규 스킬 및 영웅, 숙제 도우미, 기존 콘텐츠 확장이 포함되어 있어, 연말 이벤트와 콘텐츠 추가가 매출 순위 상승의 유력한 배경으로 보인다. 다만 이는 업데이트 내역에 근거한 추정이므로 기사로 검증된 사실이 아니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/kT-XLUyO3crdy2KpBXK9wDkrw-o_LtxMTUZ-udm0mqrJ0yRhRxwWhfY0vUEFtb8JLp8GcpX1DG3WGWp5psVwsFE=w128",
       "screenshots": [
@@ -4468,7 +4464,7 @@
       "video": "https://www.youtube.com/embed/iBxXsj4fbR0?vq=large&rel=0&autohide=1&showinfo=0",
       "videoImage": "https://play-lh.googleusercontent.com/sX3TSxQek4nZPbmqzcH_dwV3Fj_nbKjgfpwpsj_GIvT0vTsjfalg1cM3DMzIoFHXUjMWxZQVp1FA2FUxgSgA=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.ryonggame.dragonknightidle&hl=ko&gl=kr",
-      "recentChanges": "편의기능,최적화<br>1. 펫 콘텐츠 추가<br>2. 크리스마스 이벤트 추가<br>3. 신규 스킬 및 영웅 추가<br>4. 숙제 도우미 추가<br>5. 기존 콘텐츠 확장"
+      "recentChanges": "스테이지 확장<br>1. 펫 콘텐츠 추가<br>2. 크리스마스 이벤트 추가<br>3. 신규 스킬 및 영웅 추가<br>4. 숙제 도우미 추가<br>5. 기존 콘텐츠 확장"
     }
   },
   "com.zjcs.android.kr": {
@@ -5185,13 +5181,13 @@
     }
   },
   "com.hollywood.merge": {
-    "researchedAt": "2026-12-17T00:32:47.393Z",
+    "researchedAt": "2026-12-31T00:32:16.663Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "에피소드 79·펫 카페 등 콘텐츠 추가로 6계단 상승 추정",
-      "summary": "검색에서는 이 게임의 순위 상승을 직접 다룬 한국어 기사를 찾지 못했다. 스토어 업데이트 내역 기준으로 에피소드 79 오픈과 스튜디오 오픈 임박 소식, 12월 4일 크리스마스 패스, 12월 8일 스티커 이벤트, 12월 10일 펫 카페 오픈이 확인된다. 따라서 신규 콘텐츠와 이벤트가 연달아 공개된 점이 매출 순위 상승의 주된 추정 원인이다. 다만 이는 업데이트 일정에 근거한 추정이며 실제 매출 집계 원인은 확인되지 않았다.",
+      "short": "81챕터 스토리 오픈 등 콘텐츠 업데이트 영향 추정",
+      "summary": "순위 상승 원인을 직접 다룬 최신 한국어 기사는 찾지 못했다. 스토어 업데이트 내역에서 가장 눈에 띄는 것은 81챕터 전격 오픈이며, 이는 콘텐츠 업데이트로 신규 유입이나 매출 상승을 설명할 수 있는 요인이다. 다만 1월 1일 새해 패스, 1월 2일 클래식 연주회 등 예정된 이벤트의 효과는 아직 반영되지 않았을 가능성이 있어, 이는 추정일 뿐 검증되지 않았다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/5mzN7_uKeXNnloF-zlXGxiwKuepToEdRwbFUK_aQqk7ORLUGPsMwQK__J9IL9DBMWty-zuLvZ4FYHikK2xCttIw=w128",
       "screenshots": [
@@ -5202,7 +5198,7 @@
       ],
       "video": null,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.hollywood.merge&hl=ko&gl=kr",
-      "recentChanges": "지금 업데이트하고 새로운 기능을 만나보세요!<br>- 에피소드 79 오픈! 스튜디오 오픈이 임박한 가운데 신비한 방문자가 먼저 찾아왔어요!<br>- 12월 4일 크리스마스 패스 오픈! 전용 챌린지와 보상을 해제해 보세요!<br>- 12월 8일 크리스탈 찬가 스티커 이벤트 등장! 스티커를 모아 푸짐한 보상을 획득하세요!<br>- 12월 10일 펫 카페 오픈! 귀여운 펫 점원과 함께 즐거운 시간을 보내세요!"
+      "recentChanges": "지금 업데이트하고 새로운 기능을 만나보세요!<br>- 81챕터 전격 오픈! 사진 한 장이 불러온 거대한 스캔들<br>- 새해 패스가 1월 1일에 오픈됩니다. 깜짝 미션과 보상을 해제해 보세요!<br>- 1월 2일 오픈하는 클래식 연주회에서 함께 아름다운 선율을 즐겨보세요!<br>- 새로운 큐티 펫 챌린지가 1월 4일에 시작됩니다. 어서 랙돌을 집으로 데려가세요!<br>- 1월 10일에 시작되는 버블 타임에서 쉽고 편안한 시간을 즐겨보세요!"
     }
   },
   "com.nexon.overgeared": {
@@ -6372,13 +6368,13 @@
     }
   },
   "com.wlxq.kr.gp": {
-    "researchedAt": "2026-12-27T00:31:49.196Z",
+    "researchedAt": "2026-12-31T00:32:00.513Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "최신 한국어 기사 없음, 사용자 경험 최적화 업데이트 기준 추정",
-      "summary": "한국어 뉴스 기사는 찾지 못했고, 확인된 자료는 스토어 집계 사이트의 앱 정보뿐이었습니다. 스토어 업데이트 내역에는 1.1.2 버전(12월 10일)의 '사용자 경험 최적화'만 기록되어 있어 이를 순위 변동의 근거로 볼 수 있으나, 구체적인 콘텐츠나 이벤트 정보는 확인되지 않습니다. 따라서 5계단 상승의 직접 원인은 검증되지 않았으며, 기타로 분류한 추정입니다.",
+      "short": "기사 미확인; 12/10 UX 최적화 업데이트 외 원인 불명",
+      "summary": "순위 상승을 직접 다룬 최신 한국어 기사는 찾지 못했다. 스토어 업데이트 내역(recentChanges)에는 사용자 경험 최적화만 기록되어 있어 이를 근거로 보면 상승 원인은 기타로 분류된다. 검색된 자료 중에는 2026년 12월 기준 오픈 기념 쿠폰 등 신규 출시 관련 이벤트 안내가 있으나, 이것이 이번 순위 변동과 직접 연결된다는 근거는 확인되지 않아 추측으로 남긴다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYUgBpPOqmmzs4ouJfAjfo7iFdv_iA57SO5oydX1378X1YAVREppjVI84w-l1dI34XBpBSqj_GWTGw_lBZjZNjbC3Ryzw5A=w128",
       "screenshots": [
@@ -6428,13 +6424,13 @@
     }
   },
   "com.multicastgames.butcher": {
-    "researchedAt": "2026-12-30T02:26:47.972Z",
+    "researchedAt": "2026-12-31T00:32:12.121Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "2.2 업데이트: 실시간 대전형 이벤트·리그 추가로 순위 6계단 상승",
-      "summary": "검색으로는 이 게임의 순위 변동을 다룬 최신 한국어 기사를 찾지 못했다. 스토어 업데이트 내역에 따르면 2.2 메이저 업데이트에서 이벤트가 실제 플레이어와 겨루는 토너먼트 형식으로 바뀌었고, 마스터·그랜드마스터 리그와 새 퍽이 추가됐다. 또한 이벤트 영혼 나무, 방어구 능력 슬롯, 안정적인 서버와 클라우드 저장, 새해 콘텐츠가 함께 들어가 순위 상승 시기와 맞물린 것으로 보인다. 다만 이는 업데이트 내역에 근거한 추정이며 매출 순위 상승의 직접적 원인이라고 확정할 수는 없다.",
+      "short": "2.2 업데이트 토너먼트·신규 리그 추정(기사 미확인)",
+      "summary": "순위 상승을 직접 설명한 한국어 기사는 찾지 못했다. 스토어 기록상 2.2 업데이트(2026-12-26 기준)에서 이벤트가 실시간 플레이어 대항 토너먼트로 바뀌고 마스터·그랜드마스터 리그가 추가됐으며, 안정적인 서버와 클라우드 저장 개선도 포함됐다. 다만 제공된 recentChanges 항목(기술 업데이트, 다듬기, 서버 안정성, 플레이어 프로필)과 완전히 일치하지 않고, 순위 상승과의 인과관계는 확인되지 않아 추정이다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/M-UK0n-uJBVdk-DNQHbo1-3epaTzVjWeynD-sfo_lJ56i-zpOYVDF9vX78UPrfgfTI0AMiSzIiB_Z3hGoZtFlA=w128",
       "screenshots": [
@@ -6446,7 +6442,7 @@
       "video": null,
       "videoImage": "https://play-lh.googleusercontent.com/iuAnqEEpoXy9HNMKE9FbJp4U5eLrmHJYyi-9Fpinz1FZQ7xtCtfO-ww7AV_PQ8m8zy4-4-lkBWTOabL7nrdkvg=w480",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=ko&gl=kr",
-      "recentChanges": "2.2 메이저 업데이트가 찾아왔어요!<br><br>🏆 이제 이벤트는 실제 플레이어와 겨루는 토너먼트예요<br>👑 새로운 마스터, 그랜드마스터 리그와 새로운 퍽<br>🌳 이벤트 영혼 나무 – 아이템 능력을 강화하세요<br>🛡️ 능력 슬롯 – 방어구 능력이 항상 발동해요<br>✨ 더 안정적인 서버와 클라우드 저장, 개선, 새해 콘텐츠<br><br>🚀 글로벌 업데이트는 이미 개발 중이에요"
+      "recentChanges": "일부 기술 업데이트, 다듬기, 서버 안정성, 플레이어 프로필"
     }
   }
 }

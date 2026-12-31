@@ -916,6 +916,13 @@
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/70/f2/1970f2f0-b4d9-aded-2cd6-eda15fc2d177/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
     "source": "apple"
   },
+  "1664415775": {
+    "released": "2023.05.23",
+    "developer": "Matryoshka Games (CY) LTD",
+    "country": "CY",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/fd/3c/f9fd3c68-cb1d-0ab5-b0ec-7bbf08892c79/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
   "1668036690": {
     "released": "2023.10.04",
     "developer": "NHN Corp.",
@@ -13537,5 +13544,94 @@
     "country": null,
     "source": "kr-onestore",
     "title": "섹스타닷넷 더 무비 : 이제는 186"
+  },
+  "com.hornspirit.mergevanguard": {
+    "released": "2026.12.14",
+    "developer": "hornSpirit",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/KLp6Su7lBe8w1ilwTvAkdgu049G--2jLHR3N2Fj3kpw0WbiivTIh9hOsCzZvgtCOz-gKT9yd70LT2sRYGangUg=w48",
+    "source": "google"
+  },
+  "com.fliqs.tidy.room.buster": {
+    "released": "2026.11.16",
+    "developer": "Unico Studio",
+    "country": "TR",
+    "icon": "https://play-lh.googleusercontent.com/fJyjQjuu-O-nSnEkduPg4WdtG0uZwJZZFtbNraEOeahNxbNDWhRe4PAV9tFHQLm75_lBHEmvyLMZ0Bw069Gk=w48",
+    "source": "google"
+  },
+  "com.netmarble.mherosgb": {
+    "released": "2015.04.29",
+    "developer": "Netmarble",
+    "country": "KR",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaBjPNTtkBZGpmEJzlFVmOG2EiP_prB73SS8v4Az7sHMk9jzMlju5paTQESAZTt7RAwA5Ir12WScQrPwSez5mwtpHUtDds=w48",
+    "source": "google"
+  },
+  "com.kr.firelite": {
+    "released": "2025.12.03",
+    "developer": "Leniu Technology Co., Limited",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/mXF7HtbUud3zSsdOzFkh-zKHE5G9n2nASkBz6-d4Fqt9wMHJkP3jniIjjcOQxFwuCWJCRLeJYrxKXBs2GbuxFg=w48",
+    "source": "google"
+  },
+  "ball.voxel.color.blast.cube.stacking.spatial": {
+    "released": "2026.08.06",
+    "developer": "EASY PLAY GAME TECHNOLOGY LIMITED-huawei",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/SaK0R6-Jt1Je-X4WVXdZVQ3PHyLwz1zr5B01r_AT5cyMS4-Fh2GOsbaNR4KTKMkSSnvx9C6G3nG101O3XXvnhw=w48",
+    "source": "google"
+  },
+  "6832409156": {
+    "released": "2026.11.25",
+    "developer": "CONE LIMITED",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/9c/f9/419cf982-1ae5-5253-6c09-8ecf72c98855/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6744205088": {
+    "released": "2026.03.23",
+    "developer": "Netmarble Corporation",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/c3/ec/51c3ecac-39ea-19ee-39e0-cbc9f6b0d3a2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:미니파이터": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/28/SE202603091500511620068405/0001016333/ko/img/original/0001016333_20261228152949.png",
+    "released": "2026.12.29",
+    "developer": "adamasgames",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "미니파이터"
+  },
+  "one:라스트아크s": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/04/SE202608201451188450070045/0001010482/ko/img/original/0001010482_20261104152415.png",
+    "released": "2026.12.30",
+    "developer": "GM 게임",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "라스트 아크: S"
+  },
+  "one:진선": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/27/SE202612261307569860073467/0001016209/ko/img/original/0001016209_20261227174310.png",
+    "released": "2026.12.29",
+    "developer": "진선 운영자",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "진선"
+  },
+  "one:헬로헤븐꼬마마왕디펜스": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/22/SE202612160854287570073077/0001015637/ko/img/original/0001015637_20261222015600.png",
+    "released": "2026.12.29",
+    "developer": "RETURN J",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "헬로 헤븐: 꼬마 마왕 디펜스"
+  },
+  "one:캐슬브레이커": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/25/SE202208311843074520059878/0001015131/ko/img/original/0001015131_20261225092215.png",
+    "released": "2026.12.29",
+    "developer": "NboxGames",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "캐슬브레이커"
   }
 }
