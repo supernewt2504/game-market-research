@@ -1,9 +1,9 @@
 {
   "947258826": {
     "verified": false,
-    "category": "시즌·패스",
-    "short": "시즌19 개막·신규 직업 속기사·마피아패스 시즌19 동시 시작",
-    "summary": "시즌 19 업데이트와 함께 신규 직업 '속기사'가 추가되었고, 같은 시기에 마피아패스 시즌 19도 함께 시작되었다. 스킨 추가와 밸런스 조정도 이루어져 기존 이용자 복귀와 신규 유입을 함께 자극했을 가능성이 있다. 다만 순위 상승을 직접 설명하는 뉴스 기사는 찾지 못해, 스토어 업데이트 내역을 근거로 한 추정이다.",
+    "category": "컨텐츠 업데이트",
+    "short": "시즌19 시작·신규 직업·스킨 추가로 순위 상승 추정",
+    "summary": "검색으로는 마피아42의 순위 상승을 직접 설명하는 최신 한국어 기사를 찾지 못했다. 스토어 업데이트 내역에 따르면 19번째 시즌이 시작됐고 신규 직업과 스킨이 추가됐으며 밸런스도 조정됐다. 이 신규 콘텐츠 공개가 매출 상승의 원인일 가능성이 있으나, 순위 집계 사이트마다 수치가 달라 이는 추정에 가깝다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/WDmskcXWZg3KGLKdTd4DOAmMCfO3fuV7J3-074To22GFvVaFVE3Nyu-RJdVTrG4hqMD7AK5oKm3-0uzhj80cWzs=w128",
     "screenshots": [
@@ -15,6 +15,59 @@
     "video": null,
     "storeUrl": "https://play.google.com/store/apps/details?id=com.sopt.mafia42.client&hl=ko&gl=kr",
     "recentChanges": "마피아42의 19번째 시즌이 시작됩니다!<br>차분한 표정으로 타자기를 두드리는 속기사의 등장!<br>얼어붙은 별빛을 녹이기 위한 눈싸움까지!?<br>※ 신규 직업이 추가되었습니다.<br>※ 스킨이 추가되었습니다.<br>※ 밸런스가 조정되었습니다."
+  },
+  "963067330": {
+    "verified": true,
+    "category": "컨텐츠 업데이트",
+    "short": "10주년 대규모 업데이트·기념 이벤트로 순위 반등",
+    "summary": "데브시스터즈가 서비스 10주년을 맞아 이용자가 직접 만든 쿠키로 달리는 '마이쿠키' 시스템, 특별 스토리 이벤트 '모든 용감한 우리들에게', 신규 쿠키 등을 담은 대규모 업데이트를 실시했고, 기념 이벤트 10종도 함께 진행했다. 관련 업계 보도에 따르면 이 업데이트와 오프라인 행사 효과로 앱스토어 순위가 크게 반등했으며, 10월 17일 70위에서 27일 7위까지 올랐다. 다만 기사 속 순위 수치는 구글 플레이 및 10월 기준이라 현재 32계단 상승(50위)과 기간이 정확히 일치하지 않으므로, 현재 차트 변동은 해당 업데이트 여파로 보는 것이 타당하다.",
+    "articles": [
+      {
+        "title": "데브 '쿠키런: 오븐 브레이크' 저력 여전하네~",
+        "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=407774"
+      },
+      {
+        "title": "데브시스터즈 '쿠키런: 오븐브레이크', 10주년 기념 대규모 업데이트",
+        "url": "https://zdnet.co.kr/view/?no=20261027162443"
+      },
+      {
+        "title": "'쿠키런: 오븐브레이크' 10주년 업데이트⋯직접 만든 쿠키로 달려",
+        "url": "https://m.etoday.co.kr/news/view/2640459"
+      },
+      {
+        "title": "‘쿠키런: 오븐브레이크’, 10주년 기념 업데이트 실시",
+        "url": "https://www.khgames.co.kr/news/articleView.html?idxno=309698"
+      }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ24WhcbNkr1vdbo0QM3vYOXFrotHM0A7FsDdv-rY0rdVl3BV5cTEHmJCICOyBBrEKFeAHyLkoUZRvUmty64wX50R--phU=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/Qd329g09OpiQmskDTi2FaU2E_464utVt-3W7szXRm_J8IkQT-XmQCP05tQzWP0yEcL-kFsWPbUfNy0crUuWYmQ=w400",
+      "https://play-lh.googleusercontent.com/2-AU9Wf1Y9kW0jxOD3XdKoBpa7QQHBCwig-H74jQCZhuKIj2bL03fvpuZii62N3nM_ax-ptGqFl_g-pS4xJQ6w=w400",
+      "https://play-lh.googleusercontent.com/kBvrzX5_bkHAGFrquPJep6ztT5SDyK1sYLn821_EyD4j0FmXtulHR6axfYBtXi6rrDSv7MxOEoP0S15MxRID7w=w400",
+      "https://play-lh.googleusercontent.com/kS4iHQ8HoeYwxl3RAmsgovjX6P4ry606eeXvS5cWsRrIfR0T2s1tevuNqk1IXZNL5jQde-niEQyqXoyVIsTlkXU=w400"
+    ],
+    "video": "https://www.youtube.com/embed/b69f2eFqmdU?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/pcsb/AEecphZ8yPXzh_L2LFLeghAW5sKkXlvahsNpa3PkBd_CPV4qoQc3UdrxGJV6evueYfUWAPSllS3DvicMdBTqCxHgpgXLAyQdWdAu=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.devsisters.gb&hl=ko&gl=kr",
+    "recentChanges": "**신규유저 특별 보상 이벤트 (~1/28)<br>쉽고 재밌는 국민 런게임!<br>수백 종의 귀여운 쿠키와 함께 즐겨요.<br><br>1. 요거트베리맛 쿠키 &amp; 크림먼지떨이 펫 출시!<br>부스러기 용병단의 유일한 현실주의자, 요거트베리맛 쿠키를 만나보세요!<br><br>2. 뱀파이어 성수 대소동 이벤트 OPEN!<br>성수를 찾아 뱀파이어의 성으로!<br>용병단은 얼렁뚱땅 경쟁 끝에 의뢰를 성공할 수 있을까요?!<br><br>3. 젤리를 뭉쳐뭉쳐 이벤트!<br>같은 젤리를 계속 모아 높은 점수를 달성하고<br>특별한 젤리스킨까지 획득해 보세요!<br><br>4. 신규 스킨 출시!<br>요거트베리맛 쿠키의 슈퍼에픽 스킨과<br>뱀파이어맛 쿠키의 에픽 스킨을 만나보세요!<br><br>5. 경건한 포도촛대 보물 출시!<br>수도원 곳곳을 밝히며 숨겨진 젤리를 찾아줍니다!<br><br>6. 쿠짱매치 이벤트 예정! (01월 06일 OPEN)<br>1:1의 최강자를 가려라! 쿠짱매치 개최!"
+  },
+  "1480616748": {
+    "verified": false,
+    "category": "컨텐츠 업데이트",
+    "short": "이번 세트 첫 주요 밸런스 패치로 메타 조정, 31위 상승",
+    "summary": "스토어 업데이트 내역에 따르면 이번 세트의 첫 번째 주요 밸런스 패치로 메타가 조정되어 상위 4위 진입을 노릴 수 있게 되었습니다. 검색으로 찾은 기사들은 과거 세트 출시나 이벤트 시기의 순위 변동을 다루며, 현재 App Store 31위 5계단 상승과 직접 연결되는 기사는 확인되지 않았습니다. 따라서 이 판단은 스토어 업데이트 내역에만 근거한 추정입니다.",
+    "articles": [],
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphasm_390golcDm_VbBA02oJtUIyhwN3iHulxqEwIrcWa8w1dMEyhH9UAMuBtRf7VK3r4bSH6ZFG5PtlrMBGK0Q25WzRiV7n=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZOJuV1nHFl6wUrKvxRCnuxAJVB3-GWMcGkwZA0RNnGXzpCa0Cv0Ma1j4CSm-KXyDy6c8kfM0r7Mx_ouqPgHZnZDOO4W_w=w400",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphamylvPrN2mSnulobzrE3bSo1MoTzvFxvy3p2YeYFbGqFwXWl61SQX5E2w1X9lDoUc3ZBxeiC9D4r3NykZoK4DyH_Lw_EE=w400",
+      "https://play-lh.googleusercontent.com/pcsb/AEecpha7AwMUf4bTZjP6g_RWn3GyDq4wAzLPfFIrEuEd12A4n9-tw15wXKwue_aH0sjxQUJgHYx-_f43QuNtRyPEyoX-aAJzASHW=w400",
+      "https://play-lh.googleusercontent.com/pcsb/AEecpha1RjomjEqt3MGRVgZSS-K4pDckRism8uK9uZj_MdpkVUEShBTgWcBIix1EMgKZm5BgIS1DidhlkxDMcor2Zrtp9fpp6Q=w400"
+    ],
+    "video": "https://www.youtube.com/embed/PjJKr0J8OUY?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/pcsb/AEecphaQWZ0jMdB_vmaYpYjTTHqzfLMs-pXn6heOP-I_DpoUNw3AsuVObT3Cl2qDeUZ3WxI_SIwOsBDMo9bSJbm1L_iFFRaG2v_F=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.riotgames.league.teamfighttactics&hl=ko&gl=kr",
+    "recentChanges": "이번 세트의 첫 번째 주요 밸런스 패치를 맞아, 최대한 다양한 밴드와 아티스트 그리고 사운드에 맞춰 춤추고 리듬을 타며 상위 4위에 오를 수 있도록 메타를 조정하고자 합니다.<br><br><br>자세한 내용은 전략적 팀 전투 웹사이트에서 확인해 보세요."
   },
   "1520354659": {
     "verified": true,
@@ -58,9 +111,22 @@
   "1585915174": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "크리스마스 테마 업데이트·신규 SSR·풀보이스 이벤트로 16계단 상승 추정",
-    "summary": "검색에서 이번 'A.C.P.U. HO HO HOLD IT!' 업데이트의 순위 상승을 직접 다룬 최신 기사를 찾지 못했다. 스토어 업데이트 내역 기준으로는 산타·루돌프 테마의 신규 SSR 브래디(산타 슈톨렌)와 키리(블라인드 루돌프), 풀 보이스 스토리 이벤트, 미니게임, 21일 출석 이벤트 등 대형 콘텐츠 업데이트가 상승 요인으로 추정된다. 다만 검색된 기사들은 3주년, 3.5주년, 4주년, 여름 업데이트 등 다른 시기의 성과를 다룬 것이라 이번 16계단 상승과 직접 연결되지 않아 근거로 사용하지 않았다.",
-    "articles": [],
+    "short": "겨울 업데이트(SSR 2종·A.C.P.U. 이벤트) 효과 추정, 기사 미확인",
+    "summary": "레벨 인피니트는 12월 3일 신규 SSR 니케 '브래디 : 산타 슈톨렌'과 '키리 : 블라인드 루돌프', 풀 보이스 스토리 이벤트 'A.C.P.U.! HO HO HOLD IT!', 미니게임, 21일 누적 로그인 이벤트 등을 포함한 겨울맞이 업데이트를 실시했다. 찾은 기사들은 이 업데이트의 콘텐츠 내용을 보도할 뿐, 16계단 순위 상승과 직접 연결하지 않았다. 순위 상승의 원인으로 이 업데이트를 꼽는 것은 스토어 업데이트 내역과 과거 업데이트 때 매출 순위가 오른 흐름을 근거로 한 추정이므로 검증되지 않았다.",
+    "articles": [
+      {
+        "title": "승리의 여신: 니케, 겨울 업데이트로 SSR 2종 추가",
+        "url": "https://www.inven.co.kr/webzine/news/?news=324125"
+      },
+      {
+        "title": "레벨인피니트 '승리의여신: 니케', 겨울맞이 대규모 업데이트 - ZDNet korea",
+        "url": "https://zdnet.co.kr/view/?no=20261203162400"
+      },
+      {
+        "title": "‘승리의 여신: 니케’ 겨울맞이 대규모 업데이트 < 유저PICK < 게임뉴스 < 게임 < 기사본문 - 아이러브PC방",
+        "url": "https://www.ilovepcbang.com/news/articleView.html?idxno=203957"
+      }
+    ],
     "icon": "https://play-lh.googleusercontent.com/JK5mejs0bVT_9613gCxNfCjRw_m3JiQ4wC8B8Kt471yu7ThFQazVkCLTfPZ81hnenft7ilaE-qSwVGpQT6sEFcY=w128",
     "screenshots": [
       "https://play-lh.googleusercontent.com/PWFd1henarfCGGcXLU2_Hs6w5kA8DCqqIyqJgSbwLuY1EaWRt4sU7HAAEuXZPS1ojIJ2w6uTfAj8F0FvlUmcEQ=w400",
@@ -76,8 +142,8 @@
   "1606549505": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "레벨 100개 추가와 '연구 센터' 구역 공개로 App Store 매출 5계단 상승(추정)",
-    "summary": "검색에서는 로얄 킹덤의 순위 상승 원인을 직접 다룬 최신 한국어 기사를 찾지 못했고, 확인된 자료는 순위 집계 페이지뿐이었다. 따라서 스토어 최근 업데이트 내역을 근거로 판단하면, 새 레벨 100개 추가와 새 구역 '연구 센터' 공개라는 콘텐츠 업데이트가 신규 유저 유입과 기존 유저 복귀를 늘렸을 가능성이 있다. 다만 이는 추정이며, 매출 이벤트나 프로모션 등 다른 요인의 영향은 확인되지 않았다.",
+    "short": "레벨 100개 추가·연구 센터 구역 개방 업데이트 추정",
+    "summary": "최신 한국어 기사에서 순위 상승 원인을 설명한 내용은 찾지 못했다. 검색된 모바일인덱스 순위 자료에는 앱스토어 매출 37위가 확인되지만, 상승 이유는 나와 있지 않았다. 따라서 스토어 업데이트 내역을 근거로 신규 레벨 100개와 새 구역 '연구 센터' 추가가 노출과 재방문을 늘렸을 가능성이 있다고 추정한다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaOt-kFflvNkdjnhpnIqrlNJauqHwVNsNk3dyfjWOZMtAxL3TwTp-LF4ScUQgYFR4jKvGmBdgR6olmsViNlOcFbrVb5YA=w128",
     "screenshots": [
@@ -177,6 +243,33 @@
     "storeUrl": "https://play.google.com/store/apps/details?id=com.smilegate.eclipse.stove.google&hl=ko&gl=kr",
     "recentChanges": ""
   },
+  "com.netmarble.sol": {
+    "verified": false,
+    "category": "기타",
+    "short": "최근 편의성 개선·버그 수정 외 확인된 상승 원인 없음",
+    "summary": "검색된 기사는 2026년 6월 18일 출시 직후 애플 앱스토어와 구글 플레이 매출 1위를 기록한 흥행을 다루며, 이용자가 서버 운영에 참여하는 '신권' 시스템과 출시 기념 이벤트가 주목받았다는 내용입니다. 다만 현재 12계단 상승(20위) 시점과 직접 연결되는 기사는 찾지 못했고, 7월 이후 기사도 순위 유지 정도만 다룹니다. 스토어 최근 업데이트 내역에는 편의성 개선과 버그 수정만 있어 이번 상승의 구체적 원인은 확정할 수 없습니다.",
+    "articles": [
+      {
+        "title": "넷마블, 신작 <SOL: enchant> 출시 하루도 채 되지 않아 양대마켓 매출 1위 기록",
+        "url": "https://www.hankyung.com/article/202606196146P"
+      },
+      {
+        "title": "'SOL: enchant' 구글 매출 1위 유지…솔: 인챈트, 흥행 속 완성도 선택",
+        "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=59566"
+      }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/eRGPrWXzheZvTiTRBDBuaysX8ptDH5xasKV8rzWmuEKA9WsXfftcybnz9zQB89Iiqx7WKa_naS_WK5DdT1KB=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/Q_WPB5n_YJhndJMeM80PZZXETsZ1H65stEb-0tqb0qjTDJihG0dC_7vInNiYWpj2aFRoFG-YANyn5vmyDNANDw=w400",
+      "https://play-lh.googleusercontent.com/h2w3yYrc6rdi-8Gu9wG60xRsQbUSa4HtNAexRXe2BBKpWfsvDrJjdyGi0SjcxQ4lkgGuS4pWEE5IcSMltxwG=w400",
+      "https://play-lh.googleusercontent.com/pS2s9W_yEa8WPaW2XL9xiRBgmInHL3En5KFTCHsWMQWvj9tkh8x6xX0TZrP3PWW_qY96t4BGKuZet_WllDrVHSk=w400",
+      "https://play-lh.googleusercontent.com/NuBRcM5QULJd2G_beY3nzFerZcZ5uh4y7NV0FvWZv7liAsOxiTpwpTS235r7UwUKPa2J3o9gPsKSNTLiyFDBcw=w400"
+    ],
+    "video": "https://www.youtube.com/embed/jRykO-HJfYM?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/6ofQa9bEo32HwiWemq43_oEC2Ql4ia54mhu_I5OX4tMUUWLGpmd4RiwJ_5bzoIS_3vKmJoMZ6XD5EqjJxunD=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.netmarble.sol&hl=ko&gl=kr",
+    "recentChanges": "- 편의성 개선<br>- 버그 수정"
+  },
   "6504389641": {
     "verified": true,
     "category": "컨텐츠 업데이트",
@@ -200,46 +293,11 @@
     "storeUrl": "https://play.google.com/store/apps/details?id=com.com2us.es.android.google.kr.normal&hl=ko&gl=kr",
     "recentChanges": "[신규 콘텐츠]<br>- 크리스마스 이벤트 던전 &#39;얼어붙은 성탄의 정원&#39; 오픈<br>- 의상 스킨 시스템 및 &#39;크리스마스 특별 의상 스킨&#39; 추가<br><br>[콘텐츠 확장 및 개선]<br>- &#39;무한의 탑&#39; 콘텐츠 확장<br>- &#39;시련의 전당&#39; 신규 시즌 오픈<br>- &#39;점령전&#39; 중 적대 판정 룰 개편<br><br>[편의성 및 기능 개선]<br>- 의상 액세서리 표시 및 숨기기 기능 추가<br>- 콘텐츠 현황판 길드 콘텐츠 일정 추가<br>- 서브 퀘스트 진행 현황 표시 추가<br><br>[버그 수정 및 개선]<br>- 일부 상황에서 게임이 종료되던 현상 수정<br>- 기타 확인된 오류 및 UI 표기 수정<br><br>여러분의 많은 관심과 기대 부탁드립니다."
   },
-  "com.netmarble.sol": {
-    "verified": true,
-    "category": "신규 오픈",
-    "short": "신작 출시 직후 Google 매출 1위 달성, 신권 시스템 인기",
-    "summary": "넷마블의 신작 MMORPG로 알트나인이 개발하고 넷마블이 서비스하며, 출시 후 약 22시간 만에 국내 양대 마켓 매출 1위에 올랐습니다. 이용자가 서버 운영 권한 일부를 얻는 '신권' 시스템이 차별점으로 꼽히며 초반 관심을 끌었습니다. 회사는 보스 드롭률 3배 상향과 서버별 첫 50레벨 달성자 보상 등 출시 기념 이벤트와 매출 1위 기념 우편 보상을 진행했습니다. 통신 3사 결제 프로모션도 매출 순위에 영향을 준 것으로 보도됐습니다.",
-    "articles": [
-      {
-        "title": "넷마블, 신작 <SOL: enchant> 출시 하루도 채 되지 않아 양대마켓 매출 1위 기록",
-        "url": "https://www.hankyung.com/article/202606196146P"
-      },
-      {
-        "title": "이유 있는 양대마켓 1위…넷마블 SOL:Enchant '신권'이 통했다",
-        "url": "https://www.coxnews.co.kr/news/articleView.html?idxno=5231"
-      },
-      {
-        "title": "넷마블 'SOL: enchant', 출시 22시간 만에 양대 마켓 매출 1위",
-        "url": "https://sports.news.nate.com/view/20260619n10554"
-      },
-      {
-        "title": "출시 첫날 양대 마켓 1위...넷마블 'SOL: enchant' 흥행 청신호",
-        "url": "https://www.joongangenews.com/news/articleView.html?idxno=526966"
-      }
-    ],
-    "icon": "https://play-lh.googleusercontent.com/eRGPrWXzheZvTiTRBDBuaysX8ptDH5xasKV8rzWmuEKA9WsXfftcybnz9zQB89Iiqx7WKa_naS_WK5DdT1KB=w128",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/Q_WPB5n_YJhndJMeM80PZZXETsZ1H65stEb-0tqb0qjTDJihG0dC_7vInNiYWpj2aFRoFG-YANyn5vmyDNANDw=w400",
-      "https://play-lh.googleusercontent.com/h2w3yYrc6rdi-8Gu9wG60xRsQbUSa4HtNAexRXe2BBKpWfsvDrJjdyGi0SjcxQ4lkgGuS4pWEE5IcSMltxwG=w400",
-      "https://play-lh.googleusercontent.com/pS2s9W_yEa8WPaW2XL9xiRBgmInHL3En5KFTCHsWMQWvj9tkh8x6xX0TZrP3PWW_qY96t4BGKuZet_WllDrVHSk=w400",
-      "https://play-lh.googleusercontent.com/NuBRcM5QULJd2G_beY3nzFerZcZ5uh4y7NV0FvWZv7liAsOxiTpwpTS235r7UwUKPa2J3o9gPsKSNTLiyFDBcw=w400"
-    ],
-    "video": "https://www.youtube.com/embed/jRykO-HJfYM?vq=large&rel=0&autohide=1&showinfo=0",
-    "videoImage": "https://play-lh.googleusercontent.com/6ofQa9bEo32HwiWemq43_oEC2Ql4ia54mhu_I5OX4tMUUWLGpmd4RiwJ_5bzoIS_3vKmJoMZ6XD5EqjJxunD=w480",
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.netmarble.sol&hl=ko&gl=kr",
-    "recentChanges": "- 편의성 개선<br>- 버그 수정"
-  },
   "6776891493": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "펫·크리스마스 이벤트·신규 영웅 추가 등 업데이트로 상승 추정",
-    "summary": "검색에서 이 게임의 7계단 상승 원인을 직접 다룬 한국어 기사를 찾지 못했다. 대신 확인된 스토어 업데이트 내역에는 펫 콘텐츠, 크리스마스 이벤트, 신규 스킬 및 영웅, 숙제 도우미, 기존 콘텐츠 확장이 포함되어 있어, 연말 이벤트와 콘텐츠 추가가 매출 순위 상승의 유력한 배경으로 보인다. 다만 이는 업데이트 내역에 근거한 추정이므로 기사로 검증된 사실이 아니다.",
+    "short": "펫·크리스마스 이벤트·신규 영웅 등 업데이트 반영, 추정",
+    "summary": "검색에서는 이 게임의 순위 상승을 직접 다룬 한국어 기사를 찾지 못했다. 스토어 업데이트 내역에는 펫 콘텐츠, 크리스마스 이벤트, 신규 스킬과 영웅, 숙제 도우미, 기존 콘텐츠 확장이 담겨 있어 연말 시즌에 콘텐츠가 보강된 상태로 볼 수 있다. 다만 이는 업데이트 내역에 근거한 추정이며, 매출 상승과 업데이트의 인과관계는 확인되지 않았다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/kT-XLUyO3crdy2KpBXK9wDkrw-o_LtxMTUZ-udm0mqrJ0yRhRxwWhfY0vUEFtb8JLp8GcpX1DG3WGWp5psVwsFE=w128",
     "screenshots": [
@@ -253,28 +311,11 @@
     "storeUrl": "https://play.google.com/store/apps/details?id=com.ryonggame.dragonknightidle&hl=ko&gl=kr",
     "recentChanges": "스테이지 확장<br>1. 펫 콘텐츠 추가<br>2. 크리스마스 이벤트 추가<br>3. 신규 스킬 및 영웅 추가<br>4. 숙제 도우미 추가<br>5. 기존 콘텐츠 확장"
   },
-  "com.wlxq.kr.gp": {
-    "verified": false,
-    "category": "기타",
-    "short": "기사 미확인; 12/10 UX 최적화 업데이트 외 원인 불명",
-    "summary": "순위 상승을 직접 다룬 최신 한국어 기사는 찾지 못했다. 스토어 업데이트 내역(recentChanges)에는 사용자 경험 최적화만 기록되어 있어 이를 근거로 보면 상승 원인은 기타로 분류된다. 검색된 자료 중에는 2026년 12월 기준 오픈 기념 쿠폰 등 신규 출시 관련 이벤트 안내가 있으나, 이것이 이번 순위 변동과 직접 연결된다는 근거는 확인되지 않아 추측으로 남긴다.",
-    "articles": [],
-    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYUgBpPOqmmzs4ouJfAjfo7iFdv_iA57SO5oydX1378X1YAVREppjVI84w-l1dI34XBpBSqj_GWTGw_lBZjZNjbC3Ryzw5A=w128",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/pcsb/AEecphY5gT6elOjHpQbONBl2ol7GXfwPE8Mr39LEbuYC0wWFevcyP3e64emF_Of3kHMWW8BHr1EMuEwsPAGNZDRkLoQDN2n9bcE=w400",
-      "https://play-lh.googleusercontent.com/WQApLSFs8oJVjS_T0V_aaHKdRMDPpAHkaBZbYJtU9UwNAq3Ibzmb43cbyODQUZgTU5J1RYl3l75Ooei6n3XU=w400",
-      "https://play-lh.googleusercontent.com/X2YL6pQVSSSXpK5uIOB3ubcoaHkp42s8k4suytYQhn39Brq2K0G_U6SBOhVZhPVlOPdJxjzhTRNaKk4Y8Jqa=w400",
-      "https://play-lh.googleusercontent.com/HO9gqZmBPplcEV_lUS9izzIaMEOfWOxSFXh0Bod1IewiqsLD_NaiA0WwHYjTCC9aOni2varyFXAF93IllnkJ8Q=w400"
-    ],
-    "video": null,
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.wlxq.kr.gp&hl=ko&gl=kr",
-    "recentChanges": "사용자 경험 최적화"
-  },
   "6503603603": {
     "verified": false,
     "category": "기타",
-    "short": "기사 미확인, 스토어 공지만으로는 상승 원인 특정 불가",
-    "summary": "한국어 기사는 검색되지 않았고, 확인된 자료는 앱스토어 버전 기록과 공식 소개문뿐입니다. 버전 기록에는 매 업데이트마다 같은 문구가 반복되어 있어 구체적인 상승 동력을 알 수 없습니다. 45위 상승은 이벤트나 업데이트 효과로 추정될 수 있으나, 확인된 근거가 없어 검증되지 않은 상태입니다.",
+    "short": "구체적 원인 미확인, 업데이트 문구만 확인됨",
+    "summary": "한국어 기사에서 이번 6계단 상승의 직접 원인을 설명한 자료는 찾지 못했다. 스토어 최근 업데이트 내역은 '신나는 이벤트가 계속되니, 기대해 주세요!'라는 일반 문구뿐이라 이벤트 종류나 매출 효과를 특정할 수 없다. 외부 순위 집계에서는 2026년 5~8월 월간 순위가 46위→44위→42위로 오른 기록이 있으나, 이 자료만으로 이번 상승의 원인을 단정할 수 없다. 따라서 원인은 추측으로 확정하지 않고 '기타'로 둔다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/uVjVMEJrhT-xRoUtKIUj8tOVSbCWw4IsRHaTDYICRNjQycUj6SucVpeoAPiNZWeJ5JuzIt_ZZRo1X1pW6XJFAQE=w128",
     "screenshots": [
@@ -287,39 +328,21 @@
     "storeUrl": "https://play.google.com/store/apps/details?id=com.cedargames.mysterytown&hl=ko&gl=kr",
     "recentChanges": "신나는 이벤트가 계속되니, 기대해 주세요!"
   },
-  "com.multicastgames.butcher": {
+  "com.wlxq.kr.gp": {
     "verified": false,
-    "category": "컨텐츠 업데이트",
-    "short": "2.2 업데이트 토너먼트·신규 리그 추정(기사 미확인)",
-    "summary": "순위 상승을 직접 설명한 한국어 기사는 찾지 못했다. 스토어 기록상 2.2 업데이트(2026-12-26 기준)에서 이벤트가 실시간 플레이어 대항 토너먼트로 바뀌고 마스터·그랜드마스터 리그가 추가됐으며, 안정적인 서버와 클라우드 저장 개선도 포함됐다. 다만 제공된 recentChanges 항목(기술 업데이트, 다듬기, 서버 안정성, 플레이어 프로필)과 완전히 일치하지 않고, 순위 상승과의 인과관계는 확인되지 않아 추정이다.",
+    "category": "신규 오픈",
+    "short": "12월 출시 직후 오픈 기념 쿠폰 운영, 기사 미확인",
+    "summary": "최신 한국어 뉴스 기사는 찾지 못했고, 순위 상승을 직접 설명하는 보도는 확인되지 않았습니다. 스토어 기록상 앱스토어 기준 2026년 12월 11일 출시로 표기되어 있고, 공략 블로그에는 오픈 기념과 디펜스 기념 쿠폰 12종이 소개되어 있어 출시 초기 유저 유입이 상승 요인일 가능성이 있습니다. 다만 구글 플레이 최신 업데이트(1.1.2, 12월 10일)의 내용은 '사용자 경험 최적화'뿐이고, 출시일 기록도 자료마다 달라(11월 3일·24일 기록 존재) 추정에 그칩니다.",
     "articles": [],
-    "icon": "https://play-lh.googleusercontent.com/M-UK0n-uJBVdk-DNQHbo1-3epaTzVjWeynD-sfo_lJ56i-zpOYVDF9vX78UPrfgfTI0AMiSzIiB_Z3hGoZtFlA=w128",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYUgBpPOqmmzs4ouJfAjfo7iFdv_iA57SO5oydX1378X1YAVREppjVI84w-l1dI34XBpBSqj_GWTGw_lBZjZNjbC3Ryzw5A=w128",
     "screenshots": [
-      "https://play-lh.googleusercontent.com/fUmJaulANVd8lSMKKIhZoPwjwZMpHMOiooYb95dZzMijBlpVto8C4YBm48IO-6aO8vQtb1gOSCSrPKnA2-cazw=w400",
-      "https://play-lh.googleusercontent.com/voqmKwuCFZHMnxfofXeNybqsjXNE65aezfyGtBn023m87siaD-Y_-d81WwFEBkNiMZVw5Rp8cQpZWlLLYODOCA=w400",
-      "https://play-lh.googleusercontent.com/Z1Eclz6q0qz5bcLsk08t5U_2KOAkkkCJit6R_xNpRBXwf9WwVqCGBFoLB_W48iKQzao8oL88n_RgYsE4gagedw=w400",
-      "https://play-lh.googleusercontent.com/9bvkA4vi1QBy3VXOazvzpGz4qynEdpkhnr1PxWRSNyRvDz84UItTirBBSTGQ6YTGeGD8KFqJdaePhCVIt9PRgVU=w400"
+      "https://play-lh.googleusercontent.com/pcsb/AEecphY5gT6elOjHpQbONBl2ol7GXfwPE8Mr39LEbuYC0wWFevcyP3e64emF_Of3kHMWW8BHr1EMuEwsPAGNZDRkLoQDN2n9bcE=w400",
+      "https://play-lh.googleusercontent.com/WQApLSFs8oJVjS_T0V_aaHKdRMDPpAHkaBZbYJtU9UwNAq3Ibzmb43cbyODQUZgTU5J1RYl3l75Ooei6n3XU=w400",
+      "https://play-lh.googleusercontent.com/X2YL6pQVSSSXpK5uIOB3ubcoaHkp42s8k4suytYQhn39Brq2K0G_U6SBOhVZhPVlOPdJxjzhTRNaKk4Y8Jqa=w400",
+      "https://play-lh.googleusercontent.com/HO9gqZmBPplcEV_lUS9izzIaMEOfWOxSFXh0Bod1IewiqsLD_NaiA0WwHYjTCC9aOni2varyFXAF93IllnkJ8Q=w400"
     ],
     "video": null,
-    "videoImage": "https://play-lh.googleusercontent.com/iuAnqEEpoXy9HNMKE9FbJp4U5eLrmHJYyi-9Fpinz1FZQ7xtCtfO-ww7AV_PQ8m8zy4-4-lkBWTOabL7nrdkvg=w480",
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=ko&gl=kr",
-    "recentChanges": "일부 기술 업데이트, 다듬기, 서버 안정성, 플레이어 프로필"
-  },
-  "com.hollywood.merge": {
-    "verified": false,
-    "category": "컨텐츠 업데이트",
-    "short": "81챕터 스토리 오픈 등 콘텐츠 업데이트 영향 추정",
-    "summary": "순위 상승 원인을 직접 다룬 최신 한국어 기사는 찾지 못했다. 스토어 업데이트 내역에서 가장 눈에 띄는 것은 81챕터 전격 오픈이며, 이는 콘텐츠 업데이트로 신규 유입이나 매출 상승을 설명할 수 있는 요인이다. 다만 1월 1일 새해 패스, 1월 2일 클래식 연주회 등 예정된 이벤트의 효과는 아직 반영되지 않았을 가능성이 있어, 이는 추정일 뿐 검증되지 않았다.",
-    "articles": [],
-    "icon": "https://play-lh.googleusercontent.com/5mzN7_uKeXNnloF-zlXGxiwKuepToEdRwbFUK_aQqk7ORLUGPsMwQK__J9IL9DBMWty-zuLvZ4FYHikK2xCttIw=w128",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/X5PllwwAMYMPHsUYM0770lBfDm12tyJrcueKmTZBs-4upwamZNAxTKpdNnLRTgDBjwJ0H04D1-Bija0FoJqzow=w400",
-      "https://play-lh.googleusercontent.com/jysFxq8I_K4YzJB6NW52dL4kOZrfU-dTRMqN6M43-09M0NI8TNN42H4bcalN-9zBRGlRTYSfe21jtqA3PiQ3Lw=w400",
-      "https://play-lh.googleusercontent.com/PegW3xASOHTOl1Gx_ZihRb5PdByhWTxge6f-kA29-SSIlFs_yO1BHNtP5T5jW5mWsQ7n-DccyYWLJ9bgvgd-Ktc=w400",
-      "https://play-lh.googleusercontent.com/BA0FBI-neLjUOGaGh525_nmjCQXSMSdspMa1kBkWvaCkdtBK0WxR7PrRIcwalk2roywjz-WGBooQLGY8fNm04us=w400"
-    ],
-    "video": null,
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.hollywood.merge&hl=ko&gl=kr",
-    "recentChanges": "지금 업데이트하고 새로운 기능을 만나보세요!<br>- 81챕터 전격 오픈! 사진 한 장이 불러온 거대한 스캔들<br>- 새해 패스가 1월 1일에 오픈됩니다. 깜짝 미션과 보상을 해제해 보세요!<br>- 1월 2일 오픈하는 클래식 연주회에서 함께 아름다운 선율을 즐겨보세요!<br>- 새로운 큐티 펫 챌린지가 1월 4일에 시작됩니다. 어서 랙돌을 집으로 데려가세요!<br>- 1월 10일에 시작되는 버블 타임에서 쉽고 편안한 시간을 즐겨보세요!"
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.wlxq.kr.gp&hl=ko&gl=kr",
+    "recentChanges": "사용자 경험 최적화"
   }
 }

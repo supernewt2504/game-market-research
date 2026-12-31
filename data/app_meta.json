@@ -13633,5 +13633,12 @@
     "country": null,
     "source": "kr-onestore",
     "title": "캐슬브레이커"
+  },
+  "puzzle.color.pixel.bus": {
+    "released": "2026.11.17",
+    "developer": "kiwilab",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZy4vLDDr_ORjap0zZE4ari1xn4TJYZlRNGbKx2j9fS5077cB4VIGQ0i20s-by2n6ZeS_p4oFN1-vamu7_xZ8WiTa11bgY=w48",
+    "source": "google"
   }
 }
