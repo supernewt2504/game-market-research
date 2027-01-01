@@ -90,6 +90,13 @@
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/0a/b0/d60ab0df-b6ee-9ccd-c61a-a45dd256543f/AppIcon-kr-1x_U007epad-0-1-85-220-0.png/100x100bb.jpg",
     "source": "apple"
   },
+  "852912420": {
+    "released": "2014.04.24",
+    "developer": "Com2uS Corp.",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/31/a4/0831a4a3-3b22-628b-7b44-99215646d2bd/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
   "870442795": {
     "released": "2018.01.11",
     "developer": "SUD Inc.",
@@ -7399,7 +7406,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202309/19/SE202309190100558060062416/0000771889/ko/img/original/0000771889_DP000101_20230919162252.png",
     "released": "2023.09.21",
     "developer": "joynplay",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "좀비약국 : 좀비 힐링 타이쿤"
   },
@@ -13640,5 +13647,105 @@
     "country": null,
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZy4vLDDr_ORjap0zZE4ari1xn4TJYZlRNGbKx2j9fS5077cB4VIGQ0i20s-by2n6ZeS_p4oFN1-vamu7_xZ8WiTa11bgY=w48",
     "source": "google"
+  },
+  "com.max.maxclassic": {
+    "released": "2026.12.09",
+    "developer": "K8GAMES",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/eJc9T3IivOLrBQHH7dF3K297AGOUkHQA1JT2Jlw67hKqvmSeJ3weDqmi_vi-DV9F_vgtKz1Qc40W6TcAAtDO=w48",
+    "source": "google"
+  },
+  "com.color.block.jam.games": {
+    "released": "2026.02.12",
+    "developer": "NewGen Studio LLC",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZZuQ_yReiqBKb6MWU5-6EpamReDRmsj5J-ZBQA72R6KOD3VAtatfydLDbPyErZhseMwnXJ0v-Jll8arzdsCbmztXj6lQ=w48",
+    "source": "google"
+  },
+  "com.standegg.castledefense": {
+    "released": "2026.12.17",
+    "developer": "StandEgg Co., Ltd.",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbspEh_ULyXPcMRIpS2s5iD9cY8YnR1_yHEm9LX3ardkyjRz3z5_2DH89kBEM8R9mJAdDL7Jayx3o6TmSJhQ6k-AD-AE10=w48",
+    "source": "google"
+  },
+  "6850672311": {
+    "released": "2026.12.24",
+    "developer": "Sukhtumur Narantuya",
+    "country": "MN",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/09/52/4609526f-7635-b5fb-cfb1-879a67bbc896/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6756511024": {
+    "released": "2025.12.22",
+    "developer": "Mitsuaki Itasaka",
+    "country": "JP",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/2e/c5/7e2ec5cd-d463-8194-0aae-fa57dc87b9da/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6784592347": {
+    "released": "2026.07.10",
+    "developer": "Neptune Company",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/8d/8d/618d8dd4-22bc-f148-07ed-0f14054d8e42/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:삼국지pk": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/25/IF1423499941320130701113434/0000649359/ko/img/original/0000649359_20261225154041.png",
+    "released": "2014.01.17",
+    "developer": "이펀 컴퍼니 리미티드",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "삼국지PK"
+  },
+  "one:스카이어비스15": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/22/SE201910231622326720048578/0001015169/ko/img/original/0001015169_20261222164219.png",
+    "released": "2026.12.31",
+    "developer": "Tenfool",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "스카이 어비스(15)"
+  },
+  "one:욕망의소녀들reborn": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_F20_95/data12/android/202612/11/SE202507311214219820066984/0001012941/ko/img/original/0001012941_20261211121820.jpg",
+    "released": "2026.12.31",
+    "developer": "Theplayplus",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "욕망의 소녀들: REBORN"
+  },
+  "one:그림자잡기방치형rpg": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/30/SE202610191838572650071113/0001015701/ko/img/original/0001015701_20261230152726.png",
+    "released": "2026.12.23",
+    "developer": "123dlagywns",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "그림자잡기 : 방치형 RPG"
+  },
+  "one:애쉬라인외계군단타워디펜스": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/29/SE202612141325306210073010/0001016484/ko/img/original/0001016484_20261229194019.png",
+    "released": "2026.12.30",
+    "developer": "verygoodgames",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "애쉬라인: 외계 군단 타워 디펜스"
+  },
+  "one:l": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202602/05/SE201604221611130650009487/0001004266/ko/img/original/0001004266_20260205114158.png",
+    "released": "2026.02.06",
+    "developer": "",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "ー=・==--L"
+  },
+  "one:ashainitifitiii": {
+    "icon": "https://play-lh.googleusercontent.com/CisldqRm34xs-I8CZ807NMas_wn5Ofa2loGQ203s4GBYus6Bwbp-EqRQRIly3XBcakiCOki64QYopqwxlVYqlw=w48",
+    "developer": "W12 EVO",
+    "country": null,
+    "released": "2019.03.30",
+    "url": "https://play.google.com/store/apps/details?id=br.com.w12.evobeta&hl=ko&gl=kr",
+    "appId": "br.com.w12.evobeta",
+    "source": "kr-google-match",
+    "title": "Fiti"
   }
 }
