@@ -1,10 +1,23 @@
 {
   "848091833": {
-    "verified": false,
+    "verified": true,
     "category": "컨텐츠 업데이트",
-    "short": "16.0.0 친구초대·진화 4형태·본능 추가로 매출 상승 추정",
-    "summary": "최근 스토어 업데이트 16.0.0에서 친구 초대 기능과 양쪽 보상 미션이 추가되었고, 일부 캐릭터에 제4형태 진화와 본능·초본능이 더해졌다. 레전드 스토리 새 맵과 고난이도 스테이지 해방, 유저 랭크 보상, 냥콤보도 함께 들어가 신규·복귀 유저 유입과 과금 동기가 늘었을 가능성이 있다. 다만 App Store 매출 순위 상승을 직접 설명하는 최신 기사는 찾지 못해 업데이트 내역을 근거로 한 추정이다.",
-    "articles": [],
+    "short": "16.0 업데이트(친구 초대·신규 진화/본능·냥콤보) 출시 후 상승",
+    "summary": "16.0 업데이트에 친구 초대 기능이 새로 추가되어, 초대 코드 입력 후 전용 미션을 완료하면 양쪽이 보상을 받는 구조가 소개되었습니다. 같은 업데이트에서 일부 캐릭터의 제4형태 진화, 본능·초본능, 새 맵과 레전드 스테이지 고난이도 해방, 냥콤보가 추가되었습니다. 다만 기사들은 순위 상승을 직접 언급하지 않으므로, 업데이트 시점과 순위 상승의 연관성은 시기상의 추론입니다.",
+    "articles": [
+      {
+        "title": "냥코 대전쟁 16.0 친구 초대 캠페인 완전 공략",
+        "url": "https://vortexgaming.io/ja/postdetail/1361875"
+      },
+      {
+        "title": "냥코 대전쟁 16.1 버전 신규 4형태 및 초월 능력 예측",
+        "url": "https://vortexgaming.io/postdetail/1362866"
+      },
+      {
+        "title": "친구 이벤 정리글 - 냥코대전쟁 채널",
+        "url": "https://arca.live/b/nyanko/191571527"
+      }
+    ],
     "icon": "https://play-lh.googleusercontent.com/zWr_DqNTx3s9JnvARIkAv4_putVB35TpXp0RaTYFpUTvgrYUxgJ8wOdlDwU_zJZ4MDH0J93zbr6HPPaGId19lQ=w128",
     "screenshots": [
       "https://play-lh.googleusercontent.com/pcsb/AEecphbAveo3LO_h69pOnHwRYZMiW4705bc6OH3-y2QWYfWGqB-NyBBlB_vgyk3f4RTydxjyoW8AwpP72uzdZgaaE39vMeJ-3w=w400",
@@ -20,8 +33,8 @@
   "1117270703": {
     "verified": false,
     "category": "기타",
-    "short": "스토어 데이터 업데이트 외 원인 미확인, 추정 불가",
-    "summary": "최신 한국어 기사에서 이 게임의 32계단 상승 원인을 직접 다룬 내용을 찾지 못했다. 검색된 자료는 순위 집계 페이지와 일본 매출 집계 기사 정도이며, 이들은 상승 사유를 설명하지 않는다. 스토어 최근 업데이트 내역은 게임 내 데이터 업데이트와 오류 수정뿐이라 구체적 이벤트나 콘텐츠를 특정할 수 없다. 따라서 원인은 확정하지 못했고, 추가 확인이 필요하다.",
+    "short": "한국어 기사 미확인, 스토어 업데이트 내역상 뚜렷한 원인 없음",
+    "summary": "한국어 기사 검색에서는 이 순위 상승을 직접 설명하는 기사를 찾지 못했다. 찾은 자료는 일본어 매체 위주였으며, 2026년 하반기 일본 매출 1위, 7월 월간 매출 최고치 등 서비스 전반의 호조를 다룬 내용이었다. 제공된 스토어 업데이트 내역은 '게임 내 각종 데이터 업데이트'와 오류 수정뿐이라 상승 원인을 특정할 근거가 없다. 다만 2026년 12월 17일 시작된 Festive Season 캠페인(2027년 1월 14일까지)이 시기상 상승과 맞물릴 수 있으나, 이는 추정이므로 확인되지 않은 가설로만 취급해야 한다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/jn-jaGEFUPiu0dBP9O6PjiRk-BCwFFLm0RdeOjLH-qLYjhHJlzNBMgl3Sah24htajj67_fdve-DzGsqmMUx1tqQ=w128",
     "screenshots": [
@@ -76,8 +89,8 @@
   "1273957743": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "신규 클래스 출시 추정 (기사 미확인, 스토어 업데이트 기준)",
-    "summary": "이번 26계단 상승의 직접 근거가 되는 최신 기사는 찾지 못했다. 검색된 기사들은 과거 주차(2024년 10월 아이콘 매치 클래스 출시, 2025년 2월 밸런타인데이 프로모션과 24UCL 클래스 출시)의 상승 사례로, 이번 순위 변동과는 직접 연결되지 않는다. 따라서 스토어 최근 업데이트 내역의 신규 클래스 출시를 근거로 컨텐츠 업데이트에 따른 상승으로 추정할 수 있으나 검증되지 않은 판단이다. 정확한 원인은 해당 기간의 이벤트나 프로모션 공지를 추가로 확인해야 한다.",
+    "short": "신규 클래스 출시 추정, 버그 수정 병행(기사 미확인)",
+    "summary": "이번 27계단 상승(현재 17위)을 직접 다룬 최신 한국어 기사는 찾지 못했다. 스토어 업데이트 내역에 신규 클래스 출시가 있어 이것이 상승 요인일 가능성이 있지만, 이는 추정이며 검증되지 않았다. 검색된 기사는 2024~2025년의 다른 시기 순위 상승을 다룬 것이라 이번 건의 근거로 쓰지 않았다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/7Qd9rIuWR2S_X6sUQ9MXMUahaxcI0q0J_EyxBpodBgYLedWqyXZnDihA_J5HV928vo-DaQtNJHD2MmyYdPEd=w128",
     "screenshots": [
@@ -94,19 +107,55 @@
   "1347780764": {
     "verified": false,
     "category": "기타",
-    "short": "상승 원인 기사 미확인, 스토어 내역은 타 앱(Tasker)",
-    "summary": "검색으로는 제5인격의 App Store 매출 순위 32계단 상승 원인을 직접 설명하는 최신 한국어 기사를 찾지 못했다. 제공된 recentChanges는 Tasker 앱의 업데이트 내역(Scenes V2, Material Symbols 아이콘 등)이라 Identity V와 무관하므로 근거로 쓸 수 없다. 따라서 상승 원인은 확인되지 않았으며, 신규 오픈이나 이벤트 등의 판단은 추가 자료가 필요하다.",
+    "short": "최근 기사 미확인, 순위 상승 원인 판단 보류",
+    "summary": "최신 한국어 기사에서 30계단 상승의 직접 원인을 확인하지 못했다. 검색된 제5인격 관련 기사들은 과거 업데이트나 콜라보 정보였고 이번 순위 변동과 연결되는 근거가 없었다. 모바일인덱스의 2026-12-31 기준 순위 자료에는 App Store 매출 순위에 Identity V -제5인격이 포함되어 있으나 순위 변동 원인은 담겨 있지 않다. 제공된 recentChanges 자료가 없어 원인을 단정할 수 없으므로 추가 확인이 필요하다.",
     "articles": [],
-    "icon": "https://play-lh.googleusercontent.com/wjXpkVLT-LAzfcYOfhH0hF8ghU79nDHtqVLxBNmWOQJ2ghb4pgp_IBNfGdCTw-aQgh3WwA3Gp1k8Y4waZkGobmA=w128",
+    "icon": "https://play-lh.googleusercontent.com/yHi59jmO_lVamcyJ1i3rM1_E8bAiAspShnGjjURq05ipQQSUksO3QVEsXTegRSqul038-4YNA7O644XAcx251Q=w128",
     "screenshots": [
-      "https://play-lh.googleusercontent.com/pcsb/AEecphaA9xAUvPfeszG30d4jMbL6ssOySp5xnBGLtUxCvyMJqrNOxIJAFuvLWqIYCOqhcZ2uCJOFYd4LR2CcCWr38mwJSVuW0Q=w400",
-      "https://play-lh.googleusercontent.com/pcsb/AEecphYPrny96oOxtLGl6SMAgYe2pNCOBiuX00yk45ouqkMB2loOCNK8FxTqs2Xlk4qMMDwAkDwgwRGLFS2cJn5345oWH3uJkQ=w400",
-      "https://play-lh.googleusercontent.com/pcsb/AEecphZ7g3gvh9IxLkujbhTS5mH_3pEfGhAFM139QU0Rr4rn_Zl3OZQ1zwkSl9MQHEf42FTkZPv9SyO-DNFuNaBC9Tq4vMScras=w400",
-      "https://play-lh.googleusercontent.com/pcsb/AEecphaVNt7gtT83ZOJMahIcxkNj9lz1ak1BHh40On4K9MEDGHwfeiLfspNfE201e2A064xjdViHg_teu95Mucq_P6F5jivm2pcX=w400"
+      "https://play-lh.googleusercontent.com/5w0887KEi7ungil8n8JLXjzJ_uk5ymAx56_hdrDkOj57PjltX4XqlJqofNOGKu4zwe2yvWBZ-xzmecx-6st42w=w400",
+      "https://play-lh.googleusercontent.com/MkqNHIIApT6gBjD6sR7gvaVeSpvieIIPTusYS4a2JSLiAbdoj3MiT41rB1mem3-wKgxsU0PzJu7AnQxr2_Q24yY=w400",
+      "https://play-lh.googleusercontent.com/sPAfBpG565P2ca3o003mer1-2ENw8YpkToz3dTkpgenimmjODWEADRCQiWnonsXLu6KZW0P-EP1tIbrPK0Lo=w400",
+      "https://play-lh.googleusercontent.com/UZRfnmB7gO-1Gxn3-ZRDmVSKU_D8imNfANVG1YM-47ymHEKUkT8QXt4RDDxdjlfT3e8IPyr1IVAYNXNuIbBg=w400"
     ],
-    "video": null,
-    "storeUrl": "https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm&hl=ko&gl=kr",
-    "recentChanges": "Release Video: https://youtu.be/85o_t117Aqc<br>Comment/More: https://bit.ly/tasker6_7_comment<br>- Scenes V2: Fully custom UI that fits any screen!<br>- New Main Screen UI preview: projects, tags &amp; search!<br>- Write JSON natively in Tasker actions!<br>- 3000+ Material Symbols icons everywhere!<br>- App Factory is back: export to real Android apps!"
+    "video": "https://www.youtube.com/embed/akgc_2xIdMw?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/YY6TNgNW4DfgqQ2VKuyHxGnDjXwYolSD9G83ZQK999LKAhB3mdQUQbGu3JEELWH57dkYYYNlvnMIZN36pYASLQM=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.instagram.android&hl=ko&gl=kr",
+    "recentChanges": ""
+  },
+  "1441742921": {
+    "verified": true,
+    "category": "컨텐츠 업데이트",
+    "short": "시즌3 '용의 피' 업데이트로 신규 스토리·글란 지역 공개 후 상승",
+    "summary": "12월 17일 시즌3 '용의 피' 업데이트에서 메인 스토리 여신강림 6장과 신규 지역 글란이 추가됐고, 반복 사냥 부담을 줄이는 편의성 개편도 함께 이뤄졌다. 업데이트 전후로 앱스토어 매출 순위가 44위에서 2위까지 올랐다가 24위로 내려왔으며, 주간 통합 순위는 55위에서 29위로 상승했다. 여기에 고대룬·원형룬 같은 새 성장 요소, 레벨 건너뛰기 이벤트, 겨울 시즌 패키지가 맞물리며 매출 반등을 이끈 것으로 보도됐다.",
+    "articles": [
+      {
+        "title": "넥슨 '마비노기 모바일', 시즌3 일주일…이용자 수-매출 순위 '반등' - ZDNet korea",
+        "url": "https://zdnet.co.kr/view/?no=20261224100836"
+      },
+      {
+        "title": "카카오게임즈 ‘도깨비의세계’ 3주 만에 통합 1위, ‘제우스’ 2위 추격 - 게임뷰",
+        "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63462"
+      },
+      {
+        "title": "넥슨 '마비노기 모바일', 시즌3 '용의 피' 17일 업데이트…메인 스토리 여신강림 6장 개막 - IT Times",
+        "url": "https://www.ittimes.com/news/articleView.html?idxno=88507"
+      },
+      {
+        "title": "마비노기 모바일, 시즌3 ‘용의 피’ 업데이트 실시 - PNN",
+        "url": "https://www.ipnn.co.kr/news/articleView.html?idxno=418701"
+      }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpharz9Kv5SNysOs1fBRrvXgemPSuCbODaFlfZOwQF4Azf0oomVaLIFrlADu0cux5WVt-HM09F9Ykec4NL9TFXyfk8oXfSpQ=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYxaoHXrtl-5ihbm2V_ScTu_c2OiSCit04QWq4R8_gYIzOsjaojBwyHe68tBPw0f3L0-JnYrl9FlIFu_R4tWZmiQAMd4g=w400",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZ0ukozXRIiyikugT3BcJQTFOALaWsyP-UOqRGOHCnbVofvBCxTPcpxbTjW4gTjjFb_CKoVd9Y_vkHWuLo94gzRoxjDVYrY=w400",
+      "https://play-lh.googleusercontent.com/sew4rZ_TIrwMbLTlaTwSNEnlfJ0qFkTA5ZqzEBS5kDs7hHcvH-LGp_BOwjjgjgyE06MaVs2wgg1UJW63utxb=w400",
+      "https://play-lh.googleusercontent.com/Qhzemprj1dnZzW9P5-mx4v6A-4-TxBs4Jy_m1KfuIFC3eDgjH5u3PSBzjOopiQGGq7kVYc-OLLul_1t3760kdb8=w400"
+    ],
+    "video": "https://www.youtube.com/embed/3XbfWEWFE3o?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/sfKUkvanEhx91xP_kbDuRL80VIB_KH6s8Tw3YRFLOjFcJukIZRbxxYQlb2fDIr6pGeykGw6_3k_h_GAt0wcXXA=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.nexon.devcat.mm&hl=ko&gl=kr",
+    "recentChanges": "여신강림 6장: 엇갈린 맹세<br>- [지역] 신규 마을 글란<br>- [지역] 신규 사냥터 거인의 무덤 &amp; 필드 보스 아에라칸<br>- [지역] 신규 던전 서리 계곡 &amp; 페론 고분 심층<br>- [지역] 창백한 산 매우 어려움 난이도 추가<br>- [콘텐츠] 신규 룬 추가 (고대 룬 · 원형 룬 · 장신구 룬)<br>- [시스템] 시즌 스킬 확장<br>- [콘텐츠] 룬다 어비스 신규 구역<br>- [레이드] 적염의 군주: 크라테야<br>- [이벤트] 겨울 축제 이벤트<br>- [이벤트] 신규 &amp; 복귀 모험가 성장 지원 이벤트"
   },
   "1448979486": {
     "verified": true,
@@ -146,14 +195,9 @@
   "1471486284": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "패스 보너스 개편·랭킹 업무 추가 등 업데이트(추정)",
-    "summary": "순위 상승 원인을 직접 다룬 기사는 찾지 못했다. 최근 기사에는 길드전 대규모 개편으로 점령 도시가 8개에서 16개로 늘었다는 내용이 있지만, 앱 매출 순위와의 연관은 언급되지 않았다. 따라서 스토어 업데이트 내역의 패스 개편(가입 즉시 보너스 지급), 순위 상승 업무 추가, 신규 슬롯 Paws Cash 잭팟 등을 근거로 한 추정이며 확정되지 않았다.",
-    "articles": [
-      {
-        "title": "한게임포커, 경쟁 콘텐츠 ‘길드전’ 대규모 개편 업데이트",
-        "url": "https://www.ipnn.co.kr/news/articleView.html?idxno=418116"
-      }
-    ],
+    "short": "패스 개편·랭킹 업무·신규 슬롯 등 업데이트 효과(추정)",
+    "summary": "검색된 기사 중 현재 App Store 매출 35계단 상승 시점을 직접 다룬 자료는 찾지 못했다. 스토어 업데이트 내역상 패스 보너스 개편, 순위 경쟁을 더하는 랭킹 업무, 8단계 잭팟 신규 슬롯 등 신규 콘텐츠가 매출 상승의 유력한 배경으로 보인다. 다만 웹보드 게임은 매월 결제 한도가 초기화되며 월초에 순위가 오르는 경향이 있어 이 요인도 함께 작용했을 수 있으며, 이는 추정이다.",
+    "articles": [],
     "icon": "https://play-lh.googleusercontent.com/Imi0dOs8mMcOxNvc4MGXbfdG1QNKgE70v1DYU4GTIXPlbCy5RGoC-XjBRdEwvb-jDGXAXFj9j43c7flORYphv7I=w128",
     "screenshots": [
       "https://play-lh.googleusercontent.com/BXYiyHwZCYaoVodqUc_KFNESgte_4HCtyWDVhDfLEdxw9bSdZz-RimpKbOd-c6pVJWNGQPuacf1gY1Razh8J=w400",
@@ -217,8 +261,8 @@
   "1507872328": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "관심 토너먼트 알림·컴패니언 캐릭터 추가 등 업데이트 효과 추정(미검증)",
-    "summary": "검색으로는 WPL의 25계단 상승 원인을 직접 설명하는 최신 한국어 기사를 찾지 못했다. 스토어 업데이트 내역에 따르면 관심 토너먼트 알림 기능과 컴패니언 캐릭터 2종이 추가되었고, 멀티 테이블 버튼 가이드와 관심 토너먼트 팝업도 개선되었다. 따라서 이 콘텐츠 업데이트가 상승에 기여했을 가능성이 있으나, 기사로 확인된 사실이 아니므로 추정으로만 본다.",
+    "short": "관심 토너먼트 알림·컴패니언 캐릭터 추가 등 콘텐츠 업데이트",
+    "summary": "검색에서 이 게임의 순위 상승을 직접 설명하는 한국어 기사는 찾지 못했고, 확인된 자료는 앱스토어 차트 수치뿐이었습니다. 스토어 업데이트 내역에는 관심 토너먼트 알림 기능, 컴패니언 캐릭터 2종, 멀티 테이블 버튼 가이드 등 신규 기능과 개선이 담겨 있어 이것이 상승 요인일 가능성이 있습니다. 다만 이는 추정이며, 매출 이벤트나 프로모션 여부는 확인되지 않았습니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/QQVS3cmt_fMF91ecz8fHExUP_VJUty-9dCmA7sOZQR3086-4nD-2ANOA2cOkFeiHt5eFW55CZJGpiaO_BahNZA=w128",
     "screenshots": [
@@ -264,15 +308,10 @@
   },
   "1582390510": {
     "verified": false,
-    "category": "컨텐츠 업데이트",
-    "short": "12월 정기 업데이트로 신규 슬롯 골든드래곤 오픈",
-    "summary": "스토어 최근 업데이트 내역에 따르면 12월 정기 업데이트로 신규 슬롯 골든드래곤이 열렸고, 사용성 개선과 마이너 버그 수정도 함께 이뤄졌다. 다만 이번 47계단 상승을 직접 다룬 최신 한국어 기사는 찾지 못했다. 찾은 기사는 2026년 9~10월 웹보드 매출 성과를 다룬 내용이라 이번 순위 변동의 직접 근거로 보기 어렵다. 따라서 원인은 업데이트 내역에 근거한 추정이며 검증되지 않았다.",
-    "articles": [
-      {
-        "title": "NHN, 웹보드게임 매출 16% 성장…'한게임 모바일 포커' 두 달 연속 최대 [컨콜]",
-        "url": "https://www.ddaily.co.kr/page/view/2026111009314684244"
-      }
-    ],
+    "category": "신규 오픈",
+    "short": "12월 신규 슬롯 골든드래곤 오픈이 상승 계기로 추정(기사 미확인)",
+    "summary": "최신 한국어 기사에서 순위 상승 원인을 직접 다룬 보도는 찾지 못했다. 스토어 12월 업데이트 내역에 신규 슬롯 골든드래곤 추가가 포함되어 있어, 신규 콘텐츠 공개가 신규 유입과 매출 순위 상승의 유력한 계기로 보인다. 다만 이는 업데이트 내역에 근거한 추정이며, 매출 이벤트나 프로모션의 영향은 확인되지 않았다.",
+    "articles": [],
     "icon": "https://play-lh.googleusercontent.com/Hv-D0Heegr2EW_eyGcfNv-HzI_WRrjxMqnN575pY17XaRfXA4wjmAtTwWsO_ON6WqVtTP0ajH2bKKRDx6CNXhQ=w128",
     "screenshots": [
       "https://play-lh.googleusercontent.com/PpsnXFmY-JBOMK_jHU9QNfSki1-ZU6Zeyu0ineqre0GFEyvCxeMKYhKDnbHl0nV9Z5druA-kVkcaU0nBjYgG-A=w400",
@@ -288,9 +327,18 @@
   "1585915174": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "도로시 갓데스·FAIRY TALE'S END 업데이트로 순위 38계단 상승 추정",
-    "summary": "이번 업데이트의 신규 SSR 도로시 : 갓데스, 신규 풀 보이스 스토리 이벤트 FAIRY TALE'S END, 레이드 러시 추가 등이 순위 상승의 원인으로 보인다. 다만 검색된 한국어 기사는 4주년(10월 29일) 업데이트, 홍련: 신살 픽업, 3.5주년 업데이트 등 다른 업데이트의 성과를 다루고 있어 이번 버전과 직접 연결되는 기사는 찾지 못했다. 따라서 스토어 업데이트 내역을 근거로 한 추정이며 기사로 검증되지 않았다.",
-    "articles": [],
+    "short": "4주년 업데이트 효과로 앱스토어 매출 상위권 복귀",
+    "summary": "검색된 기사들은 4주년 업데이트 이후 한국·대만·일본 매출 순위가 급등했다고 전하지만, 이번 스토어 내역(FAIRY TALE'S END, 도로시 : 갓데스)과 38계단 상승의 직접적인 연결은 확인되지 않았다. 기사 기준 시점은 2026년 10월 말~11월 초이므로 현재 차트 변동과 시점이 다를 수 있다. 따라서 상승 원인은 스토어 업데이트 내역에 근거한 추정으로 보며, 신규 니케 추가·신규 풀 보이스 스토리 이벤트·생일 이벤트 등 콘텐츠 업데이트가 주된 요인일 가능성이 있다.",
+    "articles": [
+      {
+        "title": "'승리의 여신: 니케', 4주년 효과로 매출 순위 급등…장기 흥행 저력 - ZDNet korea",
+        "url": "https://zdnet.co.kr/view/?no=20261102094333"
+      },
+      {
+        "title": "4주년에 글로벌 '들썩'...'승리의 여신: 니케' 한국·대만 매출 1위 - 플레이포럼",
+        "url": "https://www.playforum.net/news/articleView.html?idxno=635730"
+      }
+    ],
     "icon": "https://play-lh.googleusercontent.com/JK5mejs0bVT_9613gCxNfCjRw_m3JiQ4wC8B8Kt471yu7ThFQazVkCLTfPZ81hnenft7ilaE-qSwVGpQT6sEFcY=w128",
     "screenshots": [
       "https://play-lh.googleusercontent.com/pcsb/AEecphbE224kYa977zIHK5P-6h1p9A_PHACp76ALQB_onpiO0ouCv_RP5IPrLZTH8u_yUdKideiHOI8SBVPDUG6PERn2xeQDHak=w400",
@@ -304,11 +352,16 @@
     "recentChanges": "《승리의 여신: 니케》 FAIRY TALE&#39;S END 버전을 지금 플레이하실 수 있습니다!<br><br>[신규 니케]<br>SSR - 도로시 : 갓데스<br><br>[신규 이벤트]<br>신규 풀 보이스 스토리 이벤트: FAIRY TALE&#39;S END<br>14일 출석 이벤트<br><br>[신규 코스튬]<br>도로시 : 갓데스 - 승리의 여신<br>백학 - 화이트 모먼트<br>드레이크 : 그레이트 빌런 - 데몬 로드<br><br>[기타]<br>생일 이벤트 추가<br>신규 콘텐츠 - 레이드 러시 추가<br>신규 프로필 카드 오브젝트<br>신규 칭호<br><br>[개선 사항]<br>* 버그 수정 및 개선 사항과 관련된 자세한 내용은 게임 내 공지를 확인하여 주시기 바랍니다."
   },
   "1598881852": {
-    "verified": false,
+    "verified": true,
     "category": "컨텐츠 업데이트",
-    "short": "v6.4.0 업데이트로 생일·기념일 이벤트와 커스텀 룸 추가, 신규 진입",
-    "summary": "9월 23일 v6.4.0 업데이트로 캐릭터 생일과 기념일을 축하하는 마이세카이 이벤트가 열리고, 직접 규칙을 정하는 커스텀 룸이 도입됐습니다. 에어리어 아이템은 최대 레벨이 Lv.20까지 확장됐으며, Lv.16 이상 육성에는 이벤트 랭킹이나 변환 머신으로 얻는 신규 재료 '꿈의 오브'가 필요합니다. 이런 신규 콘텐츠와 밸런스 조정이 맞물려 매출 순위 43위 신규 진입의 계기가 된 것으로 보입니다. 다만 이번 조사에서 해당 내용을 다룬 뉴스 기사는 찾지 못해, 공식 공지와 스토어 업데이트 내역을 근거로 판단했습니다.",
-    "articles": [],
+    "short": "대규모 업데이트와 블룸 페스티벌 뽑기로 순위 급상승",
+    "summary": "게임포커스 기사에 따르면 2026년 9월 말 주간 매출 순위에서 이 게임이 11~20위 사이에서 눈에 띄게 상승했습니다. 'Memories of Melody' 기념 블룸 페스티벌 뽑기가 시작되면서 순위가 크게 올랐다고 보도되었습니다. 다만 기사 시점의 순위와 현재 45위는 집계 시점이 달라 직접 비교할 수 없고, 이번 v6.4.0 업데이트(생일·기념일 이벤트, 커스텀 룸, 에어리어 아이템 레벨 확장)와의 직접적 연관은 기사에서 확인되지 않았습니다.",
+    "articles": [
+      {
+        "title": "유사한 흐름 이어지는 모바일게임 매출 순위... 업데이트 효과 본 '트릭컬 리바이브'와 '프로세카' 순위 급상승",
+        "url": "https://gamefocus.co.kr/detail.php?number=179432"
+      }
+    ],
     "icon": "https://play-lh.googleusercontent.com/nM_bMwQmt0epELSrXmA57q5NHesrR_Nj_bt5-IV34cwNk3DFtWLQM7WCxZ6tyIrbXu_3gDyPxK1-h87s78aq=w128",
     "screenshots": [
       "https://play-lh.googleusercontent.com/7HC3zPnHwbdPeUD4WUyz91To6k4DlxSWEYOGAxFjzsAFJAMmK7thSv1E10Ae5bcD7E2yEBM9MpU6tRUjzH9qjXo=w400",
@@ -323,8 +376,8 @@
   "com.bandainamcoent.gget_WW": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "신규 시즌 콘텐츠 '제압전' 개최 준비 및 연초 패키지 판매",
-    "summary": "검색에서 이 게임의 순위 변동을 직접 다룬 한국어 언론 기사는 찾지 못했고, 확인된 자료는 스토어 업데이트 내역과 커뮤니티 게시글이다. 스토어 내역에는 신규 콘텐츠 '제압전' 개최 준비가 포함되어 있어, 이 콘텐츠 출시가 신규 진입의 배경일 가능성이 있다. 스토어 웹샵에는 제압전 개최 기념 패키지와 새해 한정 유닛 보급 티켓 상품이 확인되어 매출 상승에 함께 기여했을 수 있으나, 이는 추정이며 순위와의 인과관계는 검증되지 않았다.",
+    "short": "신규 콘텐츠 '제압전' 개최 준비가 진입 요인으로 추정",
+    "summary": "검색에서 Google 매출 차트 33위 진입 원인을 직접 다룬 한국어 기사는 찾지 못했습니다. 찾은 기사는 유닛 티어표 중심이라 순위 변동 원인을 설명하지 않아 제외했습니다. 따라서 제공된 스토어 업데이트 내역의 신규 콘텐츠 '제압전' 개최 준비를 근거로 컨텐츠 업데이트 효과로 추정하며, 기사로 검증되지 않은 판단입니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/8gvHIJI39Ei6vCTdWaI4UIKgMLzGuWI5eI29empk9EoBVEhfaaat3Bj9mLlXMZpzCkpos7qmJ936yiv5_edSew=w128",
     "screenshots": [
@@ -376,8 +429,8 @@
   "6475925341": {
     "verified": true,
     "category": "컨텐츠 업데이트",
-    "short": "글로벌 2주년 기념 한정 SSR 3종 및 뽑기 이벤트 진행",
-    "summary": "글로벌 서비스 2주년을 맞아 12월 24일부터 2주년 기념 뽑기가 시작되며, 게임 최초의 공동 전투 캐릭터 SSR 이타도리 유지&후시구로 메구미가 등장한다. 이후 12월 31일 SSR 고죠 사토루, 2027년 1월 8일 SSR 게토 스구루가 차례로 합류하고, 기간 한정 오리지널 스토리와 복귀 이벤트, 기념 굿즈 판매도 함께 열린다. 다만 기사에는 앱스토어 순위를 직접 언급하는 내용이 없어, 신규 진입 원인은 이 이벤트 콘텐츠 공개에 따른 추정으로 봐야 한다.",
+    "short": "글로벌 2주년 기념 한정 SSR 3종 순차 출시",
+    "summary": "글로벌 서비스 2주년을 맞아 한정 SSR 캐릭터 3종이 순차 등장하는 기념 이벤트가 열린다. 12월 31일 고죠 사토루, 2027년 1월 8일 게토 스구루가 합류하며, 기간 한정 오리지널 스토리와 복귀 이벤트, 기념 굿즈 판매도 함께 진행된다. 다만 기사에는 앱스토어 순위 변동을 직접 언급하지 않아, 신규 진입과의 연결은 이벤트 시기에 따른 추정이다.",
     "articles": [
       {
         "title": "'주술회전 팬텀 퍼레이드' 글로벌 2주년 맞아 한정 SSR 3종 순차 출시",
@@ -453,11 +506,16 @@
     "recentChanges": "《승리의 여신: 니케》 FAIRY TALE&#39;S END 버전을 지금 플레이하실 수 있습니다!<br><br>[신규 니케]<br>SSR - 도로시 : 갓데스<br><br>[신규 이벤트]<br>신규 풀 보이스 스토리 이벤트: FAIRY TALE&#39;S END<br>14일 출석 이벤트<br><br>[신규 코스튬]<br>도로시 : 갓데스 - 승리의 여신<br>백학 - 화이트 모먼트<br>드레이크 : 그레이트 빌런 - 데몬 로드<br><br>[기타]<br>생일 이벤트 추가<br>신규 콘텐츠 - 레이드 러시 추가<br>신규 프로필 카드 오브젝트<br>신규 칭호<br><br>[개선 사항]<br>* 버그 수정 및 개선 사항과 관련된 자세한 내용은 게임 내 공지를 확인하여 주시기 바랍니다."
   },
   "com.epidgames.trickcalrevive": {
-    "verified": false,
+    "verified": true,
     "category": "컨텐츠 업데이트",
-    "short": "12/31 신규 엘다인 사도 아르엘 픽업·300연차 이벤트 추정",
-    "summary": "12월 31일 정기점검과 함께 신규 엘다인 사도 아르엘이 출시되었고, 1월 28일까지 픽업 모집이 진행되며 출시 기념 300연차 등 이벤트가 함께 열렸다. 이 신규 캐릭터와 뽑기 혜택이 결제를 끌어올려 34위 상승으로 이어졌을 가능성이 크다. 다만 이번 순위 상승을 직접 보도한 기사는 찾지 못해, 스토어 업데이트 내역과 커뮤니티 반응을 근거로 한 추정이다.",
-    "articles": [],
+    "short": "12/31 신규 엘다인 사도 아르엘 출시·픽업 및 300연차 이벤트",
+    "summary": "12월 31일 정기점검 이후 신규 엘다인 사도 아르엘의 픽업 모집이 1월 28일까지 진행되며, 픽업 기간에는 아르엘의 출현 확률이 올라간다. 출시 기념으로 총 300연차 뽑기 혜택과 사도 면접 시스템 내 사도 변경 등 3.25주년 업데이트가 함께 적용됐다. 다만 기사에서는 이 이벤트가 매출 순위 25계단 상승을 직접 일으켰다는 내용은 확인되지 않아, 순위 상승과의 연결은 시점상 맞물리는 정황으로 보는 것이 맞다.",
+    "articles": [
+      {
+        "title": "[트릭컬] 신규 픽업 엘다인 사도 모집 진행 예정 안내(~1월 28일)",
+        "url": "https://bbs.ruliweb.com/news/board/320108/read/2299150"
+      }
+    ],
     "icon": "https://play-lh.googleusercontent.com/OCiuBv70Dnuw9wcGet3EtTUF2nEkS1vhYYkvOahe9-MmKg6EhxGkf-9ZVxnWIJXflQSmfOIjTcaSbwJSJyuzHA=w128",
     "screenshots": [
       "https://play-lh.googleusercontent.com/zdUWin6HhMQAdG84xDhobQCOsY7Nxzkye7T4QdfnvFBleiXul2FWZvQZdwO-Nqc2aeIX__mGqPKXCIzHg5o-4g=w400",
@@ -469,43 +527,44 @@
     "storeUrl": "https://play.google.com/store/apps/details?id=com.epidgames.trickcalrevive&hl=ko&gl=kr",
     "recentChanges": "신규 엘다인 - 아르엘 등장!"
   },
-  "com.NHNEnt.MSudda": {
+  "6475033368": {
     "verified": false,
-    "category": "매출 이벤트",
-    "short": "연말 산타 이벤트·신규 오광패스 출시로 매출 순위 상승 추정",
-    "summary": "검색된 기사들은 NHN이 2025년 12월 22일 크리스마스와 새해 맞이 이벤트(싼타 삥아리 한정 판매, 매일 주는 산타의 선물, 산타의 특별 상점)를 시작했다고 보도했습니다. 다만 기사 어디에도 이 이벤트가 42계단 상승 또는 현재 43위 순위 변동의 원인이라고 명시하지 않아 순위 상승 원인은 검증되지 않았습니다. 스토어 업데이트 내역의 오광패스 신규 출시와 패스 상품 개편은 기사로 확인되지 않았으며, 순위 상승 요인은 연말 이벤트와 패스 출시의 결합으로 추정됩니다.",
+    "category": "컨텐츠 업데이트",
+    "short": "4.0 업데이트(12/22)·신규 5성 안나 픽업 효과 추정",
+    "summary": "쿠로게임즈는 12월 22일 4.0 버전을 출시했으며, 신규 지역 '신 연방', 스트라이더 메카슈트 시스템, 신규 캐릭터 안나와 루시엘이 함께 추가됐다. 안나 픽업은 1월 14일까지 진행되고 루시엘 픽업은 1월 14일에 시작되어 신규 캐릭터 뽑기 수요가 순위 상승과 맞물렸을 가능성이 있다. 다만 찾은 기사 중 순위 상승 원인을 직접 다룬 기사는 없고, 4.0 업데이트 발표와 캐릭터 정보만 확인되어 순위 상승과의 인과관계는 스토어 업데이트 내역을 근거로 한 추정이다.",
     "articles": [
       {
-        "title": "NHN '한게임 섯다&맞고', 크리스마스·2026년 새해맞이 이벤트 - 브릿지경제",
-        "url": "https://www.viva100.com/article/20251222500822"
+        "title": "[종합] 메카슈트 타고 신 연방으로, '명조:워더링 웨이브' 4.0 특별방송",
+        "url": "https://www.inven.co.kr/webzine/news/?news=324523"
       },
       {
-        "title": "NHN '한게임 섯다&맞고', 연말연시 대규모 이벤트 진행…다양한 선물 제공 - 엑스포츠뉴스",
-        "url": "https://www.xportsnews.com/article/2092209"
-      },
-      {
-        "title": "NHN '한게임 섯다&맞고', 크리스마스부터 새해까지 릴레이 겨울 이벤트 진행 - INSIDE NHN",
-        "url": "https://inside.nhn.com/news/858"
+        "title": "붕스 티파! 엔필 와파린! 명조 메카슈트! 실팰 신데렐라!",
+        "url": "https://www.msn.com/ko-kr/news/other/%EB%B6%95%EC%8A%A4-%ED%8B%B0%ED%8C%8C-%EC%97%94%ED%95%84-%EC%99%80%ED%8C%8C%EB%A6%B0-%EB%AA%85%EC%A1%B0-%EB%A9%94%EC%B9%B4%EC%8A%88%ED%8A%B8-%EC%8B%A4%ED%8C%B0-%EC%8B%A0%EB%8D%B0%EB%A0%90%EB%9D%BC/ar-AA2jk3Wt"
       }
     ],
-    "icon": "https://play-lh.googleusercontent.com/CqdDCCaoUKuuANbhIfbCWehb2UTPN6YPbucx6KUzurF6WebH10KPaG46AG-fBCl9w1hAnOqbr2psIJtQFoUOaHw=w128",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYrSwn38iri-J1qBPPQdecEfoKHddPpgx8uHuVBEaZEoF03CA566xtzvTCFXVD5UOY2icGRNKNxRBq7BgvOba3R9NsGbR_D=w128",
     "screenshots": [
-      "https://play-lh.googleusercontent.com/i3kjXoGH98sN_1aiGkkONgyiPouI-e-8IIuFxMH_2XqzdrLwnepRR0W6xQ78h3cnHM9NFS7WzBx3zu0DCYNc=w400",
-      "https://play-lh.googleusercontent.com/ca0Af_wZZp4q7NYfUOSnmeL8MmAtVxBZ8tnVlH8vkRiKVDGLgJB2M_mT9CjrRl8AHWJrQIpq94P04Sbg5WQSOw=w400",
-      "https://play-lh.googleusercontent.com/lIkvD099g5_ho6UcsnNrNHBi5325hIMdkG2bwB0cZkWv6To6uhX38Z7glUN_vTCvX2dlHKlpGw1s7CUokLH5kw=w400",
-      "https://play-lh.googleusercontent.com/7dGvTP9Oh_0Z3b2EvP8j2LA9vRfiymHAPYO5AJbGq1Ct9azeYfQOGR4wB-cbS0XiiEjJ4TydbQF1iJ8v6RJb0g=w400"
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZiHIOF4gjwN56I6VU9Jfl-5kHxPJZ3mCoMIVqIMYRTgmWDf21VURiH3c8RgEvNZk83BT1fyM8JwDePqy8eTqY0o1rnwYN6=w400",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYKRUYZv0SOGUZfYAjyMqdPEV2y4PvS4yK7DJ690TBoJuB6sIqVVggY4vsu5fHQwkSQ_RE-aFD1GlMMkk5_3_BuKNfztNYT=w400",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZQTIJ372rDvTTyRb4xwI_fbTtj76jQ_IQl5vB4_snvf78KhZLF6zvn7ZJi01Xwtf5k5tGXbL7meRM9z_nDqBrYbqfQEOaj=w400",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYShCz7jtQiQBPwLuJr6eGnTUDodbtv2hornn1q62jT9lA_IxLIqMLsi4d67ImexKjHhkrSR_lBfwB4-Fkmpu6daNB0FvFT=w400"
     ],
-    "video": "https://www.youtube.com/embed/jvCh1Wh8jpk?vq=large&rel=0&autohide=1&showinfo=0",
-    "videoImage": "https://play-lh.googleusercontent.com/IezSuMiicJVAWbnQs6s2GyBrQTH0YzIMIlkhsfrMU4-OlVng9iZsB3bwPFTHTGQfcTZ8YU6R6ZkNZFYac6YbNw=w480",
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.NHNEnt.MSudda&hl=ko&gl=kr",
-    "recentChanges": "▶ 올해 크리스마스를 밝혀 줄 스페셜 산타가 왔어요~! 산타 왕요염 등장!<br>▶ 새로운 패스 오광패스 등장! 패스 상품 개편 및 오광패스 신규 출시!<br>▶ 독도전 시즌 2를 맞이하기 위한 준비 시작! 독도 수호전 프리시즌 오픈!<br>▶ 능력 칭호를 건 새로운 경쟁, 놓치지 마세요! 로비 칭호전 신청 팝업 추가<br>▶ 기타 오류 수정 및 서비스 개선"
+    "video": "https://www.youtube.com/embed/0coAWr-r12A?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/pcsb/AEecphY15mlxZXYj37FB450zXIvgKLWomI0SYNEc3T3wa1qGvu201CTsd-nT_BSliwzsb9pMFNzgEy3SKhcKsg19vcBqWXCdIT9z=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.kurogame.wutheringwaves.global&hl=ko&gl=kr",
+    "recentChanges": "『명조:워더링 웨이브』 4.0 버전 「저물어 가는 고향, 아물지 않은 상처」 업데이트 내용<br><br>점검 완료되면 해당 다운로드 링크를 통해 최신 클라이언트 다운로드 및 설치 후 플레이하시기 바랍니다.<br><br>[신규 캐릭터]<br>5성 공명자 「안나」(용융 | 증폭기)<br>※[핏빛에 빠져든 밤] 캐릭터 이벤트 튜닝에서 획득할 수 있습니다.<br><br>5성 공명자 「루시엘」(회절 | 권총)<br>※[모래와 눈물의 새벽 노래] 캐릭터 이벤트 튜닝에서 획득할 수 있습니다."
   },
   "com.nhnent.pokerclassic": {
     "verified": false,
     "category": "신규 오픈",
-    "short": "12월 신규 슬롯 골든드래곤 오픈이 상승 계기로 추정",
-    "summary": "12월 정기 업데이트로 신규 슬롯 골든드래곤이 추가됐고 사용성 개선도 함께 이뤄졌다. 다만 순위 상승을 직접 설명하는 한국어 기사는 찾지 못했고, 한게임 메인 페이지의 신규 슬롯 출시 홍보 문구와 스토어 업데이트 내역을 근거로 판단한 추정이다. 매출 순위 변동의 정확한 원인은 검증되지 않았다.",
-    "articles": [],
+    "short": "12월 신규 슬롯 골든드래곤 오픈이 상승 요인으로 추정(기사 미확인)",
+    "summary": "12월 정기 업데이트로 신규 슬롯 '골든드래곤'이 열린 것이 매출 순위 상승의 가장 유력한 계기로 보인다. 다만 이번 상승을 직접 다룬 최신 한국어 기사는 찾지 못해, 스토어 업데이트 내역을 근거로 한 추정이다. 검색된 NHN 길드전 관련 기사(프라임경제)는 이전 업데이트와 매출 순위 7위 기록을 다루며, 이번 18계단 상승의 직접 원인은 설명하지 않는다. 따라서 검증되지 않은 판단으로 둔다.",
+    "articles": [
+      {
+        "title": "NHN '한게임포커'와 '한게임포커 클래식' 길드전 업데이트",
+        "url": "https://www.newsprime.co.kr/news/article/?no=659922"
+      }
+    ],
     "icon": "https://play-lh.googleusercontent.com/Hv-D0Heegr2EW_eyGcfNv-HzI_WRrjxMqnN575pY17XaRfXA4wjmAtTwWsO_ON6WqVtTP0ajH2bKKRDx6CNXhQ=w128",
     "screenshots": [
       "https://play-lh.googleusercontent.com/PpsnXFmY-JBOMK_jHU9QNfSki1-ZU6Zeyu0ineqre0GFEyvCxeMKYhKDnbHl0nV9Z5druA-kVkcaU0nBjYgG-A=w400",
@@ -518,11 +577,29 @@
     "storeUrl": "https://play.google.com/store/apps/details?id=com.nhnent.pokerclassic&hl=ko&gl=kr",
     "recentChanges": "■ 12월 정기 업데이트<br>- 신규 슬롯 골든드래곤 오픈<br>- 사용성 개선 및 마이너 버그 수정"
   },
+  "com.NHNEnt.MSudda": {
+    "verified": false,
+    "category": "시즌·패스",
+    "short": "오광패스 신규 출시·패스 개편과 크리스마스 산타 이벤트가 매출 상승 요인으로 추정",
+    "summary": "최근 스토어 업데이트로 오광패스가 새로 나오고 패스 상품이 개편되었으며, 크리스마스 시즌 스페셜 산타 이벤트가 함께 진행되었다. 독도 수호전 프리시즌과 로비 칭호전 신청 팝업도 추가되어 이용자 참여를 끌어올린 것으로 보인다. 다만 이번 18계단 상승을 직접 다룬 최신 기사는 찾지 못해 스토어 업데이트 내역에 근거한 추정이다.",
+    "articles": [],
+    "icon": "https://play-lh.googleusercontent.com/CqdDCCaoUKuuANbhIfbCWehb2UTPN6YPbucx6KUzurF6WebH10KPaG46AG-fBCl9w1hAnOqbr2psIJtQFoUOaHw=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/i3kjXoGH98sN_1aiGkkONgyiPouI-e-8IIuFxMH_2XqzdrLwnepRR0W6xQ78h3cnHM9NFS7WzBx3zu0DCYNc=w400",
+      "https://play-lh.googleusercontent.com/ca0Af_wZZp4q7NYfUOSnmeL8MmAtVxBZ8tnVlH8vkRiKVDGLgJB2M_mT9CjrRl8AHWJrQIpq94P04Sbg5WQSOw=w400",
+      "https://play-lh.googleusercontent.com/lIkvD099g5_ho6UcsnNrNHBi5325hIMdkG2bwB0cZkWv6To6uhX38Z7glUN_vTCvX2dlHKlpGw1s7CUokLH5kw=w400",
+      "https://play-lh.googleusercontent.com/7dGvTP9Oh_0Z3b2EvP8j2LA9vRfiymHAPYO5AJbGq1Ct9azeYfQOGR4wB-cbS0XiiEjJ4TydbQF1iJ8v6RJb0g=w400"
+    ],
+    "video": "https://www.youtube.com/embed/jvCh1Wh8jpk?vq=large&rel=0&autohide=1&showinfo=0",
+    "videoImage": "https://play-lh.googleusercontent.com/IezSuMiicJVAWbnQs6s2GyBrQTH0YzIMIlkhsfrMU4-OlVng9iZsB3bwPFTHTGQfcTZ8YU6R6ZkNZFYac6YbNw=w480",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.NHNEnt.MSudda&hl=ko&gl=kr",
+    "recentChanges": "▶ 올해 크리스마스를 밝혀 줄 스페셜 산타가 왔어요~! 산타 왕요염 등장!<br>▶ 새로운 패스 오광패스 등장! 패스 상품 개편 및 오광패스 신규 출시!<br>▶ 독도전 시즌 2를 맞이하기 위한 준비 시작! 독도 수호전 프리시즌 오픈!<br>▶ 능력 칭호를 건 새로운 경쟁, 놓치지 마세요! 로비 칭호전 신청 팝업 추가<br>▶ 기타 오류 수정 및 서비스 개선"
+  },
   "com.neowiz.games.poker": {
     "verified": false,
     "category": "기타",
-    "short": "스토어 서비스 안정화 업데이트 후 18계단 상승, 원인 미확인",
-    "summary": "최신 한국어 기사에서 이번 18계단 상승의 원인을 확인하지 못했습니다. 검색된 기사는 2018~2020년 보도이거나 현재 순위 변동과 무관하므로 근거로 쓰지 않았습니다. 스토어 최근 업데이트 내역에는 '서비스 안정화 업데이트'만 있어 이것이 순위 상승의 직접 원인이라고 단정할 수 없습니다. 웹보드 포커 장르는 월초에 결제가 몰리는 경향이 있다는 보도가 있으나, 이번 상승과의 연관은 확인되지 않았습니다.",
+    "short": "16계단 상승 원인 미확인, 서비스 안정화 업데이트만 확인",
+    "summary": "최신 한국어 기사에서 이번 16계단 상승(현재 40위)의 원인을 확인하지 못했습니다. 검색된 기사는 2018~2020년의 이벤트·월초 결제 집중 효과를 다룬 것이라 현재 순위 변동과 직접 연결되지 않습니다. 스토어 최근 업데이트 내역에는 '서비스 안정화 업데이트'만 있어 신규 오픈이나 이벤트 같은 뚜렷한 상승 동인은 확인되지 않으며, 원인은 추가 조사가 필요합니다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/WlIeD6KGZhgc-F7cEcoI9EkOi7IiN_cTHXnO00wCDrOJGPWcHJ0wFhwq2egbQeR9xzhesCGVV9XHpBN9cqoKIuY=w128",
     "screenshots": [
@@ -569,9 +646,9 @@
   },
   "com.nhnent.Qpoker": {
     "verified": false,
-    "category": "시즌·패스",
-    "short": "패스 보너스 개편과 신규 슬롯·랭킹 업무 추가가 매출 상승 요인으로 추정",
-    "summary": "이번 순위 상승을 직접 다룬 최신 한국어 기사는 찾지 못했습니다. 스토어 업데이트 내역에 따르면 가입 즉시 보너스가 지급되는 패스 개편이 있었고, 순위를 올리는 랭킹 업무와 8단계 잭팟을 갖춘 신규 슬롯 Paws Cash도 추가됐습니다. 따라서 이 업데이트들이 결제를 자극해 매출 순위가 오른 것으로 추정하지만, 매출 수치나 외부 보도로 확인된 사실은 아닙니다.",
+    "category": "컨텐츠 업데이트",
+    "short": "패스 개편·랭킹 업무 추가 등 스토어 업데이트 기반 추정(미검증)",
+    "summary": "이번 상승을 직접 다룬 최신 한국어 기사는 찾지 못했다. 검색된 기사들은 2025년 여름 구글 매출 반등이나 과거 웹보드 규제 완화 시기 등 다른 시점의 내용이라 이번 20위 상승의 근거로 쓸 수 없다. 따라서 제공된 스토어 업데이트 내역을 근거로 보면, 패스 개편으로 가입 즉시 보너스가 지급된 점, 순위를 올리는 랭킹 업무가 추가된 점, 8단계 잭팟이 있는 신규 슬롯 Paws Cash가 나온 점이 매출 증가의 가능한 원인으로 보인다. 다만 이는 추정이며 매출 수치나 기사로 확인되지 않았다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/Imi0dOs8mMcOxNvc4MGXbfdG1QNKgE70v1DYU4GTIXPlbCy5RGoC-XjBRdEwvb-jDGXAXFj9j43c7flORYphv7I=w128",
     "screenshots": [
@@ -587,8 +664,8 @@
   "com.percent.aos.cooptd": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "정규 콘텐츠 '알콩이의 모험'·시즌패스·연말 이벤트 동시 진행",
-    "summary": "검색으로는 이 게임의 매출 순위 상승을 직접 다룬 최신 한국어 기사를 찾지 못했다. 그래서 스토어 업데이트 내역을 근거로 판단하면, 새 정규 콘텐츠 '알콩이의 모험'과 전설급 스킨 및 보상이 담긴 시즌패스 시작이 주요 동력으로 보인다. 여기에 크리스마스부터 신년까지 이어지는 연말연시 이벤트와 초마신 '미믹' 해방이 결제 유입을 늘렸을 가능성이 있으나, 이는 추정이며 확인된 사실은 아니다.",
+    "short": "신규 정규 콘텐츠 '알콩이의 모험'과 연말연시 이벤트 효과로 추정",
+    "summary": "순위 상승 원인을 다룬 최신 한국어 기사는 찾지 못했다. 스토어 업데이트 내역에 따르면 연말연시 이벤트가 이어지고, 새 정규 콘텐츠 '알콩이의 모험'과 전설급 스킨 및 보상이 담긴 시즌패스가 시작됐다. 순위 상승은 이 업데이트들의 영향으로 추정되지만 기사로 확인되지 않았다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/vTxEJvWJq3cIbideJTNd9ZAYolS4ll7hUlMT3piDAsP6y84EPI-k1tPpoALoCwvmbJMn3LBW-sjzhHpERqfY=w128",
     "screenshots": [
@@ -602,11 +679,37 @@
     "storeUrl": "https://play.google.com/store/apps/details?id=com.percent.aos.cooptd&hl=ko&gl=kr",
     "recentChanges": "인간들을 막아라! &#39;협동타워디펜스&#39;를 시작하세요!<br>■ 확실히 남다른 성장! 초마신 「미믹」 해방<br>■ 크리스마스부터 신년까지! 계속되는 연말연시 이벤트<br>■ 새로운 정규 콘텐츠, 「알콩이의 모험」!<br>■ 전설급 신규 스킨과 보상 가득한 시즌패스 시작!"
   },
+  "com.ncsoft.lineagem19": {
+    "verified": true,
+    "category": "컨텐츠 업데이트",
+    "short": "언브레이커블 업데이트(기사·마법사 리부트) 효과로 구글 매출 상승",
+    "summary": "엔씨의 대규모 업데이트 '언브레이커블'이 2일 적용된 뒤 구글 일간 매출 순위가 7위에서 2위로 올랐고, 이후 3일부터 엿새 연속 1위를 지켰습니다. 기사와 마법사 클래스 리부트, 클래스 체인지 도입과 새 스킬 추가가 이용자 유입을 이끈 것으로 보입니다. 다만 기사의 주간 통합 순위 집계는 8계단 상승이며, 사용자가 제시한 7계단(현재 구글 3위) 변동과는 집계 기간이 달라 동일 시점인지는 확인되지 않았습니다.",
+    "articles": [
+      {
+        "title": "정상 탈환한 엔씨 '리니지M', 카카오게임즈 '도깨비의 세계' 재탈환 노려",
+        "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63015"
+      },
+      {
+        "title": "[월요게임순위] 리니지M, 국내 구글 매출 1위 복귀",
+        "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321703"
+      }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/xy6xR7NsdX81HpwWu8CoVkseQECAug3pLvvpdBGtls12xwiQy3Qw5hvQ51fc3oTXPmI8xyOArPnm70t8395Mmdw=w128",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaGqkL85TflxT9DIHZf7J3mcpktpN4GFqY8avzevEE6I9vvc5LlVWPEXtn7fS1k9YqKeHVUxpnR5Ab8WTP5DHNoAH9FDw=w400",
+      "https://play-lh.googleusercontent.com/JNTFVWwNbbTZoYXwrIpDYU8NqBFtpihUX3G4IgCvEhGHiMkMz3ceALoxhqjhTUnlLbMmwCX8RE_qqMg-5zDF=w400",
+      "https://play-lh.googleusercontent.com/iRe1KiSWx7pH-YpDWOrxiIY81W5mEeDsasfrD0NBaT5nLf7WrsFTbsazd0YrBZLNh_73fuRwHlugDB1ETX1aCQ=w400",
+      "https://play-lh.googleusercontent.com/PQKWgZmu_lcb0nfRXk6zViMbjXm6CMhCXdowmHIgvYVS-PMb7cxl2eXL8gtqpCZqwLzbuw5ydMka7BerDaRd=w400"
+    ],
+    "video": null,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.ncsoft.lineagem19&hl=ko&gl=kr",
+    "recentChanges": ""
+  },
   "6482291732": {
     "verified": false,
     "category": "컨텐츠 업데이트",
-    "short": "신규 영웅 카멜레온과 크리스마스 이벤트로 매출 순위 상승(추정)",
-    "summary": "스토어 업데이트 내역 기준으로, 신규 영웅 '카멜레온' 등장과 불멸 등급 출시 기념 이벤트, 크리스마스 한정 이벤트 '운빨 마을 축제'가 순위 상승의 주요 요인으로 보입니다. 다만 검색된 최신 기사들은 11월 블랙 프라이데이 이벤트나 과거 업데이트 시점의 순위 반등을 다루고 있어, 이번 5계단 상승이 크리스마스 이벤트 때문이라는 점은 기사로 확인되지 않았습니다. 따라서 이 판단은 스토어 업데이트 내역에 근거한 추정입니다.",
+    "short": "신규 영웅 카멜레온과 크리스마스 이벤트 업데이트로 5계단 상승",
+    "summary": "스토어 업데이트 내역 기준으로, 신규 영웅 '카멜레온'(불멸 등급 출시 기념 이벤트와 한정 스킨 포함)과 크리스마스 이벤트 '운빨 마을 축제'가 동시에 열리며 매출 상승을 이끈 것으로 보인다. 퀘스트로 카멜레온을 성장시키고 크리스마스 한정 스킨을 얻는 구조가 과금과 플레이 유인을 함께 자극했을 가능성이 있다. 다만 현재 상승 원인을 직접 다룬 최신 기사는 찾지 못했고, 검색된 기사들은 2024년의 다른 업데이트와 프로모션에 관한 내용이라 근거로 쓰지 않았다.",
     "articles": [],
     "icon": "https://play-lh.googleusercontent.com/iUpY19F2MUcMI3-bImwZu1fg23o1LJjoo3FY-9R2jxj-SC-9R_gPXBw4tF0LJcFWPFvNPWa6w13D86QiglCG3A=w128",
     "screenshots": [

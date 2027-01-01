@@ -12006,7 +12006,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/08/SE202604211625542440068792/0001010079/ko/img/original/0001010079_20261008024906.png",
     "released": "2026.12.10",
     "developer": "damster. 004",
-    "country": null,
+    "country": "KR",
     "source": "kr-onestore",
     "title": "트웰버즈"
   },
@@ -13658,7 +13658,7 @@
   "com.color.block.jam.games": {
     "released": "2026.02.12",
     "developer": "NewGen Studio LLC",
-    "country": null,
+    "country": "US",
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZZuQ_yReiqBKb6MWU5-6EpamReDRmsj5J-ZBQA72R6KOD3VAtatfydLDbPyErZhseMwnXJ0v-Jll8arzdsCbmztXj6lQ=w48",
     "source": "google"
   },
@@ -13747,5 +13747,12 @@
     "appId": "br.com.w12.evobeta",
     "source": "kr-google-match",
     "title": "Fiti"
+  },
+  "com.gingercatworks.letthemin": {
+    "released": "2026.12.24",
+    "developer": "Ginger Cat Works",
+    "country": null,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ-aq_cwMNtJXTJaX-aKiVmJxpQwp8SZn_jZRe2RKpGCY5J_W6zO2uj_tQSKgDic8ciPYEr20VVKgxtj7jGig3jV9Bsb2YO=w48",
+    "source": "google"
   }
 }
