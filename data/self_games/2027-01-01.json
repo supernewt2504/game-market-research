@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-01",
+  "collected_at": "2027-01-01 09:00",
+  "source": "secretary-rankcheck",
+  "depth": {
+    "onestore_grossing": 499,
+    "onestore_popular": 504,
+    "galaxy_grossing": 0,
+    "galaxy_popular": 0
+  },
+  "games": {
+    "projectA": {
+      "onestore": {
+        "popular": null,
+        "grossing": 445
+      },
+      "galaxy": {
+        "popular": null,
+        "grossing": null
+      }
+    },
+    "projectB": {
+      "onestore": {
+        "popular": 29,
+        "grossing": 302
+      }
+    },
+    "projectC": {
+      "onestore": {
+        "popular": 17,
+        "grossing": 70
+      }
+    }
+  }
+}
