@@ -12021,7 +12021,7 @@
   "gal:legoduplo월드": {
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbEB10hIRYAvIa43HP-WTkvFR8uqkT_SyDFcL_dpakg3NM1oWMrIMdhfbbik50j8kZBOu7jSld6LTaLNUeSYOx6BnyPeRc=w48",
     "developer": "StoryToys",
-    "country": null,
+    "country": "GB",
     "released": "2019.10.10",
     "url": "https://play.google.com/store/apps/details?id=com.storytoys.lego.duplo.world.kids.play.free.friends.animals.android.googleplay&hl=ko&gl=kr",
     "appId": "com.storytoys.lego.duplo.world.kids.play.free.friends.animals.android.googleplay",
@@ -12067,7 +12067,7 @@
     "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/04/SE202607231729193950069701/0001008297/ko/img/original/0001008297_20261204192720.png",
     "released": "2026.12.11",
     "developer": "DREAM CASTLE LIMITED",
-    "country": null,
+    "country": "HK",
     "source": "kr-onestore",
     "title": "이 용병단 머지: 디펜스"
   },
@@ -12124,7 +12124,7 @@
   "6800986372": {
     "released": "2026.12.11",
     "developer": "DREAM CASTLE LIMITED",
-    "country": null,
+    "country": "HK",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/5a/0e/7c5a0e0d-0a1b-222c-69c0-5c2255f1e6b8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "source": "apple"
   },
@@ -12157,7 +12157,7 @@
   "com.wlxq.kr.gp": {
     "released": "2026.12.03",
     "developer": "DREAM CASTLE LIMITED",
-    "country": null,
+    "country": "HK",
     "icon": "https://play-lh.googleusercontent.com/khoUX4YaLU_0N5L5z_QDBBYs5MbBBXGsfJ-00B4yIYGBs77eaHxnvpp148i0s9H3kiRGpCVfcox7uCeDQJChWg=w48",
     "source": "google"
   },
@@ -13395,7 +13395,7 @@
   "com.igenesoft.hideio": {
     "released": "2026.12.07",
     "developer": "iGene",
-    "country": null,
+    "country": "KR",
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYDu38DLX5NvtwhCyaxCdqmb5eTp0FErax3cDnqQm85H7_6W2ZOgcZB8acNqYJoY1FYb1yq_C351bCFS0bX5TlbkyQrVco=w48",
     "source": "google"
   },
@@ -13644,7 +13644,7 @@
   "puzzle.color.pixel.bus": {
     "released": "2026.11.17",
     "developer": "kiwilab",
-    "country": null,
+    "country": "KR",
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZy4vLDDr_ORjap0zZE4ari1xn4TJYZlRNGbKx2j9fS5077cB4VIGQ0i20s-by2n6ZeS_p4oFN1-vamu7_xZ8WiTa11bgY=w48",
     "source": "google"
   },
@@ -13754,5 +13754,61 @@
     "country": null,
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ-aq_cwMNtJXTJaX-aKiVmJxpQwp8SZn_jZRe2RKpGCY5J_W6zO2uj_tQSKgDic8ciPYEr20VVKgxtj7jGig3jV9Bsb2YO=w48",
     "source": "google"
+  },
+  "6852325507": {
+    "released": "2026.12.27",
+    "developer": "Ginger Cat",
+    "country": null,
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/b7/30/d3b73027-d919-bebd-a0bd-8572ebcefd12/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "6466620626": {
+    "released": "2023.09.28",
+    "developer": "Whoyaho Corp.",
+    "country": "KR",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/8c/fa/ca8cfa13-4e92-3e60-d9bb-2b3d9767b4cb/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+    "source": "apple"
+  },
+  "one:에클립스크로니클": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/30/SE202612301803372480073646/0001016616/ko/img/original/0001016616_20261230182733.png",
+    "released": "2026.12.31",
+    "developer": "chang14565001",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "에클립스 크로니클"
+  },
+  "one:밀린일기키우기방치형rpg": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/30/SE202608111221181020069917/0001016545/ko/img/original/0001016545_20261230005943.png",
+    "released": "2026.12.31",
+    "developer": "FIVE DUCK GAMES",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "밀린 일기 키우기 : 방치형 RPG"
+  },
+  "one:요새키우기영주는바쁘다": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202611/23/SE202611221520230140072275/0001013257/ko/img/original/0001013257_20261123115904.png",
+    "released": "2027.01.01",
+    "developer": "Studio KYUL",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "요새 키우기: 영주는 바쁘다"
+  },
+  "one:던전러시": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202612/23/SE201904262111514340041729/0001014891/ko/img/original/0001014891_20261223233040.png",
+    "released": "2027.01.01",
+    "developer": "diceworld",
+    "country": null,
+    "source": "kr-onestore",
+    "title": "던전러시"
+  },
+  "one:프로젝트세카이컬러풀스테이지fea": {
+    "icon": "https://play-lh.googleusercontent.com/nM_bMwQmt0epELSrXmA57q5NHesrR_Nj_bt5-IV34cwNk3DFtWLQM7WCxZ6tyIrbXu_3gDyPxK1-h87s78aq=w48",
+    "developer": "Nuverse",
+    "country": "SG",
+    "released": "2022.05.12",
+    "url": "https://play.google.com/store/apps/details?id=com.pjsekai.kr&hl=ko&gl=kr",
+    "appId": "com.pjsekai.kr",
+    "source": "kr-google-match",
+    "title": "프로젝트 세카이 컬러풀 스테이지! feat.하츠네 미쿠"
   }
 }
