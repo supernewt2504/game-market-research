@@ -13818,5 +13818,13 @@
     "country": null,
     "source": "kr-onestore",
     "title": "왕이되는자 - 서민에서 왕까지, 세상들"
+  },
+  "one:fc온라인": {
+    "icon": "https://img.onestore.co.kr/thumbnails/img_sac/122_122_A20_40/data12/android/202610/26/IF142158931020090716174343/0000730623/ko/img/original/0000730623_20261026105924.png",
+    "released": "2018.07.25",
+    "developer": "(주) 넥슨",
+    "country": "KR",
+    "source": "kr-onestore",
+    "title": "FC 온라인"
   }
 }

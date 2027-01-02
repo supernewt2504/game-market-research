@@ -22,13 +22,13 @@
     }
   },
   "529479190": {
-    "researchedAt": "2027-01-02T01:26:25.640Z",
+    "researchedAt": "2027-01-02T02:26:10.877Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "최신 기사 미확인, 버그 수정·편의 개선 업데이트 추정",
-      "summary": "검색에서는 현재 36위 신규 진입을 설명하는 최신 한국어 기사를 찾지 못했고, 확인된 기사는 2014~2019년 무렵의 과거 보도뿐이었습니다. 제공된 스토어 업데이트 내역에는 여러 게임 버그 수정과 다양한 편의 개선만 적혀 있어 순위 급상승의 직접적인 원인(이벤트, 콜라보, 시즌 패스 등)은 특정되지 않습니다. 따라서 이번 신규 진입은 최근 업데이트로 인한 유저 복귀나 노출 증가일 가능성이 있으나, 확정된 근거는 없습니다.",
+      "short": "스토어 업데이트(버그 수정·편의 개선) 외 확인된 원인 없음, 추정",
+      "summary": "이번 조사에서 찾은 한국어 기사는 대부분 2013~2015년 무렵의 오래된 보도라 현재 36위 신규 진입을 설명하지 못해 근거로 쓰지 않았습니다. 확인 가능한 최근 자료는 스토어 업데이트 내역뿐이며, 그 내용은 버그 수정과 편의 개선이라는 일반적인 문구라 순위 변동의 구체적 원인을 특정할 수 없습니다. 따라서 신규 진입의 직접 원인은 검증되지 않았고, 업데이트 이후 반영된 일반적 효과를 추정하는 수준에 그칩니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/sFmWfYbYp_2ea7VRMTnwd3gjIBrPGXHj_d_ab1_k1q1p2OMk4riGMF1vqxdhONOtTYOt_BVpk7a4AYcKU68LNGQ=w128",
       "screenshots": [
@@ -88,13 +88,13 @@
     }
   },
   "638689075": {
-    "researchedAt": "2027-01-02T01:26:53.529Z",
+    "researchedAt": "2027-01-02T02:26:34.470Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "신규 어드벤처·시즌 패스·신규 건물 업데이트가 순위 상승 추정",
-      "summary": "검색된 한국어 기사 중 꿈의 마을의 순위 상승을 직접 다룬 자료는 찾지 못했다. 제공된 스토어 업데이트 내역을 기준으로 보면, 에베레스트와 외딴섬 등 신규 어드벤처, 시즌 패스를 통한 자원 획득, 신규 카드 컬렉션과 수처리 시설 같은 건물이 함께 추가되어 플레이 동기를 끌어올린 것으로 추정된다. 다만 이는 업데이트 내역에 근거한 추정이며, 실제 매출 집계 기간과 업데이트 시점이 맞는지는 확인되지 않았다.",
+      "short": "신규 어드벤처·매치3 요소·건물 추가로 매출 반등 추정",
+      "summary": "검색으로 꿈의 마을의 순위 상승을 다룬 최신 한국어 기사는 찾지 못했고, 확인된 자료는 모바일인덱스 등 순위 집계 페이지뿐이었습니다. 스토어 업데이트 내역에는 에베레스트산·외딴섬 신규 어드벤처, 종이접기 매치3 요소, 수처리 시설 건물, 레가타 이벤트, 시네마 카드 컬렉션이 포함되어 있어 콘텐츠 업데이트가 매출 상승의 주요 원인으로 추정됩니다. 다만 이는 업데이트 내역에 근거한 추정이며 실제 매출 집계 원인은 확인되지 않았습니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/R57nBnvKx2fcs-Ct1wKW2j85S4f8h2dPsn2L9jO4G0pxZIHRozdwPRZ_tAvT6Kh-P8I7A6CDJFu8cYuvBzccvIU=w128",
       "screenshots": [
@@ -423,13 +423,13 @@
     }
   },
   "1160056295": {
-    "researchedAt": "2027-01-02T01:26:31.045Z",
+    "researchedAt": "2027-01-02T02:26:16.187Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "S43 시즌·신규 영웅 도리·뱅뱅 모드 출시 및 연말 이벤트",
-      "summary": "검색으로는 이 게임의 순위 상승 원인을 다룬 최신 한국어 기사를 찾지 못했습니다. 따라서 스토어 업데이트 내역을 근거로 판단했으며, 신규 영웅 '도리', 12월 16일 시작된 S43 시즌 보상, 크리스마스·새해 이벤트, 12월 24일 출시 예정인 신규 뱅뱅 모드가 함께 맞물려 신규 진입(45위)을 설명할 수 있는 것으로 추정됩니다. 다만 매출 순위 변동의 직접적 원인은 확인되지 않았으므로 추정치로만 보아야 합니다.",
+      "short": "S43 시즌·신규 영웅·12/24 뱅뱅 모드 출시 업데이트가 매출 신규진입 요인으로 추정",
+      "summary": "기사 검색에서는 이 게임의 매출 순위 변동 원인을 직접 다룬 최신 한국어 기사를 찾지 못했다. 따라서 스토어 업데이트 내역을 근거로 판단했으며, 12월 16일 시작한 S43 시즌 보상, 신규 영웅 '도리', 크리스마스·새해 친구의 날 이벤트가 신규 진입 요인으로 추정된다. 12월 24일 출시 예정인 신규 뱅뱅 모드도 유저 유입과 매출 상승에 영향을 줬을 가능성이 있다. 다만 실제 매출 집계 근거가 없어 추정일 뿐이다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/r3VU-78TGaJWewvEll8oNl0SF-ESsOiS--jQkdcSOSblzu9fY0j3xWA49pIjsGXOfheldafcPQHV_eegp_Z-MQ=w128",
       "screenshots": [
@@ -467,13 +467,13 @@
     }
   },
   "1195621598": {
-    "researchedAt": "2027-01-02T01:27:12.801Z",
+    "researchedAt": "2027-01-02T02:26:53.808Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "설산 신규 이벤트·휴가 퀘스트 업데이트로 순위 상승 추정",
-      "summary": "한국어 기사는 찾지 못했고 검색된 자료에도 순위 상승을 직접 설명하는 내용은 없었다. 스토어 업데이트 내역상 '설산에 갇힌 사람들' 신규 이벤트(눈 치우기, 보상 획득)와 휴가 퀘스트, 신규 챕터(앤디 태너 공원 복원)가 추가되어 이것이 매출·신규 유입을 자극했을 가능성이 있으나 확인되지 않은 추정이다. 다만 검색 자료에는 최근 파워업 너프 및 AI 아트 교체에 대한 유저 반발 기록도 있어 순위 변동 요인은 단정할 수 없다.",
+      "short": "설산 이벤트·휴가 퀘스트 등 신규 콘텐츠 업데이트가 상승 추정 원인",
+      "summary": "한국어 기사를 찾지 못해 스토어 업데이트 내역을 근거로 판단했습니다. 최근 업데이트의 '설산에 갇힌 사람들' 이벤트(윌리엄 수색, 눈사태 제거 등 보상 이벤트)와 휴가 퀘스트, 신규 챕터가 매출 상승 계기가 됐을 가능성이 있습니다. 다만 이는 추정이며 실제 매출 또는 순위 변동의 직접 원인은 확인되지 않았습니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/98F-rCvO3NbMvijqi_bRDAt4x9y3sBbTffMFxK0iOn8W0SlFqs7BkmKE9UsqgPH07yDNj2B2IrKeoYGjvGGYcHU=w128",
       "screenshots": [
@@ -1269,13 +1269,13 @@
     }
   },
   "1582390510": {
-    "researchedAt": "2027-01-02T01:27:41.388Z",
+    "researchedAt": "2027-01-02T02:27:31.680Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "신규 오픈",
-      "short": "12월 정기 업데이트로 골든드래곤 슬롯 오픈(기사 미확인)",
-      "summary": "스토어 업데이트 내역에 따르면 12월 정기 업데이트로 신규 슬롯 골든드래곤이 열렸고, 사용성 개선과 마이너 버그 수정도 함께 이뤄졌습니다. 이번 7계단 상승은 이 신규 콘텐츠 오픈이 주된 원인으로 보이나, 현재 시점의 상승을 직접 다룬 최신 기사는 찾지 못했습니다. 검색된 기사들은 과거 추석 이벤트, 길드전, 웹보드 결제한도 상향(2026년 2월 시행) 등을 다루며, 이는 이번 상승과 직접 연결된다고 확인되지 않아 근거로 쓰지 않았습니다.",
+      "short": "12월 정기 업데이트로 신규 슬롯 골든드래곤 오픈(스토어 내역 기준, 기사 미확인)",
+      "summary": "최신 한국어 기사에서 이 게임의 순위 상승 원인을 직접 다룬 내용을 찾지 못했다. 스토어 최근 업데이트 내역에 따르면 12월 정기 업데이트로 신규 슬롯 골든드래곤이 열렸고, 사용성 개선과 마이너 버그 수정도 함께 이루어졌다. 따라서 순위 상승은 신규 슬롯 오픈이 주된 계기였을 가능성이 있으나, 이는 스토어 업데이트 내역에 근거한 추정이며 매출 이벤트나 프로모션 여부는 확인되지 않았다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/Hv-D0Heegr2EW_eyGcfNv-HzI_WRrjxMqnN575pY17XaRfXA4wjmAtTwWsO_ON6WqVtTP0ajH2bKKRDx6CNXhQ=w128",
       "screenshots": [
@@ -2250,14 +2250,35 @@
     }
   },
   "com.nexon.mdnf": {
-    "researchedAt": "2027-01-02T01:26:48.425Z",
-    "verified": false,
+    "researchedAt": "2027-01-02T02:26:29.251Z",
+    "verified": true,
     "data": {
-      "verified": false,
+      "verified": true,
       "category": "컨텐츠 업데이트",
-      "short": "시즌4 Act4 업데이트·신규 전직 추정(기사 미확인)",
-      "summary": "이번 순위 상승을 직접 설명하는 최신 한국어 기사는 찾지 못했다. 스토어 업데이트 내역상 시즌4 Act4 '마를 다스리는 자', 신규 전직 남프리스트 퇴마사·어벤저, 파이터즈 스피릿, 루크 레이드 카오스 모드 등 콘텐츠 업데이트와 '마(魔)를 제압하라' 이벤트가 최근 이뤄졌으며, 이것이 상승의 주된 원인으로 보인다. 다만 이는 업데이트 내역에 근거한 추정이며 매출 변화를 확인한 자료는 없다. 검색된 기사들은 과거 중국 출시 성과나 2026년 실적 하락 관련 내용이라 현재 23계단 상승과 직접 연결되지 않는다.",
-      "articles": [],
+      "short": "프리스트(남) 신규 전직 퇴마사·어벤저 추가(12/17)",
+      "summary": "넥슨은 2026년 12월 17일 던파모바일에 프리스트(남)의 신규 전직 '퇴마사'와 '어벤저'를 추가했고, 원작 NPC를 직접 조작해 겨루는 1대1 대전 콘텐츠 '파이터즈 스피릿'도 함께 공개했다. 업데이트에 맞춰 2027년 2월 18일 오전 6시까지 마스터 계약 지급, 80·90레벨 달성 상자 등 이벤트가 진행되고 있다. 다만 기사에는 구글 매출 순위 23계단 상승 수치가 직접 언급되지 않아, 상승폭과 업데이트의 인과관계는 기사 기반 추정이다.",
+      "articles": [
+        {
+          "title": "던파 모바일, 남프리스트 전직 '퇴마사·어벤저' 출시했다",
+          "url": "https://www.gamemeca.com/view.php?gid=1785827"
+        },
+        {
+          "title": "던파모바일, 프리스트(남) 신규 전직 '퇴마사'와 '어벤저' 업데이트",
+          "url": "https://www.ipnn.co.kr/news/articleView.html?idxno=418684"
+        },
+        {
+          "title": "낫과 거병 든 프리스트 남성, '던파모바일' 신규 전직 공개",
+          "url": "https://www.thisisgame.com/articles/434453"
+        },
+        {
+          "title": "넥슨 던파모바일 퇴마사·어벤저 투입, 겨울 손맛 승부 건다",
+          "url": "https://www.econovill.com/news/articleView.html?idxno=761262"
+        },
+        {
+          "title": "'던파모바일' 남프리 신규 전직 '퇴마사·어벤저' 추가",
+          "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724917"
+        }
+      ],
       "icon": "https://play-lh.googleusercontent.com/nithn0YhAhZ4z3zpKlGGPPFxK8NjHcSkV1q-S8L_CNA5LWwUVDaSQ5SHM-hBFgbjBYNkVq-GpiUyLweMdwMy=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphae1stALclZJHGnCtSCHw4Pjoi_bBQ2A6zj6jfJokVBB9wt2ox5L9hqDsWf0AtTd75--XonjEOZ-Dk0tn2Wcvlm-veCx23N=w400",
@@ -2464,13 +2485,13 @@
     }
   },
   "6618142292": {
-    "researchedAt": "2027-01-02T01:27:03.374Z",
+    "researchedAt": "2027-01-02T02:26:49.516Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "신규 요리·지역 추가 업데이트로 순위 상승 추정(미검증)",
-      "summary": "최신 한국어 기사를 찾지 못해 스토어 업데이트 내역(recentChanges)을 근거로 판단했습니다. 스토어에는 신규 요리, 신규 지역 추가, 문제 수정이 포함된 업데이트가 소개되어 있어 이것이 신규 유입과 매출 상승의 배경일 가능성이 있습니다. 다만 매출 순위 변동을 직접 확인한 자료는 없으므로 추정으로만 봐야 하며, 업데이트 시점과 순위 변동 시점의 일치 여부도 확인되지 않았습니다.",
+      "short": "신규 요리·신규 지역 추가 및 문제 수정 업데이트로 매출 상승 추정",
+      "summary": "최근 스토어 업데이트에는 신규 요리와 탐색·리모델링이 가능한 신규 지역 추가, 여러 문제 수정이 포함되어 있습니다. 검색으로는 이 업데이트의 순위 상승을 직접 다룬 최신 한국어 기사를 찾지 못했고, 찾은 자료는 실시간·일간 매출 순위 페이지와 다운로드·공략 글 정도였습니다. 따라서 순위 상승 원인은 스토어 업데이트 내역에 근거한 추정이며, 매출 이벤트나 콜라보 등 다른 요인은 확인되지 않았습니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY52kYc3xgFpOoVctHqJBdIMv48w9fwNYSacyIplJ1dNU4BSo8-H0qZCGHrteTbLpx01h8Alq-AXfCbFrsNj3hc2y6I17o=w128",
       "screenshots": [
@@ -2486,13 +2507,13 @@
     }
   },
   "6448786147": {
-    "researchedAt": "2027-01-02T01:27:28.857Z",
+    "researchedAt": "2027-01-02T02:27:26.881Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "원인 미확인; 업데이트는 버그 수정 위주",
-      "summary": "이번 8계단 상승을 직접 설명하는 최신 한국어 기사는 찾지 못했다. 스토어 최근 업데이트는 테크-도시 화물차와 전쟁 리더 스킬 능력치 오류 수정, 전투 보고서 표시 추가 등 버그 수정 위주여서 순위 상승의 직접 원인으로 보기 어렵다. 따라서 상승 원인은 확정하지 못했고, 과거 보도에 나온 시즌 종료 이벤트나 경쟁모드 출시 같은 라이브옵스 효과가 이번에도 작용했는지는 추가 확인이 필요하다.",
+      "short": "8계단 상승 원인 미확인, 최근 업데이트는 버그 수정뿐",
+      "summary": "검색된 한국어 기사는 2024~2026년의 매출 1위 및 역주행 보도로, 이번 App Store 8계단 상승(현재 40위)을 직접 다루지 않아 기사 근거로 verified를 true로 둘 수 없다. 스토어 최근 업데이트 내역은 테크-도시 화물차와 전쟁 리더 직업 스킬의 능력치 적용 오류 수정, 전투 보고서 표시 추가뿐이어서 순위 상승을 설명할 신규 콘텐츠나 이벤트가 확인되지 않는다. 따라서 상승 원인은 확정할 수 없으며, 같은 기간의 앱스토어 매출 이벤트나 광고 집행 여부를 추가로 확인해야 한다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pugw09Lkr4dsuVQWRFVp82xe9YXD1ST5wPJRS-aj2Msr5oq297sR0KESQUHLgwR-e5IyHwnqTe_f00FAokXlGMc=w128",
       "screenshots": [
@@ -2528,13 +2549,13 @@
     }
   },
   "6739554056": {
-    "researchedAt": "2027-01-02T01:27:23.320Z",
+    "researchedAt": "2027-01-02T02:27:21.200Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "영광의 컬렉션관·인기 수치 신규 기능 출시로 순위 상승 추정",
-      "summary": "현재 App Store 매출 9계단 상승의 직접적인 원인을 다룬 최신 한국어 기사는 검색되지 않았습니다. 검색된 기사들은 2026년 8월 '쌍둥이별 대모험' 콜라보나 월간 매출 집계 등 다른 시점의 내용이라 이번 상승을 입증하지 못합니다. 따라서 스토어 업데이트 내역의 신규 기능인 영광의 컬렉션관(영구 스킨 수집 및 보상)과 인기 수치(좋아요 시스템)를 근거로 한 추정이며, 검증되지 않은 판단입니다.",
+      "short": "영광의 컬렉션관·인기 수치 시스템 추가로 순위 상승 추정",
+      "summary": "순위 상승의 직접적 원인을 다룬 최신 한국어 기사는 찾지 못했다. 스토어 업데이트 내역에 따르면 영구 스킨을 모아 보여주는 '영광의 컬렉션관' 신규 기능과, 다른 영주에게 좋아요를 보내 누적되는 '인기 수치' 시스템이 추가되었다. 두 기능은 과금 유인과 영주 간 상호작용을 늘릴 수 있어 매출 순위 상승의 근거로 보이나, 이는 업데이트 내역에 기반한 추정이며 검증된 사실은 아니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbUP-i0I3W9IBFOrLTfgXjPR5PTia8UeLJVXL5NAxWiQe0Ue4ZzTPdOB9pi-_Cn6hkzycGvWUp-x4MYQxT4Yp_-m4z7rlQ=w128",
       "screenshots": [
@@ -2778,13 +2799,13 @@
     }
   },
   "6753862216": {
-    "researchedAt": "2027-01-02T01:27:18.038Z",
+    "researchedAt": "2027-01-02T02:27:10.359Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "신규 레벨·스토리 추가와 최적화 업데이트로 순위 상승 추정",
-      "summary": "검색으로는 이 순위 상승을 직접 다룬 최신 한국어 기사를 찾지 못했다. 따라서 제공된 스토어 업데이트 내역을 근거로 판단했으며, 새 요리 레벨과 레스토랑 새 챕터 추가가 신규 유입과 복귀 유저를 늘렸을 가능성이 있다. 버그 수정과 성능 개선도 이탈을 줄여 매출 순위에 기여했을 수 있다. 다만 매출 상승의 직접 원인으로 확정하려면 이벤트·결제 데이터 확인이 필요하다.",
+      "short": "신규 레벨·스토리 추가 업데이트로 매출 순위 상승 추정(미검증)",
+      "summary": "관련 한국어 기사는 찾지 못했고, 순위 상승 원인은 스토어 업데이트 내역으로 추정한 것이다. 업데이트에는 새로운 레벨(재료 합성과 손님 응대), 레스토랑의 새로운 챕터 스토리, 버그 수정과 성능 향상이 포함되어 있다. 다만 업데이트와 11계단 상승 사이의 인과관계는 확인되지 않았다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbWdlCNWp6ZsKJUf-zQemh7eAuHtDCavjs41-Ln-EMjlloo58O2Nvs1G8vIN89GToVRpKaghUE9gjsJcDlgHiNbbOmmppA=w128",
       "screenshots": [
@@ -3707,13 +3728,13 @@
     }
   },
   "jp.konami.pesam": {
-    "researchedAt": "2027-01-02T01:26:58.655Z",
+    "researchedAt": "2027-01-02T02:26:40.586Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "컨텐츠 업데이트",
-      "short": "데이터 업데이트·오류 수정 추정, 기사 미확인(40위, +14)",
-      "summary": "최근 스토어 업데이트 내역은 게임 내 각종 데이터 업데이트와 기타 오류 수정뿐이며, 신규 이벤트나 대형 콘텐츠 출시는 확인되지 않았습니다. 검색으로는 이 순위 상승을 다룬 최신 한국어 기사를 찾지 못했습니다. 따라서 데이터 업데이트가 순위 상승에 영향을 줬을 가능성이 있다는 추정만 가능하며, 실제 원인은 매출 이벤트나 프로모션 등 다른 요인일 수도 있어 추가 확인이 필요합니다.",
+      "category": "기타",
+      "short": "스토어 데이터 업데이트 외 원인 미확인, 일본 이벤트 기사만 발견",
+      "summary": "한국어 기사에서 이 게임의 Google 매출 순위 상승 원인을 찾지 못했습니다. 검색된 기사는 일본 시장 기준이며, 7월 FIFA 월드컵 연동 캠페인과 9월 'Epic: English League Guardians' 이벤트가 매출 증가와 연결됐다는 보도가 있으나 한국 Google 매출 40위와의 직접 근거는 없습니다. 스토어 최근 업데이트 내역은 게임 내 데이터 업데이트와 오류 수정뿐이므로, 순위 상승 원인은 이벤트나 콘텐츠 업데이트일 가능성이 있으나 확정할 수 없습니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/jn-jaGEFUPiu0dBP9O6PjiRk-BCwFFLm0RdeOjLH-qLYjhHJlzNBMgl3Sah24htajj67_fdve-DzGsqmMUx1tqQ=w128",
       "screenshots": [
@@ -3782,13 +3803,13 @@
     }
   },
   "6740026253": {
-    "researchedAt": "2027-01-02T01:26:38.019Z",
+    "researchedAt": "2027-01-02T02:26:21.540Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "컨텐츠 업데이트",
-      "short": "신규 동료·스토리 챕터·이벤트 등 업데이트 다수 반영, 47위 진입",
-      "summary": "검색으로는 이번 순위 변동의 원인을 직접 설명하는 최신 한국어 기사를 찾지 못했다. 스토어 업데이트 내역에는 SP·SSR 동료, 메인 스토리 챕터34, 고급 코스튬, 이벤트 등 신규 콘텐츠가 다수 포함되어 있어 이것이 순위 상승의 근거로 보인다. 다만 순위 데이터에는 역대 최고 23위와 누적 체류 315일 같은 기록도 있어 '신규 진입'과 완전히 일치하지 않으며, 업데이트와 순위 변동의 인과관계는 확인되지 않았다.",
+      "short": "신규 SP 동료·챕터34·이벤트 등 대규모 콘텐츠 업데이트 반영",
+      "summary": "원인을 직접 설명한 한국어 기사는 찾지 못해 스토어 업데이트 내역을 근거로 판단했습니다. 업데이트에는 신규 메인 스토리 챕터34, SP 동료 시무연, SSR 동료 초율, 신규 고급 코스튬, 영원한 여름 테마 이벤트 등이 포함되어 있어 콘텐츠 업데이트가 매출 상승의 주된 계기였을 가능성이 있습니다. 다만 검색된 순위 자료에는 이 게임이 2025년 12월부터 매출 TOP 100에 이미 올라 있던 기록이 있어, '신규 진입'이라는 표현과는 차이가 있으니 확인이 필요합니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/aFm66z3PJo9SXRnSq-xXrJSyDXwBR3DSDY4gCvsoaTqRNWqxG7lDA5dJmOb6pHft-MrsLwTrU5aV9TcLuBFZSlE=w128",
       "screenshots": [
@@ -3834,14 +3855,27 @@
     }
   },
   "com.NHNEnt.MSudda": {
-    "researchedAt": "2027-01-02T01:27:08.852Z",
-    "verified": false,
+    "researchedAt": "2027-01-02T02:27:16.242Z",
+    "verified": true,
     "data": {
-      "verified": false,
-      "category": "시즌·패스",
-      "short": "크리스마스 산타 이벤트와 오광패스 출시로 매출 상승 추정",
-      "summary": "스토어 업데이트 내역상 크리스마스 시즌에 맞춘 스페셜 산타 등장과 패스 상품 개편 및 오광패스 신규 출시가 있었고, 이것이 매출 순위 상승의 주된 요인으로 보인다. 독도 수호전 프리시즌과 로비 칭호전 신청 팝업도 함께 추가되어 이용자 유입과 소비를 자극했을 가능성이 있다. 다만 검색으로 현재 순위 상승을 직접 다룬 최신 기사는 찾지 못했고, 확인된 기사는 과거 매출 성과 보도뿐이라 이 판단은 추정이다.",
-      "articles": [],
+      "verified": true,
+      "category": "컨텐츠 업데이트",
+      "short": "타짜의 길 주간 랭킹 콘텐츠 '칭호전' 도입(11월 말)",
+      "summary": "NHN은 11월 23일 스토리 퀘스트 '타짜의 길'에 매주 순위를 겨루는 '칭호전'을 추가했고, 승리 점수·배짱 도전·최고 베팅 기준의 3개 부문으로 경쟁한다. 상위권에는 특별 능력 칭호와 수호령P, 중위 50% 이내 참여자에게도 수호령P를 준다. 12월 27일까지 참여 이벤트와 추첨 보상을 함께 운영했다. 다만 기사들은 순위 상승 원인을 직접 언급하지 않아, 이 업데이트와 순위 상승의 연관성은 출시 시점에 근거한 추정이다.",
+      "articles": [
+        {
+          "title": "NHN ‘한게임 섯다&맞고’, 주간 랭킹 콘텐츠 ‘칭호전’ 추가",
+          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=310604"
+        },
+        {
+          "title": "NHN '한게임 섯다&맞고', 주간 랭킹 콘텐츠 '칭호전' 추가 - ZDNet korea",
+          "url": "https://zdnet.co.kr/view/?no=20261123134450"
+        },
+        {
+          "title": "NHN ‘한게임 섯다&맞고’, 주간 랭킹 경쟁 ‘칭호전’ 오픈…특별 능력 칭호 부여",
+          "url": "https://www.thedailypost.kr/news/articleView.html?idxno=117182"
+        }
+      ],
       "icon": "https://play-lh.googleusercontent.com/CqdDCCaoUKuuANbhIfbCWehb2UTPN6YPbucx6KUzurF6WebH10KPaG46AG-fBCl9w1hAnOqbr2psIJtQFoUOaHw=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/i3kjXoGH98sN_1aiGkkONgyiPouI-e-8IIuFxMH_2XqzdrLwnepRR0W6xQ78h3cnHM9NFS7WzBx3zu0DCYNc=w400",
@@ -3917,13 +3951,13 @@
     }
   },
   "com.neowiz.games.poker": {
-    "researchedAt": "2027-01-02T01:27:45.713Z",
+    "researchedAt": "2027-01-02T02:27:37.536Z",
     "verified": false,
     "data": {
       "verified": false,
       "category": "기타",
-      "short": "최근 기사 미확인, 안정화 업데이트 외 원인 불명",
-      "summary": "검색에서 현재 36위 순위 상승을 직접 다룬 최신 한국어 기사는 찾지 못했습니다. 검색된 기사는 2018~2020년 자료라 이번 6계단 상승의 근거로 쓸 수 없습니다. 스토어 최근 업데이트는 '서비스 안정화 업데이트' 하나뿐이어서, 상승 원인은 이 업데이트 또는 월초 결제 집중 같은 일반적 매출 패턴으로 추정될 뿐 확인되지 않았습니다.",
+      "short": "최근 업데이트는 안정화 패치뿐, 상승 원인 기사 미확인",
+      "summary": "이번 6계단 상승을 직접 설명하는 최신 한국어 기사는 찾지 못했다. 검색된 기사는 2017~2020년 자료로, 과거 이벤트나 순위 반등을 다룰 뿐 현재 순위 변동과는 연결되지 않는다. 스토어 최근 업데이트 내역에는 '서비스 안정화 업데이트'만 있어 신규 오픈, 콘텐츠 업데이트, 이벤트 등 뚜렷한 상승 동인은 확인되지 않았다. 따라서 원인은 기타로 두고 추가 확인이 필요하다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/WlIeD6KGZhgc-F7cEcoI9EkOi7IiN_cTHXnO00wCDrOJGPWcHJ0wFhwq2egbQeR9xzhesCGVV9XHpBN9cqoKIuY=w128",
       "screenshots": [
@@ -4085,13 +4119,13 @@
     }
   },
   "6755455500": {
-    "researchedAt": "2027-01-02T01:27:59.243Z",
+    "researchedAt": "2027-01-02T02:27:50.462Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "시즌·패스",
-      "short": "1/1 새해 패스 오픈·81챕터 업데이트 영향 추정",
-      "summary": "관련 뉴스 기사는 찾지 못했고, 확인된 자료는 앱스토어 업데이트 내역과 차트 사이트 순위뿐이다. 업데이트 내역에는 1월 1일 새해 패스 오픈과 81챕터 공개가 포함되어 있어, 이것이 매출 순위 상승의 주된 계기였을 것으로 추정된다. 다만 순위 변동의 직접 원인은 검증되지 않았다.",
+      "category": "컨텐츠 업데이트",
+      "short": "81챕터 스토리 업데이트와 새해 패스 출시 효과로 추정",
+      "summary": "순위 상승의 직접 원인을 다룬 최신 한국어 기사는 찾지 못했다. 스토어 업데이트 내역상 81챕터 스토리 확장과 1월 1일 새해 패스 오픈이 이번 상승과 맞물린 주요 요인으로 추정된다. 다만 이는 업데이트 내역에 근거한 추정이며 매출 상승의 실제 원인을 확인한 자료는 아니다.",
       "articles": [],
       "icon": "https://play-lh.googleusercontent.com/5mzN7_uKeXNnloF-zlXGxiwKuepToEdRwbFUK_aQqk7ORLUGPsMwQK__J9IL9DBMWty-zuLvZ4FYHikK2xCttIw=w128",
       "screenshots": [
@@ -4196,27 +4230,14 @@
     }
   },
   "6762359394": {
-    "researchedAt": "2027-01-02T01:27:54.381Z",
+    "researchedAt": "2027-01-02T02:27:45.412Z",
     "verified": false,
     "data": {
       "verified": false,
-      "category": "기타",
-      "short": "국내 정식 출시(11/4) 후 화산귀환 협업 진행 중, 직접 원인 기사 없음",
-      "summary": "국내 정식 출시 직후 앱스토어 인기 1위를 기록했다는 보도가 있어 출시 효과가 순위 상승의 배경으로 보인다. 11월 11일부터 12월 1일까지 웹툰 '화산귀환' 협업 콘텐츠가 열렸다는 기사도 있다. 다만 이번 6계단 상승(현재 49위)의 직접 원인을 다룬 기사는 찾지 못했고, 제공된 recentChanges 데이터도 없어 원인을 확정할 수 없다. 따라서 verified는 false로 둔다.",
-      "articles": [
-        {
-          "title": "소드 x 스태프, 11월 4일 국내 정식 출시",
-          "url": "https://www.inven.co.kr/webzine/news/?news=322957"
-        },
-        {
-          "title": "소드 x 스태프에서 '화산귀환' 캐릭터를 만나보세요",
-          "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=112991"
-        },
-        {
-          "title": "'소드 x 스태프' 인기 웹툰 '화산귀환' 컬래버 정식 오픈",
-          "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=407931"
-        }
-      ],
+      "category": "콜라보",
+      "short": "코노스바 콜라보 효과로 추정, 기사 미확인",
+      "summary": "한국어 기사에서는 순위 상승 원인을 직접 다룬 내용을 찾지 못했습니다. 모바일인덱스 차트에는 12월 말 App Store 매출 49위와 일간 30위권에 '소드 x 스태프: 코노스바 콜라보'가 올라 있어 콜라보 이벤트가 영향을 준 것으로 보이지만, 이는 차트 표기에 근거한 추정입니다. 공략 사이트에는 코노스바 콜라보가 12월 14일 예고되어 있다고 나와 있으나 뉴스 기사로 확인되지 않아 verified=false로 둡니다.",
+      "articles": [],
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb6Us9iHm640ioyWH6H3WNctfLrRLGYrzUKYrcp1t3Feab8PSJ-aU4Vf1q0sBF_bVyV1JAqJVm8U06cPGVYjuKonJ_Jn9g=w128",
       "screenshots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphajgv6K_W9woOuAWpi5ewZyTF6SUpjGocACCqFvzFihwKGvFtBmsBsLGu2QtkbQNrs4zQdDpzoQBNKNxjypkeOFJ_dku2Lx=w400",
